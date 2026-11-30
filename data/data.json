@@ -1,21 +1,20 @@
 {
- "generatedAt": "2026-11-30T22:20:48.930Z",
- "label": "1 Dec, 03:50 IST",
+ "generatedAt": "2026-11-30T22:40:52.623Z",
+ "label": "1 Dec, 04:10 IST",
  "markets": {
   "indices": [
    {
     "name": "Sensex",
     "g": "SENSEX:INDEXBOM",
     "price": 85021.02,
-    "chg": 1681.76,
+    "chg": 1681.77,
     "pct": 2.02,
     "spark": [
-     83339.26,
+     83339.25,
      85021.02
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Nifty 50",
@@ -28,8 +27,7 @@
      26150.55
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Bank Nifty",
@@ -42,8 +40,7 @@
      64787.15
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Nifty IT",
@@ -56,64 +53,59 @@
      33443.7
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "USD/INR",
     "g": "USD-INR",
-    "price": 92.27,
-    "chg": -0.72,
-    "pct": -0.78,
+    "price": 92.29,
+    "chg": -0.71,
+    "pct": -0.76,
     "spark": [
-     92.99,
-     92.2718
+     93,
+     92.29
     ],
     "fx": true,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Brent $",
     "g": "BZW00:NYMEX",
-    "price": 95.68,
-    "chg": 0.24,
-    "pct": 0.25,
+    "price": 95.82,
+    "chg": 0.38,
+    "pct": 0.4,
     "spark": [
      95.44,
-     95.68
+     95.82
     ],
     "fx": true,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Gold $",
     "g": "GCW00:COMEX",
-    "price": 3639.5,
-    "chg": -0.1,
-    "pct": 0,
+    "price": 3625.8,
+    "chg": -13.8,
+    "pct": -0.38,
     "spark": [
      3639.6,
-     3639.5
+     3625.8
     ],
     "fx": true,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Silver $",
     "g": "SIW00:COMEX",
-    "price": 42.91,
-    "chg": -0.26,
-    "pct": -0.6,
+    "price": 42.65,
+    "chg": -0.52,
+    "pct": -1.2,
     "spark": [
      43.17,
-     42.91
+     42.65
     ],
     "fx": true,
-    "ok": true,
-    "stale": true
+    "ok": true
    }
   ],
   "sectors": [
@@ -128,8 +120,7 @@
      28741
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Bank",
@@ -142,8 +133,7 @@
      64787.15
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "IT",
@@ -156,8 +146,7 @@
      33443.7
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Pharma",
@@ -170,8 +159,7 @@
      29713.9
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "FMCG",
@@ -184,8 +172,7 @@
      49632.1
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Energy",
@@ -198,8 +185,7 @@
      37515.05
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Metal",
@@ -212,8 +198,7 @@
      11990.35
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Realty",
@@ -226,52 +211,48 @@
      985.1
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    }
   ],
   "global": [
    {
     "name": "Dow Jones",
     "g": ".DJI:INDEXDJX",
-    "price": 50923.65,
-    "chg": 148.71,
-    "pct": 0.29,
+    "price": 50823.73,
+    "chg": 48.79,
+    "pct": 0.1,
     "spark": [
      50774.94,
-     50923.65
+     50823.73
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Nasdaq",
     "g": ".IXIC:INDEXNASDAQ",
-    "price": 24448.22,
-    "chg": 318.72,
-    "pct": 1.32,
+    "price": 24479.21,
+    "chg": 349.71,
+    "pct": 1.45,
     "spark": [
      24129.5,
-     24448.22
+     24479.21
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "S&P 500",
     "g": ".INX:INDEXSP",
-    "price": 7351.45,
-    "chg": 53.96,
-    "pct": 0.74,
+    "price": 7344.73,
+    "chg": 47.24,
+    "pct": 0.65,
     "spark": [
      7297.49,
-     7351.45
+     7344.73
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Nikkei 225",
@@ -284,8 +265,7 @@
      60070.75
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Hang Seng",
@@ -298,8 +278,7 @@
      22902.43
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "FTSE 100",
@@ -312,8 +291,7 @@
      10695.16
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    }
   ],
   "vix": {
@@ -327,8 +305,7 @@
     16.16
    ],
    "fx": false,
-   "ok": true,
-   "stale": true
+   "ok": true
   },
   "etf": [
    {
@@ -342,8 +319,7 @@
      296.2
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Bank BeES",
@@ -356,8 +332,7 @@
      664.56
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Nifty Next 50",
@@ -370,8 +345,7 @@
      794.49
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Gold BeES",
@@ -384,8 +358,7 @@
      102.5
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Silver BeES",
@@ -398,8 +371,7 @@
      144.5
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Nasdaq 100",
@@ -412,8 +384,7 @@
      306.11
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    }
   ],
   "mf": [
@@ -479,8 +450,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 22.8,
-    "stale": true
+    "pe": 22.8
    },
    {
     "name": "TCS",
@@ -494,8 +464,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 18.2,
-    "stale": true
+    "pe": 18.2
    },
    {
     "name": "HDFC Bank",
@@ -509,8 +478,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 16.8,
-    "stale": true
+    "pe": 16.8
    },
    {
     "name": "Infosys",
@@ -524,8 +492,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 15.7,
-    "stale": true
+    "pe": 15.7
    },
    {
     "name": "ICICI Bank",
@@ -539,8 +506,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 20.7,
-    "stale": true
+    "pe": 20.7
    },
    {
     "name": "SBI",
@@ -554,8 +520,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 11.9,
-    "stale": true
+    "pe": 11.9
    },
    {
     "name": "Bharti Airtel",
@@ -569,8 +534,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 42.3,
-    "stale": true
+    "pe": 42.3
    },
    {
     "name": "L&T",
@@ -584,8 +548,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 32.4,
-    "stale": true
+    "pe": 32.4
    },
    {
     "name": "Tata Motors",
@@ -598,8 +561,7 @@
      260.85
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "M&M",
@@ -613,8 +575,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 20.3,
-    "stale": true
+    "pe": 20.3
    },
    {
     "name": "Maruti Suzuki",
@@ -628,8 +589,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 32.4,
-    "stale": true
+    "pe": 32.4
    },
    {
     "name": "ITC",
@@ -643,8 +603,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 20.6,
-    "stale": true
+    "pe": 20.6
    },
    {
     "name": "HUL",
@@ -658,8 +617,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 33.5,
-    "stale": true
+    "pe": 33.5
    },
    {
     "name": "Sun Pharma",
@@ -673,8 +631,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 43.1,
-    "stale": true
+    "pe": 43.1
    },
    {
     "name": "Bajaj Finance",
@@ -688,8 +645,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 31.5,
-    "stale": true
+    "pe": 31.5
    },
    {
     "name": "Adani Ent",
@@ -703,8 +659,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 56.7,
-    "stale": true
+    "pe": 56.7
    }
   ],
   "gainers": [
@@ -720,8 +675,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 20.7,
-    "stale": true
+    "pe": 20.7
    },
    {
     "name": "Bharti Airtel",
@@ -735,8 +689,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 42.3,
-    "stale": true
+    "pe": 42.3
    },
    {
     "name": "Sun Pharma",
@@ -750,8 +703,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 43.1,
-    "stale": true
+    "pe": 43.1
    },
    {
     "name": "SBI",
@@ -765,8 +717,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 11.9,
-    "stale": true
+    "pe": 11.9
    },
    {
     "name": "Infosys",
@@ -780,8 +731,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 15.7,
-    "stale": true
+    "pe": 15.7
    }
   ],
   "losers": [
@@ -797,8 +747,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 56.7,
-    "stale": true
+    "pe": 56.7
    }
   ],
   "breadth": {
@@ -814,16 +763,16 @@
     "at": "1 Dec, 01:34"
    },
    {
+    "title": "Swara Baby Products IPO GMP Today with Trend",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OMnVTcVhVYXNHaFJzWnBJUmJiT0NaY3RVbXowazI1VENmZTlWV2JMUUJUanJuYWNfRF9ERndSYkJURTRFZ3VUTExKOXo5Y3BPSmlyYUl1TmdWaFlj?oc=5",
+    "src": "IPO Watch",
+    "at": "1 Dec, 04:05"
+   },
+   {
     "title": "Encube Ethicals IPO GMP Today with Trend",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Tc1lMd1EzeV9lTWZiTm54Z192cnNuN2pIS3BGSVlXZ2hoMW42NmlpTE5DM1pLNlFTN0tJTjBNeFdaZE1zdm5qZnRDdmR4WjFaR05ya3JWUQ?oc=5",
     "src": "IPO Watch",
     "at": "1 Dec, 03:06"
-   },
-   {
-    "title": "Swara Baby Products IPO GMP Today with Trend",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OMnVTcVhVYXNHaFJzWnBJUmJiT0NaY3RVbXowazI1VENmZTlWV2JMUUJUanJuYWNfRF9ERndSYkJURTRFZ3VUTExKOXo5Y3BPSmlyYUl1TmdWaFlj?oc=5",
-    "src": "IPO Watch",
-    "at": "1 Dec, 01:00"
    },
    {
     "title": "Matangi Rubber IPO GMP Today with Trend",
@@ -850,22 +799,22 @@
     "at": "30 Nov, 12:35"
    },
    {
-    "title": "Foodlink F&B Holdings (India) IPO GMP Today: Price Band & Listing Gains",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWMycmVMM21nbExMQWVGMU5UYWx5RVpkXzU2MXBfNFQ0S1F6ZkhONGNhSXNNaHM3YXBvbjI1ZnJ6Q3IwNTJoNWY3U3ZQTHBDN1dqOEpNaE5NUXNPOXNiZG1vcWZsVmxGNVkwUjY2Z0VFdGp6bTBEeW5mR3l2X3lUU29TbF9TZk1vaGxRQ2ViOVhUck00T282Rm5TQ0p3UzM3ZmNpbkxRVG5WNmlEaWZwSHF3cTJ1aXA4bW9ONi1yUnbSAcYBQVVfeXFMT2c0VEUzUUNTc0lsaExlWU1ESUl6MGY1Z3dNSUxVOUs5V0ZjekVEX2JYVXF0TF8tV1RWWGg1ZG9JaTE3T2dQSXVhNUdWN21hU3RKa1Q4ZkpNY1c1dzdDcmJueUpQa2dKNjBPLVpvX1BhQ2FjY2R6QnU0MlVCczNVTDRaZHhuMUdkYUFiYW83NGt1ZHpKWFJZXzFWUm1IZjZfalFkUXJEXy1xNWR1TE9nb2ZiaXI1YWNWTENFLW41QTBscUNXSFh3?oc=5",
-    "src": "ET Now",
-    "at": "30 Nov, 12:23"
-   },
-   {
-    "title": "Upcoming IPOs This Week: Encube Ethicals, Swara Baby Products, Matangi Rubber Among 7 Issues To Open",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUFpQMjVOanpUSS1rSXJ2bnY0YTZrRnZqYUpYTXNRZ1czbGQyYVFzemEyNmNpUXBEMnJFb0Fya2ZfbUtwLUc1VXZENjBjNnNCR3pFXzM0OFJkYjBNdlV2Z3U5cmFMZV9VU2Y3Q2JrTmxyTGpHWWcxcnhtcGZTbHI5dTZmalZUWTYxa0luUnNheGduSGljSHpHWjJfRmxCY3RTX1pKSnhGa2gxVFJJc1NIem9ZVkREQdIBwwFBVV95cUxOYlJfbWNlamxGYmt0bnhPMkhxU3A3MnlWb2Jpc25EVVU2UG55UTBRaEsydjZ5QzRoUmRkUmRhUThRQVAyeWF0Z0ZpdnJMLU12NEF1Y0Y5T0hyZzV3UUoxOEpIakhYZVZVWHgwNkZieTF3aUhTR1dSbGNHYmQxVzN0eVBaRHJqaXpIV0s2SFV5MHZYQTdwNW84cFhnb2pFYUFuTGlpTDVsSkR3eE12MlVwTUItTEZpbGo0WndPeXY0amQwTDg?oc=5",
-    "src": "Outlook Money",
-    "at": "30 Nov, 10:31"
+    "title": "A J Packaging IPO Date, Price Band, Issue Size",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CTG9wUlJKNERsdE9mdHZoLWhVLU92aHpaXzM4TTI0UEtIWlNiU1ZnQ3RfTC1MQUJPdzlKU3Fod1ZacG9Xa2I1ZFVuSzMtVVRHSlg4Qk55d1hwUQ?oc=5",
+    "src": "IPO Watch",
+    "at": "1 Dec, 01:52"
    },
    {
     "title": "Upcoming IPO December 2026: Mainboard and SME IPO List",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVZVpzTXFsY2JzanJPR2F2UkdlUEZzRXJ1ZGxnN0tEWnNPMXlrNl8weUF0aFgwbUVLS1N4SkFlRWJSSVg4RzJTdDktcVFDY1RpeTg0NGNvTTMtX3U1a05iWnlGMUtLYVk?oc=5",
     "src": "IPO Watch",
     "at": "30 Nov, 17:21"
+   },
+   {
+    "title": "IPOs this week: Foodlink F&B Holdings, Foodlink F&B Holdings, Monomark Engineering & 3 more",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUF9RSGJPeENoLVFpcmVSVG1WQU5iVjRqTlZXcFRBbFJtU3BodlVCb3cweDJOdTdLMUV3ZXR3dkxvTmdieTR3Q2ZlZnZuTVpvdThmUjB2VlRjMjVvMFBrNVR3UEdqLUp3dWdTT2Zud2lzVTN3czZaZE5Dd1RDaHZNNkpTNThYMmhMbUtFMFlTTGpOcGhDN2VITGdpLTlsT1JMNWRpcHFYcWMzWjF6YzViMDUxTDlNb2JQTkx5N2R4bE5HM2gzVFNSbDZQS3I?oc=5",
+    "src": "scanx.trade",
+    "at": "30 Nov, 10:35"
    }
   ],
   "insights": [
@@ -916,10 +865,10 @@
   },
   {
    "tag": "Tech",
-   "title": "Apple announces (Red) versions of HomePod mini 2, AirPods Max 2, and more",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wMFdXX0RLRjJ6bXlIbkRnSWhIR0huWlFWWWxHc0FoRVBIb3FoMGwzSDFCSVljWDduckJ4Q0plRXU5WHJaZXBZdk5vRFhiWUhJSXQ5b3MwMUpUN2MzN3dadkZ3VnZzMEE?oc=5",
-   "src": "Mashable",
-   "at": "1 Dec, 01:31"
+   "title": "Apple Debuts Product(RED) HomePod Mini, AirPods Max and AirTag",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3R0TFNRcVkxV0ZQSXRLZVhfWGN4VTdJNy13aXJWeWhyRkV1SVlSM3RGUHVDVEZMTi1HTlNMT3FpUm5talI0V0o3enVQLURxUFlBT0lLY245elI3ZFlFVzRzVzFSeGdRcXllX3dPaDRsME1xZF9Qby1sQnZJbzdxMlpCYWRjRFgyb3F3SmdQcDZEVTV1MEFlZ2MzbkpDeTdwZkNyTGk0ZGJXdlM3TTB2TQ?oc=5",
+   "src": "Bloomberg.com",
+   "at": "30 Nov, 19:21"
   },
   {
    "tag": "AI",
@@ -930,10 +879,10 @@
   },
   {
    "tag": "AI",
-   "title": "How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnZBb0YydDZYVHZFcnY3YjZZcXZxVkhrakIxMFBUWmxPeTc1R0FsSTY4SzJKdlZ5ZFFQTkdGWXVoTUsycUhxckdtYTJiTnJwbXhYLTRYVVg5UzhXMmRIZVNhcHNtazR2WVk3a0NGVVh1dHJNWWlaYm51YlJVSTh4bzNhWVJxZkY0ZVVFZlpfWHpKZEhSUWNWNA?oc=5",
-   "src": "KFF",
-   "at": "1 Dec, 00:52"
+   "title": "Research shows small hospitality firms can make artificial intelligence work on a budget",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbG40NGR0d2FyZWV0bXRFemVvZXpMWmdYSXB5NHJod0RqdEo1VUVSVGhZLWxWOUJWT3FSOHo2RVU0cmROa1EyTVNFdk9lakdYcUJHUGNQelBPeHktYmdWNkRVUGtqTkRYRXJMVFVGTkhfVFNNdFBTek1KVTU4SnJZdVdsYWlRNFRwRzFrZUo4RXRnYld6bUd2QWZWTGdWTWVRaXhzSHBjeGdia1MwNkNzM2RaU2o4c2M?oc=5",
+   "src": "AgriLife Today",
+   "at": "1 Dec, 03:46"
   },
   {
    "tag": "Economy",
@@ -944,10 +893,10 @@
   },
   {
    "tag": "Politics",
-   "title": "Modi gov’t advances bid to expand India’s parliament, set quota for women",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHprR0s3bHBwTnVVUXNhYjZPaXQzekVVbEFBMXVKVWtTaW1waFIwTUdjem1hbUhldDk0QUtQeWE5V3Itb1B1SVVrb2NUOUJEbFNyR0JiN3IydWJmVWhJN0NYeDR5X2JObHpFa2d2WGNfZHdGZkhfdHBmUEpIS2tzNWd1NkxMZWlsMUNSUWxnZTJfcGMtYTIzLUlCM2V3d05acVZGSmh2UE9ianQ1MnFwVtIBtgFBVV95cUxNUHJtcDk3TFUwU2JzbzRKUVhJOXo3d0lzcnYwSGRHRldnUVBxVi1yVlJhX3ZrVGJqdFRUZnAtZzFpSzFIMThXV2VBT0dwTEluUUd2bU5NMkJVUURSUl9YSTdrZ2VsSnV5ZUdpOEVGX3UtbGRfM2M5NFA1alFzZ3dKOG1oZU1vTkoxckljazdJMWFycEVxNE0xbkN4Ml9ieEs2ckJXYlpfQTE3SkUzVk92a2w1a3RlZw?oc=5",
+   "title": "Modi government advances bid to expand parliament, set quota for women",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUHJtcDk3TFUwU2JzbzRKUVhJOXo3d0lzcnYwSGRHRldnUVBxVi1yVlJhX3ZrVGJqdFRUZnAtZzFpSzFIMThXV2VBT0dwTEluUUd2bU5NMkJVUURSUl9YSTdrZ2VsSnV5ZUdpOEVGX3UtbGRfM2M5NFA1alFzZ3dKOG1oZU1vTkoxckljazdJMWFycEVxNE0xbkN4Ml9ieEs2ckJXYlpfQTE3SkUzVk92a2w1a3RlZ9IBtgFBVV95cUxNUHJtcDk3TFUwU2JzbzRKUVhJOXo3d0lzcnYwSGRHRldnUVBxVi1yVlJhX3ZrVGJqdFRUZnAtZzFpSzFIMThXV2VBT0dwTEluUUd2bU5NMkJVUURSUl9YSTdrZ2VsSnV5ZUdpOEVGX3UtbGRfM2M5NFA1alFzZ3dKOG1oZU1vTkoxckljazdJMWFycEVxNE0xbkN4Ml9ieEs2ckJXYlpfQTE3SkUzVk92a2w1a3RlZw?oc=5",
    "src": "Al Jazeera",
-   "at": "30 Nov, 21:41"
+   "at": "30 Nov, 21:42"
   },
   {
    "tag": "Jobs",
@@ -995,15 +944,15 @@
      "at": "30 Nov, 17:44"
     },
     {
+     "title": "Anthropic Delays Release Of Next AI Model, Urges Rules To Slow Development",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXdteFZTZUltNzd0c1YyVFY1WE10ekk4ZTl6VnZWbWdQeXV5VGFRQ2JvRVdlcXpwRDItcHlpa2I1UnlsbFcwRnl3dW1VdmxCSDNhV3NnMTdEZDhqMUx3LVVkanRsdmRHYXdsZS0xOTdlSDM1dVMyTWExRlp2T3BCSWt2TFJZbzZLN3ZQQVlteUtkamVEV0dXekwwWlpFXzhjM3ROeE5CM0RNNG9Hd0xfeTd5aVbSAbwBQVVfeXFMTzFtS2dLdmdZLUdkRE9VZXJoRXg0MUNwbUxLNlc3Tlg1dXgwd1BWaU5ERlJGeGU4R1gzNFN2dEpCMWd4cVpzLVZiVWJxbmNWb05QQnZBa051dFFoWlpFYm90MFJtZFZFbUc2OF9LS2hIVEU2Q3hWVkd1aW95WHhwQ0x0QWJITnUzR1Ria25acnd6bVpnX2prUjFVeW1FMDZOTnlId3dLbmZzYzh2ZGNLckFKTHBlV1IyTzZqTWE?oc=5",
+     "src": "NDTV",
+     "at": "30 Nov, 23:17"
+    },
+    {
      "title": "Govt cuts windfall tax on exports of diesel, ATF",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ0J6VmZqbHZJQkNNbnV2a2Nqam5sdGtfX2JmaWpEZWEyQUkzM0x5VXVLenlGdW5EcGxYNEVoYXRPUHBEVHQxSjdELUpDLUgxNHpNbjNxU0RXYXZnbDIwV2VLYWJOMVR0NzZWLTdDM2ZOMmtXSGd2QUN3akFSYjFjbXZ1TTdIRXpkMTdsSm9LRU1ETTJSZl82d19Cb1JyQkdPTXV2bTFCU19KR1Fha1o0SVhB0gG3AUFVX3lxTFBqdzVONzl6QUlwcDJGTVF4NXQtcGtZNGZmMzc1UWtUdzBuYUpGWEhuaDJZLWM0a3g3WVJDbzlSUGRpNS1fVWNUUGxucnVjaGVmZEs5U09RNjgxM3lMRWYxM1kxdkJPbUdlTG51bmk4VEVwN2o5WlNQd0F4eHBGTXpCckxrWk8zaFhqdFZyRHJLV2l1RkhGNnd1Qkg2YzZuakRWeGZhcXVORmFuTDZLXy1GaGdKZmx5WQ?oc=5",
      "src": "Moneycontrol.com",
-     "at": "30 Nov, 21:29"
-    },
-    {
-     "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVR3cW5xa0xDT1ExZnFFMWNDNGlrQ2hQUThKazhTV1JsSl9jYTJsMEJrQ0JFSUhxcXUxZW5Ndl9xQzdLNU5Yam1SVnc5Q0Q4SlZzMXVSaVViVnVMZEk1czVnNDhyd2dQVHBOYTlaWS1fV3M0bGRXV0Zvay04TG1fdzg4Rm5tZVJrSVQtb0N1YkI4TUd2QXZZSXNXU2IzNE9kVVc2VGNkOEgxRVFlMjB5UHdzOGxUdw?oc=5",
-     "src": "TechCrunch",
      "at": "30 Nov, 21:29"
     },
     {
@@ -1054,10 +1003,10 @@
      "at": "30 Nov, 09:33"
     },
     {
-     "title": "Sensex jumps 1,502 points, Nifty surges to 25,819 on foreign fund inflows, lower crude oil",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaThyVDNqN3dHNElMT1Z4U0ZZVzhYd2MtWGpkdlNBYWp0cDcxdGdXX3JOWGVWM2xObVN3OXVHeTdreVlaMDBrZXBPckw4WUluODdpWGhVOHBZODZIYjR1QXF2Z05HZ2JTUjJuWXhZWHpaQ2l0bXhxVmpld1p2Rm43MHg0bHJmd1dpSVVoSDJmazg3V0lIaDBrQWNEeVJtVkNMSjF5STJlbHYzTVB6SFVGX2NuX2g0YmF4?oc=5",
-     "src": "DD India",
-     "at": "30 Nov, 16:32"
+     "title": "Stock Market Today: Sensex Jumps 1,682 Points, Nifty Surges Above 26,150; Banking, IT Stocks Lead Rally",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXl6NnV1OUJuaFNQT1FKN1gwTkRldjFFVmFCeXg4THdiSF9wS1N1QzRZODExZENPUUE5bnRldUI3NDRNbXZKQjlyYmpLNlZGZkVyRnpENjhDTmhDWFhmVFU3WDlrT3B6UFZJYk00ZjZhcER5MnkzWnlMNmNLRjM2QlpzOWpWOTVEZTlmX1Q3cGtLb0xWNnc?oc=5",
+     "src": "APAC Media",
+     "at": "30 Nov, 16:09"
     }
    ]
   },
@@ -1095,10 +1044,10 @@
      "at": "30 Nov, 06:46"
     },
     {
-     "title": "Latest cricket news, live scores and video",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNm5zdm1pbFM1QV9MRGh3SGh3eHhsX2R4QWY1REx1c0M3WUdNOUItR1FQTDl5ejcwMXlvNW1FV3V2dmdHcFZyUG1qbGlJZnJnNEVyVGJqUVBMbG1hUnFoMXlUQm4zN0F5eE5OaXlDY282ZVU0cDk2ejNreXpWTEFmRFdDU3M?oc=5",
-     "src": "Cricket World",
-     "at": "30 Nov, 11:40"
+     "title": "KL Rahul matches Gambhir, closes in on Gavaskar record",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObktJczRLTjBQS3E5YUlNN3EtWjVybmRweHRxdVBPUkFfbHdsZUdQVDRaVUYzeEpOX3BIMWlrbEw2LVEzVkFmNXc4TmpaQnRqY2kzZlZIa1pDbXZ1UUhFUnNVdmxVc3Z2Y0xVY1hhZU1CWEVNN0hObzJYOU96bVVmcENWNU8yQmdaN1g4MUJTMV9aWnRzb1UwN213M25fYjdOeFVnRdIBqgFBVV95cUxOaW1LMmtjVWVCQ0g4bUpGTFhyT2M5aEhzbzg4VXhnaXNScXVCV2FFTHVSdDlsbjRTZzBJX09GREgxaC0zSXNZN2VGSW9DeG9odXk2ei1zM0t6d1RoZzA5QlN2d0lLd1d2SHo1OVJkdXJrVWUxTHFaT0NxaFctUDlrNG1BRk1NTlBFSmM3a3otN3RPUG9aMUtXZG41cE1IZWd5ZG45YWZsWXRfUQ?oc=5",
+     "src": "Rediff.com",
+     "at": "30 Nov, 14:41"
     }
    ]
   },
@@ -1106,10 +1055,10 @@
    "tag": "Tech",
    "items": [
     {
-     "title": "Apple announces (Red) versions of HomePod mini 2, AirPods Max 2, and more",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wMFdXX0RLRjJ6bXlIbkRnSWhIR0huWlFWWWxHc0FoRVBIb3FoMGwzSDFCSVljWDduckJ4Q0plRXU5WHJaZXBZdk5vRFhiWUhJSXQ5b3MwMUpUN2MzN3dadkZ3VnZzMEE?oc=5",
-     "src": "Mashable",
-     "at": "1 Dec, 01:31"
+     "title": "Apple Debuts Product(RED) HomePod Mini, AirPods Max and AirTag",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3R0TFNRcVkxV0ZQSXRLZVhfWGN4VTdJNy13aXJWeWhyRkV1SVlSM3RGUHVDVEZMTi1HTlNMT3FpUm5talI0V0o3enVQLURxUFlBT0lLY245elI3ZFlFVzRzVzFSeGdRcXllX3dPaDRsME1xZF9Qby1sQnZJbzdxMlpCYWRjRFgyb3F3SmdQcDZEVTV1MEFlZ2MzbkpDeTdwZkNyTGk0ZGJXdlM3TTB2TQ?oc=5",
+     "src": "Bloomberg.com",
+     "at": "30 Nov, 19:21"
     },
     {
      "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 1, #1991",
@@ -1153,10 +1102,22 @@
      "at": "30 Nov, 21:49"
     },
     {
+     "title": "Research shows small hospitality firms can make artificial intelligence work on a budget",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbG40NGR0d2FyZWV0bXRFemVvZXpMWmdYSXB5NHJod0RqdEo1VUVSVGhZLWxWOUJWT3FSOHo2RVU0cmROa1EyTVNFdk9lakdYcUJHUGNQelBPeHktYmdWNkRVUGtqTkRYRXJMVFVGTkhfVFNNdFBTek1KVTU4SnJZdVdsYWlRNFRwRzFrZUo4RXRnYld6bUd2QWZWTGdWTWVRaXhzSHBjeGdia1MwNkNzM2RaU2o4c2M?oc=5",
+     "src": "AgriLife Today",
+     "at": "1 Dec, 03:46"
+    },
+    {
      "title": "How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnZBb0YydDZYVHZFcnY3YjZZcXZxVkhrakIxMFBUWmxPeTc1R0FsSTY4SzJKdlZ5ZFFQTkdGWXVoTUsycUhxckdtYTJiTnJwbXhYLTRYVVg5UzhXMmRIZVNhcHNtazR2WVk3a0NGVVh1dHJNWWlaYm51YlJVSTh4bzNhWVJxZkY0ZVVFZlpfWHpKZEhSUWNWNA?oc=5",
      "src": "KFF",
      "at": "1 Dec, 00:52"
+    },
+    {
+     "title": "Call for Proposals: Joint Research and Innovative Projects on Artificial Intelligence (Malta)",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVpkZFhqLUM4Y0s4XzF2MlNPU1FUN1FmbkJDbDlKZloyTzh3MEw2SmJaZms3OHRQMWJ6Z0wyaVRQQUZzTEZfcVIyN3VxaTZibUgxSDRnWG0yOGRKbkFpd2w0dk5KM1Z5TXFVSklnUEluOEt5ZkFiWlgwemh2bW5PMmVYLWl4dHRxU2pnUnpIS2doejdiNERkc2p4S2pmVmZ6TWtWZTZGNnpwaUtDSUNBcjRZZXNMN0pqcXdBZ2JXSUhmb2dzcjZQQ3A2clrSAdIBQVVfeXFMUE5uaHFHcFU1a1N3OW9IZDRRdGlKRVFTeFJwVzhrWlBvck14eXA4bnJGWldkTW1UNkI0UEp6N0pnNXNSWXAtTTVfcDRlQk4zUGFxRkJwclZGZlBoNndnOGdCSTF6N1FhUnUwOTFNX0c4aUZCd2F3YWs3aEFQakxNLUlsZE1pMlFudlFVclgyNnVZeWZjVzdmT256a2lQQk5WSlFYcFotV2UwUU56SS1HMnVPMURPa2doNVJZZ09XR1Nrc19CcWJlSlZtTWlJOXYyRXFB?oc=5",
+     "src": "fundsforNGOs",
+     "at": "30 Nov, 20:25"
     },
     {
      "title": "EBINTEC Artificial Intelligence in Finance Summit",
@@ -1165,22 +1126,10 @@
      "at": "1 Dec, 01:04"
     },
     {
-     "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd2p0YnRhcUFDbWtkMkl2ZTBFNVcwZVR0OHlFNHU1TGwtRlFVZFV0eFhkNGNacTBvVFNqSG1vNnpFaURXWk5qRUVBaEpIeDNVdTUwUFE0b2dZamlwaFBvU0xlZVVndG1CektVUHljcm5VajIxcW9HQVJNZk1NRXoyRm5HNUpGMnE4dGRwNGt3ZEtWemROdzFKUW1sMVRjZEtvQU1qRDZ2M25ScGFNSVE1Q0xSekpNXzU0Y2hDdE5QSzV1a2VGaUVrTlBJZkhxam10OGx2R2NaZENKWEluakxpem1vd1otS2xUclNjWlNMc9IB9AFBVV95cUxPT3NZOFdHLXJDYlBMQ1FlbTlIZzJnS3ZIRGdfemozb1F6d1YxT3hVb2xZaW53SXgtbEJHMTZvcUVTQVE1UlRLMllseTNXck9CMDA5TEg1dHozOXl5aFd1MGo5NmF1bnY2TkRHMW9XS21Vd3ZTa0gyVnhIRDJjNGhIYUJRNnpoRm9HYUREN1B1N2wzUzJjdnpCTGs2LUVOd2txeFo5dHVEV1lKdVhKOXBucjVoUWZwOEZWWFhVOU90ZnZhVHlaSWhCXzJQZ1NtSDNmamNfWmJyUmN1NV9UWEJvLVJEcU5iVXBGUjJzdTY1NWU0eU0x?oc=5",
-     "src": "Business Standard",
-     "at": "30 Nov, 23:48"
-    },
-    {
      "title": "U.S. Stocks Rise as AI Rebound Continues",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkhCVzE1TWtjbjJoR0VKYTlneTRreXNJcHhDVVpIZXFrRWhJRDNrdzlHUlBIZXNvZmVQUE9INENncEd4TWxjYlFwVlhmTDB0SUN5cVRDLUtpQ0pReHdaQTFTbURlMFZ0eEFhemFrVldxUnBRbmtFaEZPZG1sZ1MzWE5rTzV0UXJFLW9V?oc=5",
      "src": "WSJ",
      "at": "1 Dec, 03:09"
-    },
-    {
-     "title": "Rethinking responsible AI: why human emotions matter",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZTFCOVRKbHIxQ01vVFFRMmZseklHSXA0WEJ1WDc5SmgwWENQSXhNUURJY0kydXZmTFl6M2ZmRTlBbVFnQXVSeGNXa1d2aDJaaHFUemlNZHpzOGttWjgwZFpIY2Z1em01bi1Ed1NQaVhjNUt6OW45YmNudXlDSVNvbGFpcVZyd3JERmdEOW5n?oc=5",
-     "src": "UC Santa Barbara",
-     "at": "1 Dec, 03:12"
     }
    ]
   },
@@ -1200,16 +1149,16 @@
      "at": "30 Nov, 17:44"
     },
     {
-     "title": "India's strong GDP growth shifts focus to RBI's December rate decision",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUdjaWg2WjRNajBuM29qQ0RYZElzWmRKNzJjc1dZTWRoYWd1elZmTVVkVmxFR1VBQnlaLXZhNHdIckdUblZvdzJsUFJaenVFbHQ1THMzR2ExWFRRMS10LWxnMkRZcS02RURnT0FEVzB5RDJucWNGTEFENlY3N3BOd1NlQ3JYYUZka0lDR2Y3T0ItU1It0gGaAUFVX3lxTE1YYTdmVzE0cEVaQVR1bkRueU04SHdTY0VleGc2VVZ4alVxMVk5OTIxRW5NX1ltUkNnZUVvcDBNWXg4VU01SzdlWUZNZHNKOWw4SnZSQU5SX1JmT1dNRnJINVUwTXM2cHN5U2dJS3dfUElkbWJmcGdVOFVpQUFmcmZaamVmWWRTejlxeDVqbXpmN082SlJkTFdnX3c?oc=5",
-     "src": "Business Standard",
-     "at": "1 Dec, 00:13"
-    },
-    {
      "title": "India's GDP grows 7.9% in Q2: Why strong growth may not ease RBI's inflation concerns",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVZram5FU0RtVFNqX1pPdWNGeG96WEtkMVE5UHdLdXNPX1k2M2RpcG9ual9xcVZWWUhXdnhYalNQbHRicTJtdFFHb3Vlal9hY243UkFKMFplUVpHWGwtclYtT1p3WTRKek5nTUpWeVB6NXduYjd6ZV9pS1czS0w0SkJCSTkwTVYyOXo1SzBUZEstdzNmVzlKSnI4MUNoLXo2ZnEtb9IBqgFBVV95cUxOQlBGZ2NiZ3BZLUtlelpvY2ZMZXlOLXluLXNNdlV5R09ZanpFd0pKWUxlbHd3cHlaRE9RS1dpeE93YW42bDNUYks5WDVaZ0VVX2VvSnZMZDFBcThlU3JOV3ZJUGF5elNSODBnMDYxcHJHaDlFLWNHbUVpUTQyOG01RkhMRVJoMG1SSlhFLUU5NXZCM3IxcnBOaEZlWVFxQ0ZPR2RCNFNpb1R2QQ?oc=5",
      "src": "CNBC TV18",
      "at": "30 Nov, 18:05"
+    },
+    {
+     "title": "India's strong GDP growth shifts focus to RBI's December rate decision",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUdjaWg2WjRNajBuM29qQ0RYZElzWmRKNzJjc1dZTWRoYWd1elZmTVVkVmxFR1VBQnlaLXZhNHdIckdUblZvdzJsUFJaenVFbHQ1THMzR2ExWFRRMS10LWxnMkRZcS02RURnT0FEVzB5RDJucWNGTEFENlY3N3BOd1NlQ3JYYUZka0lDR2Y3T0ItU1It0gGaAUFVX3lxTE1YYTdmVzE0cEVaQVR1bkRueU04SHdTY0VleGc2VVZ4alVxMVk5OTIxRW5NX1ltUkNnZUVvcDBNWXg4VU01SzdlWUZNZHNKOWw4SnZSQU5SX1JmT1dNRnJINVUwTXM2cHN5U2dJS3dfUElkbWJmcGdVOFVpQUFmcmZaamVmWWRTejlxeDVqbXpmN082SlJkTFdnX3c?oc=5",
+     "src": "Business Standard",
+     "at": "1 Dec, 00:13"
     },
     {
      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
@@ -1229,16 +1178,10 @@
    "tag": "Politics",
    "items": [
     {
-     "title": "Modi gov’t advances bid to expand India’s parliament, set quota for women",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHprR0s3bHBwTnVVUXNhYjZPaXQzekVVbEFBMXVKVWtTaW1waFIwTUdjem1hbUhldDk0QUtQeWE5V3Itb1B1SVVrb2NUOUJEbFNyR0JiN3IydWJmVWhJN0NYeDR5X2JObHpFa2d2WGNfZHdGZkhfdHBmUEpIS2tzNWd1NkxMZWlsMUNSUWxnZTJfcGMtYTIzLUlCM2V3d05acVZGSmh2UE9ianQ1MnFwVtIBtgFBVV95cUxNUHJtcDk3TFUwU2JzbzRKUVhJOXo3d0lzcnYwSGRHRldnUVBxVi1yVlJhX3ZrVGJqdFRUZnAtZzFpSzFIMThXV2VBT0dwTEluUUd2bU5NMkJVUURSUl9YSTdrZ2VsSnV5ZUdpOEVGX3UtbGRfM2M5NFA1alFzZ3dKOG1oZU1vTkoxckljazdJMWFycEVxNE0xbkN4Ml9ieEs2ckJXYlpfQTE3SkUzVk92a2w1a3RlZw?oc=5",
+     "title": "Modi government advances bid to expand parliament, set quota for women",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUHJtcDk3TFUwU2JzbzRKUVhJOXo3d0lzcnYwSGRHRldnUVBxVi1yVlJhX3ZrVGJqdFRUZnAtZzFpSzFIMThXV2VBT0dwTEluUUd2bU5NMkJVUURSUl9YSTdrZ2VsSnV5ZUdpOEVGX3UtbGRfM2M5NFA1alFzZ3dKOG1oZU1vTkoxckljazdJMWFycEVxNE0xbkN4Ml9ieEs2ckJXYlpfQTE3SkUzVk92a2w1a3RlZ9IBtgFBVV95cUxNUHJtcDk3TFUwU2JzbzRKUVhJOXo3d0lzcnYwSGRHRldnUVBxVi1yVlJhX3ZrVGJqdFRUZnAtZzFpSzFIMThXV2VBT0dwTEluUUd2bU5NMkJVUURSUl9YSTdrZ2VsSnV5ZUdpOEVGX3UtbGRfM2M5NFA1alFzZ3dKOG1oZU1vTkoxckljazdJMWFycEVxNE0xbkN4Ml9ieEs2ckJXYlpfQTE3SkUzVk92a2w1a3RlZw?oc=5",
      "src": "Al Jazeera",
-     "at": "30 Nov, 21:41"
-    },
-    {
-     "title": "Photo Album",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hWDNXeF85U0NOSUtzOFZMQmhVRTlrMkNmeEs2UnVWa0k1SVJhbF9tWHQ3blVQWlFwOGEyalEzaGljNTlBZ2xGOG16Rkc3MVdVN1MwQlVSckNPNUt6aXE1Vld2WGlSUkZiZTNPeTlpc2t1V28?oc=5",
-     "src": "www.pib.gov.in",
-     "at": "30 Nov, 21:04"
+     "at": "30 Nov, 21:42"
     },
     {
      "title": "India news: Parliament to debate quota for female members",
@@ -1247,22 +1190,28 @@
      "at": "30 Nov, 17:50"
     },
     {
+     "title": "Photo Album",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90R0ZJN1ZjRS15MDhIMTRIRHZiMEFnd2t6R1VJZE5fd2hfMER5enpSY3FuSlVhcko5Qm05X0tmUV9Wd1VCMWZqZ2pFRjZQNHE1VFozRkM2MXY1aFFqN2VXYUprd0NrY1BKUnhQN3cwYWFiNHc?oc=5",
+     "src": "www.pib.gov.in",
+     "at": "30 Nov, 21:04"
+    },
+    {
+     "title": "India’s Delimitation Debate: The Case Against 850 Lok Sabha Seats",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdV9YcmhrakxMeHFuUlNlcHIxLVozaGxWbW5rMGk5NGp3M3NJcWRDQ3JPcVgyc0FFdnVzZXljWXhzd0NfOGkwYklEMm10TFlveGRIVFdiNFIyUFFMTDFZM1l4WGtxbFlzWkNILVlDZ3BVU3RQRmxwenRrOGdoS3BuTkNEelpMRWQ2dEVCdXhhNzNFdi1rSDZZNlFpZ2prTzlxbnUyaDBMOU5Ca2pLcUdpbUNqMGlzdlhD0gG_AUFVX3lxTE5iY3Z4dWhHN0x0OWxTdzRYWHpKYzZxeWw3a2lRRjU5Zkp2bndxcm04ZEVqYzFhaUdDcFZTSGtINjFLUlJLbHZMX2FKRTcwYUJtZGdYQmgyWVp6WTRHWkQ2R3dFbVdydmRURFVrakpVVlNQSXNNSWY4cDlVNm5zbjlfTnFHSUw0and5RkI0dHlhY3hXMDJmRjVndmM4WU4wWFBOYWdQVmxTOEJmRXBoUENFQTZCT2JqNEN1MkRlbk9J?oc=5",
+     "src": "Frontline Magazine",
+     "at": "30 Nov, 18:32"
+    },
+    {
      "title": "How Modi Is Pushing to Redraw India’s Political Map",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWlPMUhpOHhqcjJqa3NsbERsOXFlVWlTRjVoUnFFMUQzdmRWTXlDMmlXX0JCTFphTHhxTEFEZW13dG5BdzZrOVh4bktqdE1lNy16bFZrMk9YcFJ5aTdXcU5VQ3JlRGRuYmdsWC1NbGhURFVPRE9ZYko4VU1WTTFaQkc5VEJJdmJmMnlsNzVkMjlnR3dQcXM0ZTFOdzNSRF9TUnU0LU8ybkRJa1lMT08xQkM3aEVfb21jSV94N19LSHNRY2c?oc=5",
      "src": "Bloomberg.com",
      "at": "30 Nov, 12:09"
     },
     {
-     "title": "India's Modi pushes parliament expansion, women's quota to counter opposition",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUV6WUhwMXMzRURLclNjOWcxYXY5aWVEQXo1LTQyaUlFZjV4REgtVGpiZ1hrODcyaEFGMmpOYVdjbzFvYU9IVW82RGUzRlNveXA3MjdGS0VQczlnM3hjRUl1N3R2YjBBVFBxMlg4a2dobWJYNmFocXhvZEZoeldXYUtlNUh3dlRSdUZqOFRDcG1XeWFhdklZWHFUNno3Ri1NcFFGTW9BVDFCaDhPVFZDb3I0WF85ZHZqWlFr?oc=5",
-     "src": "Reuters",
-     "at": "30 Nov, 19:02"
-    },
-    {
-     "title": "Opposition splits as government introduces revised delimitation bills",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0JUYnExc1dCLTdTLS1VXzZWeW05NjdkZXprRmxXYXU3aFdRQXBya1ljOGFjWW5CYXpIemRiaE1BTXVEM1pKQUxCcW56TlVheURmVFRHVHJfSEhBYnROTnduS0lwRnNfN3B2RC00UmR6TUZlWlFGeHl5MFg2eFF6NGhrU0ZCY1pHTUVtclRnV3FtTGs?oc=5",
-     "src": "PRESS Insider",
-     "at": "30 Nov, 14:45"
+     "title": "Centre introduces three key bills on delimitation and Union Territories laws in Lok Sabha amid opposition protests",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONjFqWXF3a1ExSWRYdVA5Z0JhVFNZNkNPZlB3TXJudkNWRVJQb3hGT1BUZWYwc25zYmxSQkFMNDRsZHZQek5sN21hdGI5WVFpZU1PUXZCZUs4cjFpcnppRm11Tm9Ed0RsZXhSNVZoV3h4SDF3cU1HMDdqbnBrYUVTNFRIbmVGMWV0VGg0SlEzc1lQZ21BQThvSXJwaTFwTU5TVW1yQm92VHlEWXhnSnE4ZlZGRDRFbWVJaU1YY2RpNGFfT2g5WnE3cG1UTFhRak5yb2c?oc=5",
+     "src": "News On AIR",
+     "at": "30 Nov, 16:24"
     }
    ]
   },
@@ -1276,6 +1225,12 @@
      "at": "1 Dec, 03:43"
     },
     {
+     "title": "Global Labor Market Data: RPLS Launches Labor Market Data for 170+ Countries",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4NHduM0tiT1U1ZWJ4Q3FTcGo2ck84X21jcFBXcXVSNGU1aEFFSnFWN0U5U0w1RkZ3YUdrek10cjVmZ3JoYWNCRk9PdkJrdTVfS2pUSTctTU15QVVBX2JoOWxR?oc=5",
+     "src": "Revelio Labs",
+     "at": "1 Dec, 01:53"
+    },
+    {
      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0tIZFBrTWdoNkozeDNvLV9mS0dxVHZpNmdnTks3cGtKUk1CT2hLR0FxZFNkUVNieDlzb1NNMUJYZHpJLVd4TTAzdzFuR3pEc2VXR0FuM1hkR2xGZDk5YkZJVWVlOUlDTHpRVXRoWFZOWkRrdXJ0ZGJmSkE5VnlqX2tpTnNyUnFmc1ZnYk9maEJBN0xqdVEzMTNB?oc=5",
      "src": "TechGig",
@@ -1286,12 +1241,6 @@
      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPUzRVZXBRaHpZSXltOG0xUHZFS3hFU2dCZ0VTZGk1MGNCTnRLT3BzZV9hNEZEbFJFbXRlNXk1bDNKV1VESXV3SlpsTTdKS0gyWkdub2tNenhnZG5FSGhYNXZvbDJ4ck5WXzh4bW1YcmdUcUV2UEdmMUFGRFp3b05IS2lwTGIydlB1WlhQMnNJZWNOeFZFVGY4LUF4bEZTcXdoU1p1V1ZqSks3c1dsZE5xaU81NnExc1ZzblBnTE9nTTJMWHAyMlE2enUyYTkxaWtySjJZQXFzNzdZTmpCMEpFUnpoWlprNGJsc3N0MGN1SzZ4UXhHUXRBaVdKUWt2YlVGaTZScGpadXlPQjg5TkdTZzdDZG5fbENfZGfSAZ8CQVVfeXFMUG9GNXVCVjh1RUs0cXlWa2NGT1JYdV9JT2Y3Q2lDLUoxZDI3blMzWlVzaXdkaUV1SFJSMDVlTGNoQ1cwQ19MNld1LUlQaTZRSDg2ZExmM2ljWFY4SFpWVU0yZkV5MzBQa2czRlRZaEtxNDlJT25QSURINVBJTzVBcmI5Rld1cnpKOE1iVzZIbUVRdGRGNktUZ3NhT19ETjlsYWNDdzhvVEJXQkE4TWtJSkFxSm5fSjBhV3l2dDg3dUJCdVNyc2RiODdiV05BbHg3OVZmTXBzQUwxblFqbnI2Sm41b2MtUW9RMU5YMkNucGx1Rmt1TW9ZdXdJSlNIMXdkR1JqRkFobnEtSFZjLVdpa29ydHVxaFFRcjNRMVhIdHc?oc=5",
      "src": "The Times of India",
      "at": "30 Nov, 19:12"
-    },
-    {
-     "title": "RPLS Global: The First Monthly Global Labor Market Report",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4NHduM0tiT1U1ZWJ4Q3FTcGo2ck84X21jcFBXcXVSNGU1aEFFSnFWN0U5U0w1RkZ3YUdrek10cjVmZ3JoYWNCRk9PdkJrdTVfS2pUSTctTU15QVVBX2JoOWxR?oc=5",
-     "src": "Revelio Labs",
-     "at": "30 Nov, 21:58"
     },
     {
      "title": "Mercedes Exit Scheme 2026 Offers Rs 4 Crore for Quitting Job; How it Differs From Layoffs? Check Full Severance Package",
@@ -1329,16 +1278,16 @@
      "at": "30 Nov, 11:02"
     },
     {
-     "title": "Noted Haryanvi actor Suman Dahiya, husband arrested for killing woman in Delhi over 'affair'",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUUlhYlFoQl9aTHZDbUNhRG45Z0NNU3RzVjlqSk5HTElhUkw2S2EzWnAwNG5Ca0NJZnA1SXQyNEdNeVUtNTZ5TmdyUC1Odi1fNW1WSUtiTjJiVFBoM3k3YUU4bEVQUmxKVWlDeWFNWkhwMENDZjJkZGFEVVdQRHh6OEdhN1VGQW9iRlZCSjJQb0pfYnYzM0JBUGcwN2Q2c3ExNXNSRWh0OVdPSU9lRmNJem5OWlE0S2J1RzZ3dFAtejZJczAwbTdBOUt2NF9aZ3dYbTNKS0J4WnU3dzNoWksyb05ZVUdxX1hpQTVvTGlYRkdLUGZ1U3Fj0gH8AUFVX3lxTFB2bW0wNWhVTWdqS2NRYzYtejBBcEdsT1djN2xpdkZka0REbGZjcDFmM1ZaSDJpeTNkdnVmRjBMSVdvU3NpLU90M09FdWdFQ2FJQ3VTV1ltMkxYNlpiN3N0M201cVFvODBvMXU1ZVRUOFlOa2tGdTd5aGZlSGswSUxIa0lGSjZCRnFJNTFZMnZ0Tjh4Qi1nTGk1X2RpMGVLX1ctb29aaVZBZGc2a2hXYWlqNS1uOExtai1yeWJDYlA3RHRMVUhra0Jfc0FVTFlWNDlJMlZuTERwd183X2dXb0hJNWEyLVVyTElhUDBYT3VKRGNEWHZBbFFNLUFEcg?oc=5",
-     "src": "The Times of India",
-     "at": "30 Nov, 09:58"
-    },
-    {
      "title": "Haryana DSP shot by neighbour while feeding dogs outside Jind home, accused held",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY19DdGlxZ3lpaXY4alVOVHZBX1dnTU9XQXhPZTdwVkFMd1lvalVJVXRuZmJYdkVHN3Fuc093S01oSFBycUxjQjN3ZzRvX19GSklSS0JnRGNXTW1BNGNaWFY1Y0hVQ1h1WkM2eXdNOFh5eENTN1YzRzV4cWVXQTZCeXR6V0RBT21fSGpZS2tjbmc0Nl92b2ZWMzQwcF84RTdSUGttNmFXSG5CTWtmUkE4bG9nb0o5VTNaVWZTZmRCUjI0U0RjQ3dBTWdVeExGRFJTTTQwaTJmcl9vTUHSAdsBQVVfeXFMTWNfQ3RpcWd5aWl2OGpVTlR2QV9XZ01PV0F4T2U3cFZBTHdZb2pVSVV0bmZiWHZFRzdxbnNPd0tNaEhQcnFMY0Izd2c0b19fRkpJUktCZ0RjV01tQTRjWlhWNWNIVUNYdVpDNnl3TThYeXhDUzdWM0c1eHFlV0E2Qnl0eldEQU9tX0hqWUtrY25nNDZfdm9mVjM0MHBfOEU3UlBrbTZhV0huQk1rZlJBOGxvZ29KOVUzWlVmU2ZkQlIyNFNEY0N3QU1nVXhMRkRSU000MGkyZnJfb01B?oc=5",
      "src": "India Today",
      "at": "30 Nov, 12:13"
+    },
+    {
+     "title": "Noted Haryanvi actor Suman Dahiya, husband arrested for killing woman in Delhi over 'affair'",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUUlhYlFoQl9aTHZDbUNhRG45Z0NNU3RzVjlqSk5HTElhUkw2S2EzWnAwNG5Ca0NJZnA1SXQyNEdNeVUtNTZ5TmdyUC1Odi1fNW1WSUtiTjJiVFBoM3k3YUU4bEVQUmxKVWlDeWFNWkhwMENDZjJkZGFEVVdQRHh6OEdhN1VGQW9iRlZCSjJQb0pfYnYzM0JBUGcwN2Q2c3ExNXNSRWh0OVdPSU9lRmNJem5OWlE0S2J1RzZ3dFAtejZJczAwbTdBOUt2NF9aZ3dYbTNKS0J4WnU3dzNoWksyb05ZVUdxX1hpQTVvTGlYRkdLUGZ1U3Fj0gH8AUFVX3lxTFB2bW0wNWhVTWdqS2NRYzYtejBBcEdsT1djN2xpdkZka0REbGZjcDFmM1ZaSDJpeTNkdnVmRjBMSVdvU3NpLU90M09FdWdFQ2FJQ3VTV1ltMkxYNlpiN3N0M201cVFvODBvMXU1ZVRUOFlOa2tGdTd5aGZlSGswSUxIa0lGSjZCRnFJNTFZMnZ0Tjh4Qi1nTGk1X2RpMGVLX1ctb29aaVZBZGc2a2hXYWlqNS1uOExtai1yeWJDYlA3RHRMVUhra0Jfc0FVTFlWNDlJMlZuTERwd183X2dXb0hJNWEyLVVyTElhUDBYT3VKRGNEWHZBbFFNLUFEcg?oc=5",
+     "src": "The Times of India",
+     "at": "30 Nov, 09:58"
     },
     {
      "title": "Sherlock Holmes of Keralam: Crime branch SP M P Mohanachandran retires after 35 years of service",
@@ -1364,10 +1313,16 @@
      "at": "30 Nov, 15:32"
     },
     {
-     "title": "How Israel’s rotating PM plan might work, as Netanyahu courts Eisenkot",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX1M4TjYyN0tSdlNiYkhNWW8yTUdoTTBESFhNbnhhT3pMSGRwX0JqckxtWTVURDFFUzJXdmlmLVB0dFdqMGZ3RndXTFRYMy1tZzhrV1VzTTdPNjVVcGRwSl82YWlGUUlVcXIxb0w4Vk5Ta19jZHFkS0JTZU9ZM0VmZDMxN3ZtSjVkSXYwcG5zS01LRm1SUVZFS2loa0VIeUxWdkEwQi1lYzR2MFhZamZv0gG0AUFVX3lxTFBoQUpIVEFuWEVyQm5TYVhya2dqanIzREMzOTVvMm5yUlVKTWVDeFFXUk0zY0ExOVpmV0UyUjRfUE53M083NGcyZ3FvTkI3UkpISHByTjhqenp0VFVfV3Q2eTEtWjg0S0J1R0ZJUm9MN2FzbkZEY1h3UmJjc1g1Q21UMVdvaVdsd05lT0s1V1B5Y0RCWXZWLTdDaUNtRkFZVVdpT3FERVJ4ODhoSkx4cG5ycUVjcA?oc=5",
+     "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN3ZlSWFnbU5FQWoxMXNDWjVUanI1Sk53S1hOekd1aEYxVEppM0tiV2ZDdTFIVFRZRVVOalowdXctRTBFclhiOXFFdmU3NkpQUk9MYm1fLUNsYTU0dnZrT3JSNTA2X2xETTF4UzZ3VTc2UzA2aHI5M1ZKOXM1MjhFTlpqYkt1cnE3SG1YRHNsbDJVNXNQUWRiUkY3QnJvMG1tb1FV0gGoAUFVX3lxTFBsbzhXMG4yV1h2ME9JczR4aGxEb09fWnFJRTZNRmVkMmRhMmJkbko0SlM1Z09sTGp2RDlobUQyNWp1Y2tUS0dqdVVjckxZc1Vsci04aWszbExGeS1TUXprMTdsdk9YRVlKRXEwcDdlQzVwUi1mN2p1VnV3TDl5MVlXQklaaGFSVGk5aG9hTGY4bV9pZlp6WEhkclh3WmNtZGc5YTR6dUVLbw?oc=5",
      "src": "Al Jazeera",
-     "at": "30 Nov, 17:51"
+     "at": "30 Nov, 15:29"
+    },
+    {
+     "title": "Bennett said to tell Eisenkot he won’t agree to coalition before reviewing Yashar-UTJ deal",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEdxTDF2N1FGT2tzR2NEM0Q1V0tRcDZraDFWQ3NlWTFhODI4cWhONGYyZ3NRN2lpdmNPUE1FdmlYalVMUFdiQW1QcUh3R1gxMmQyb1JKbTdVcC05MEU4R1YzYVdCQUZ3VnJheUx5U29wXzBSTXFsUkRmcTRZWlh6TFZCR3ZLOEpCOGVFZFItV1ltR18xZWxIclNQYXJSVXdTS0JfMVZFVXp0RDUtd1VMMFhjWDQ4Um9wLUJINtIBwgFBVV95cUxOb3dGZE9rT3UwNmxQVlh2S3lZbklhbTZIMUhna1hYd182TUdwUGZpX0FJOHQzQktrTEJ4dmxHcTBOZS03TElOZzh3NW9nMVM1R2hFdkZwLWhCckpGZUhsRjZmeU8tSTNZS19vZHBuMGJMMGVXLTFnNW9lR195cUQ2N29tVTIyZ25LWjhSLUdOQzdsNWRGeTBTamhvMDJLYkdyMG16dkRuc1FySjctdUloaTlOdTkwZlNxT1NSclNRdTJFUQ?oc=5",
+     "src": "The Times of Israel",
+     "at": "30 Nov, 16:52"
     },
     {
      "title": "Spain election 2026: Pedro Sanchez defeated; Europe loses its loudest left-wing leader",
@@ -1380,12 +1335,6 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZHdSbjlfVEVCbUdEcnotV3QyZE1XaXRweWUzVVhWcHJBYzNtOVFFWWJqZzE0aHkwci0tUlVzcTlscXlZMXRiZHZrVThOZ0lWY0VNc3pIeVAtdzhXX1Uwbm1SZzY3RTRkZk83RDZ4NGV4SHBSbnhCWlRsa3hLWEZ2RXl3TjZUQnpXU2VuRFpHYi1tcGJTRTNOWWRQcnFiNlZFeGtpdWQwNnBnQUpwemd0T2tHc19qTGlaQWVLeC1rdnZ0blVJ0gHXAUFVX3lxTFBUSUF1eDBWbE9tOVp1cjdwanJkY29SUHNBNmdHdFFhQUVmWnlVQndQaEt3QzRnbHIzZVdwalFRNW5TcUJ4am5iN1pnUWhpUVdPVllRQmQxWHJLVHlkVWsyZ0lzajl1ZTEyaFpwRUhNaGdpU0VqLUxQdThYWmJybkVRU1JiUjNoLWkxUnJFU0RSeWhaUGw4VFBjNHh5RlJZZHR2WXR3TXRRazItQ09SQWVYT1djSmN2MTlvZFRjdVluV2ZzTDU0N3F0ZGMwREN3QTkxSHl6Umd3?oc=5",
      "src": "Gulf News",
      "at": "30 Nov, 21:25"
-    },
-    {
-     "title": "Trump Says ‘It’s Possible’ Iran Used Musk’s Starlink During War—After SpaceX’s Denial",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZjJFd2VjMHAyS1R5MUVZMUt3R2xldFd5TzJ2YVFEV1FSR2s2MFpkaFRab2o5ZDhrbEZwODZvT3BGV05mdjBQLXJrRUdOWnVfRmZPUGVFWC1HUzZuMzJaZ0dKUVBSX1VNRUhPc3BkSkF1ZEVqMldoT2hGakktWjhNNE1WbjV2VFl5c3A4SEVlLWIxWU5GakxHWXc4YWtZaVpHdjA0a2M3UWdIblFaRlNFR3JMR0R2QjFjNlRWcklXaGtJVThNOU5kUlZLVEV1NkE?oc=5",
-     "src": "Forbes",
-     "at": "30 Nov, 12:56"
     }
    ]
   },
@@ -1399,16 +1348,22 @@
      "at": "30 Nov, 12:30"
     },
     {
-     "title": "VinFast's 2027 India game plan: New EVs, electric scooters and compact cars",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQnc1bGNjNl8zc3pBN3g3Z3lTSnprWEh4bGV1ZVlJODF3akJxaXlNRWltU3RRMzR4ZTBUdmFFb2I4UldUQXQ0SHphQTNZUGRmVWh5dWFGWlhrRG5NTXVUVXlPZ3pOeDU2WnFiTXNSQlgtYXhyMkJaZDRDMVJ4R1B0RmNtYk9TeW1lN0tFTDEyUjZlVXAwZ3lIX0RScW93SmM5QXdtQm0yWmg3OTc4UHIzZDNpT2FfYUc3QTBwcXFCdlo1aXFhaEZWVUhma9IB0AFBVV95cUxQSzM3d0RhT0hmeFl6TFZvNVdibUlEdkNRLXRhWENtbXFwdkNUSEFwR2s4WFdmLVlqZkktT1dJMzJISGRMMmxmWTVQa1V2aDY2d0c4RENHcThBOERhY0NNQW9DakVIWVN6VW9YVnFqVmprTjRqcUNnbXJDRjJzVV9jQW1XcHhlZ3QwVTBYTG5MVm8yV2RhbUVNMXJOVTNuVS1qMHpwTUpyakxQeVVFZUNwUTA5RGhKdjBfcGZjanVBRDItRndoTDNQXzVUVkUtTE41?oc=5",
+     "title": "Manufacturing Momentum:Building a Self-Reliant India",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRTUJ1QUdGek5RQVY1aGE1elJxMkJSSWtOalhOYXFyVFdRXy1NSVM1WlB4RHZRUFVSVGVwazlhUkJFRG5ILXVTYVB2ZnI5LVNUUGtRNExCNGtNYXJ5OVkxOEV4OWNlb1lWODlfcVU2TncxYlBvUmc?oc=5",
+     "src": "www.pib.gov.in",
+     "at": "30 Nov, 23:39"
+    },
+    {
+     "title": "How China's BYD laid groundwork for first European car plant deal",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZDlrQmhJODdHVTltNWNVZWo5cm0tV3dWakJiOGZfbUFlb2RGcTA1YVFpNkJqRGlJZ04tTWxvZWg4cENMb3NLS0tQMFlGRHJMeGdLWkxuYWU5dGxGM09oVVRWOGMzWXBndlZaRnV0dXZyWjdzYTRvXzZQZXVPX0wyd3VSZDZqUFZMdGJUSWFCQ01VN3YxcjhiNHBvT3E1dTN2d2UwUkY5d3djMWZOR3JhSFc3Q2EyeWVXVnczeERENW4zZGFBMlcxMXBVTzh0WlNtWWdoYWNR0gHbAUFVX3lxTE4zSGctMEVPOG5tWS11ZGVUekg1dW5OVHdyOV9lMEs3d0x3cXFtUy02RXV2TVZ0bWtreWoxQk0wSUdvRzdOaFh4ZnQydFYyb0l5akJzVXlwb1RrbzZtNkE0VWVXeTVfRUswYklCUXAwUmVLbExDdTBzaUNzVGdUVnZRaWsxd2xwa2dUWENHczFPWXpNM3psOHN0UE94Mjd5T2Z3VmZkT05LVHlnQkJxdGgySXZ0U19nNjU3QW5rQmJGSTZ1Vm9tVjJFVVlfOTVoa0F6Z3FBNWJzX1RFbw?oc=5",
      "src": "ET Auto",
-     "at": "30 Nov, 14:57"
+     "at": "30 Nov, 22:14"
     },
     {
      "title": "Role of green hydrogen in India’s mobility transformation: Prashant K Banerjee, Former Executive Director, SIAM",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTWY0ZV9Tek81YnktS2NuZEdFSXFhNkFPZG5MemJBN1ZVdndsTEtXUk9tTzQ5ZUVsbkNVUDhQVkljOVhvcXQ5ZEVhQnoxTkRMZU1ZdjhmemZtMXVhTnBIYVBvY0YxNTFtN2J4ejNuTnRad2JKMUdGeXo3QUU0dmNPb2dISENoNThmMTNWcFB5bERLNlE5ODFSejZhSHhxU0JDM0g5SHlXV0FKT0M4eUgyZ0pwdXRZVVJzZnlqT0paVDN6WTRVQ0M0elRRY19uRTJnMzRzanF4czltdUN1bE92UE9yNWJWaFU2NnZTdy1idXNVMlnSAfMBQVVfeXFMTk1mNGVfU3pPNWJ5LUtjbmRHRUlxYTZBT2RuTHpiQTdWVXZ3bExLV1JPbU80OWVFbG5DVVA4UFZJYzlYb3F0OWRFYUJ6MU5ETGVNWXY4ZnpmbTF1YU5wSGFQb2NGMTUxbTdieHozbk50WndiSjFHRnl6N0FFNHZjT29nSEhDaDU4ZjEzVnBQeWxESzZROTgxUno2YUh4cVNCQzNIOUh5V1dBSk9DOHlIMmdKcHV0WVVSc2Z5ak9KWlQzelk0VUNDNHpUUWNfbkUyZzM0c2pxeHM5bXVDdWxPdlBPcjViVmhVNjZ2U3ctYnVzVTJZ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSzdKY0xUMzl3eVR4dk5aRjhXLWYwZnBvWG1aU25mQnJRSmItUlI3Y2pkd3lTUDM3LVpYWDFSQTJ4aVVzM1FGSWRXU25VZ0h0V2FHc1hxTEJKOVZTVlA4WnNNUkhpR2paYXgyN19YVWVCQTB3eTdRbFBiWENUVXFSZHUyczQ4UVJzdGtEWnJRZ0V4S2RLRVprWlpFVGJRSzBBS3JkaHY3bGRRUjNoYmZyTU80ckJCdkxUYjFKS3ZrLXg4aE9hOU5HdGNiVmJzRFFqNEVKX3V3ZXM3b1o1eUZiQU1uX3g0LUoxRmotS9IB8wFBVV95cUxOTWY0ZV9Tek81YnktS2NuZEdFSXFhNkFPZG5MemJBN1ZVdndsTEtXUk9tTzQ5ZUVsbkNVUDhQVkljOVhvcXQ5ZEVhQnoxTkRMZU1ZdjhmemZtMXVhTnBIYVBvY0YxNTFtN2J4ejNuTnRad2JKMUdGeXo3QUU0dmNPb2dISENoNThmMTNWcFB5bERLNlE5ODFSejZhSHhxU0JDM0g5SHlXV0FKT0M4eUgyZ0pwdXRZVVJzZnlqT0paVDN6WTRVQ0M0elRRY19uRTJnMzRzanF4czltdUN1bE92UE9yNWJWaFU2NnZTdy1idXNVMlk?oc=5",
      "src": "Indian Chemical News",
-     "at": "30 Nov, 17:19"
+     "at": "30 Nov, 17:18"
     },
     {
      "title": "Upcoming Car Launches in India – December 2026: Honda ALPHA, JSW Combat, Mahindra EV and Volkswagen Virtus",
@@ -1421,12 +1376,6 @@
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNc05hbXltMzl1czdZeHptNVAtU1ZNdnhxYkpyMVVrM2szbjZDbWg0dlFUcnVXQ0U5NHdvdkhMZFJPNk5IT2hfdUZlcm1XLVFuRjVYeGdIVVZYMFZYM0tnclpYRFJNWmhUbEtfcjlQVTFSOURMM1VybHowVGtiQ2xHRWJMSmd0WGk5Qy1Eb29hM1RaTkxfU3V2d2UyNGNqUWhadXNmMzV0eWpNWmItcTZaWGViQkNkd0ZvTFdfRmt2UTlLb0pEWWRiTGpRMnJxQjZkYVJLQWpiQjYzZmdYUlEyZU9jdEFZeEpLMnZUeXZBam9IWVRrRjNoNnNyY9IBgwJBVV95cUxQclF3S3VRdktQejMzYnl1NnF0WEJnRnZfYnoxTzJjS3JxMW5qcHhFb1JyTTlxdzJRT3RHTnlsckRUM0NHVnFwbXg1LVRRckJ5eE9LOWVKWW9WYm9Ibm5RZTI3cFdRZWZpWTN1TjNUN3dqUXNRNVBZZFlkMGUtQng0elVtQjd1N3lmVElUQlM1b2JsdWt4Q2l1ZVFCX0tTTGNQdTJLVWYxUDVkUEQ0TFYyS0FmSlN5ZnYzbWk4Y2ZDR2dqTVgwblc1SHhHZWpTMzByeENUaDMwRGE1dnpZbHQxMGU5ZFd6a3FKNXduTzh2Y0N1ODF0ZDJnSDc3YzNQT2JtVUIw?oc=5",
      "src": "Autocar Professional",
      "at": "30 Nov, 13:21"
-    },
-    {
-     "title": "Manufacturing Momentum:Building a Self-Reliant India",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRmtvLV9MbC1nX2RudWdiZ2xQUnpCRmtTTU0xNkF2eV96Zi1kUUhkVjlrMWNGUkVKZzZXRUdEQjN0eGZRS3AxSm1BWC0tbnVHOXU2LUJDNlR1eDVpY1B0N09Ga01xUG9XSzVRejNpOHRvREdBS3c?oc=5",
-     "src": "www.pib.gov.in",
-     "at": "30 Nov, 08:35"
     }
    ]
   }
