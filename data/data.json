@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T21:20:54.734Z",
- "label": "9 Dec, 02:50 IST",
+ "generatedAt": "2026-12-08T21:38:41.954Z",
+ "label": "9 Dec, 03:08 IST",
  "markets": {
   "indices": [
    {
@@ -103,16 +103,15 @@
    {
     "name": "Silver $",
     "g": "SIW00:COMEX",
-    "price": 45.62,
-    "chg": 0.56,
-    "pct": 1.24,
+    "price": 45.22,
+    "chg": 0.15,
+    "pct": 0.34,
     "spark": [
-     45.06,
-     45.62
+     45.07,
+     45.22
     ],
     "fx": true,
-    "ok": true,
-    "stale": true
+    "ok": true
    }
   ],
   "sectors": [
@@ -155,7 +154,8 @@
      34655.9
     ],
     "fx": false,
-    "ok": true
+    "ok": true,
+    "stale": true
    },
    {
     "name": "Pharma",
@@ -224,8 +224,7 @@
      953.95
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    }
   ],
   "global": [
@@ -267,7 +266,8 @@
      7257.08
     ],
     "fx": false,
-    "ok": true
+    "ok": true,
+    "stale": true
    },
    {
     "name": "Nikkei 225",
@@ -280,8 +280,7 @@
      60012.33
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Hang Seng",
@@ -294,8 +293,7 @@
      22552.78
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "FTSE 100",
@@ -308,8 +306,7 @@
      10951.74
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    }
   ],
   "vix": {
@@ -352,7 +349,8 @@
      665.7
     ],
     "fx": false,
-    "ok": true
+    "ok": true,
+    "stale": true
    },
    {
     "name": "Nifty Next 50",
@@ -393,7 +391,8 @@
      149.54
     ],
     "fx": false,
-    "ok": true
+    "ok": true,
+    "stale": true
    },
    {
     "name": "Nasdaq 100",
@@ -518,7 +517,8 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 16.3
+    "pe": 16.3,
+    "stale": true
    },
    {
     "name": "ICICI Bank",
@@ -547,8 +547,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 11.5,
-    "stale": true
+    "pe": 11.5
    },
    {
     "name": "Bharti Airtel",
@@ -591,8 +590,7 @@
      262.15
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "M&M",
@@ -666,23 +664,21 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 42,
-    "stale": true
+    "pe": 42
    },
    {
     "name": "Bajaj Finance",
     "g": "BAJFINANCE:NSE",
-    "price": 1087.9,
-    "chg": 27.4,
-    "pct": 2.58,
+    "price": 1080.5,
+    "chg": -7.4,
+    "pct": -0.68,
     "spark": [
-     1060.5,
-     1087.9
+     1087.9,
+     1080.5
     ],
     "fx": false,
     "ok": true,
-    "pe": 31.3,
-    "stale": true
+    "pe": 31.1
    },
    {
     "name": "Adani Ent",
@@ -701,21 +697,6 @@
    }
   ],
   "gainers": [
-   {
-    "name": "Bajaj Finance",
-    "g": "BAJFINANCE:NSE",
-    "price": 1087.9,
-    "chg": 27.4,
-    "pct": 2.58,
-    "spark": [
-     1060.5,
-     1087.9
-    ],
-    "fx": false,
-    "ok": true,
-    "pe": 31.3,
-    "stale": true
-   },
    {
     "name": "ICICI Bank",
     "g": "ICICIBANK:NSE",
@@ -757,8 +738,7 @@
      262.15
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Infosys",
@@ -772,7 +752,22 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 16.3
+    "pe": 16.3,
+    "stale": true
+   },
+   {
+    "name": "Sun Pharma",
+    "g": "SUNPHARMA:NSE",
+    "price": 1920,
+    "chg": 5,
+    "pct": 0.26,
+    "spark": [
+     1915,
+     1920
+    ],
+    "fx": false,
+    "ok": true,
+    "pe": 42
    }
   ],
   "losers": [
@@ -837,23 +832,22 @@
     "stale": true
    },
    {
-    "name": "SBI",
-    "g": "SBIN:NSE",
-    "price": 1123,
-    "chg": -6.8,
-    "pct": -0.6,
+    "name": "Bajaj Finance",
+    "g": "BAJFINANCE:NSE",
+    "price": 1080.5,
+    "chg": -7.4,
+    "pct": -0.68,
     "spark": [
-     1129.8,
-     1123
+     1087.9,
+     1080.5
     ],
     "fx": false,
     "ok": true,
-    "pe": 11.5,
-    "stale": true
+    "pe": 31.1
    }
   ],
   "breadth": {
-   "up": 10,
+   "up": 9,
    "total": 16
   },
   "trending": false,
@@ -920,8 +914,8 @@
    }
   ],
   "insights": [
-   "Breadth: 10/16 stocks up — mixed today",
-   "Top mover: Bajaj Finance +2.58%",
+   "Breadth: 9/16 stocks up — mixed today",
+   "Top mover: ICICI Bank +1.39%",
    "Weakest: Adani Ent -1.8%",
    "Hot sector: Realty +2.03% · Cold: Bank -0.17%",
    "6/8 sectors green today",
@@ -981,10 +975,10 @@
   },
   {
    "tag": "AI",
-   "title": "Learning in a feedback loop",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwQTBBb0swbE40ZEdLNFQwdnF6QjgtYzdiTmlWR1pDb1RaZlBTZWR5Q25rM0JTdVVTNHlFLVp2OFlEYTlpSEN6Nm1rZzl6QWw2Y3NOQ3lKWl9JallsZUFYOFdhV1dnYTU2c19xb3BlRm9PbEpzME9oRnBYWlU?oc=5",
-   "src": "Deccan Herald",
-   "at": "9 Dec, 01:00"
+   "title": "AI made a quality recommendation, but who owns the decision?",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRXBCZ0xkS1VJNGlXX2ttLUlRWTJGaXdOU0piOVFhaDFMVDg1UHpHSjV2cjhKbVJTTzc0d1Z0ejd0SHF0N0FlbnV5RkxUNUp5YnptRi03c25mZ0oxcHEzLW0wS0pkZlVQOUpNTUsxYk1xN3VMeW9qdlAzdHp0N0lYUDBZSndWd1A1Nm9Oejc3ZndzQjNpWnVNTGIwVUdvWXlrdDFzLU5iR1FCMG81VWFNMHRsdUptZGJmRk1kSzRBU2JiYU5wS04tT2NGamZuVW5sdDR1UmNmOA?oc=5",
+   "src": "Putman Media",
+   "at": "9 Dec, 01:51"
   },
   {
    "tag": "Economy",
@@ -1046,16 +1040,16 @@
      "at": "8 Dec, 16:36"
     },
     {
-     "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeWhIQTNmWUFUUC1Rc1pqaERKV2dPWm9GQ0ZfZWp6MGFfZGVZalRsMzh6eTh1ZGo1UHc2Qi0xX2xFNGlma2RfanUyLWNrdG1yOEtDeGVOaWdvS3RkeFVfXzNpSlpMbm1jeXNYMENldjZFUnVqZTVGME1xcExQSUZ5TWNBWdIBiAFBVV95cUxOb3l3cXh2UUhNdkpCSWZJYWYwRkZYYU0zQ1ltVWhiQzJINGtqeTdObldGM0JYM3B5NWw2YU9jS1A4alhCaEtUakdvT3R0bUtSUUg1ZmZ5TjBzQmVURXN5RTdBM216YlFFUDVDZWNkTWp2YnFXamkweUVqWks2R2hqNlo1QTA0N3ZL?oc=5",
-     "src": "CNBC",
-     "at": "8 Dec, 10:18"
-    },
-    {
      "title": "U.S. International Trade in Goods and Services, October 2026",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaHZ0TUUtTmp6SERNWUFjYk1qVUZOR3RjUXVOT1kxamgxODJyUlRHWmdNMklmTTY2a3E5cUV4VV9ZSGtrNTlZekZUcFQ1ZVBibnRDYmdhSmt6bFh4YzlhbjdDaXFfZE1NTGhjNUVGYXBLTGtTZ0Y1eFJNS252U0xtb1dMYTRhVWZzOFBrT1dTRjBJeWhsdDhlWk130gGfAUFVX3lxTE5jSkw2OTdVQnlxRkxNdlc4VmlQSzBFQTFubnBUcV9TZEhYQUVDN2EtLWp6RWhKQjJUMjdhUzlKRVJabGJrakEtYTF6aExmQTFLbnBwYzBjeExUclpkbjktcEduNTdqYlJIcTNTd0JRM1dETEk0TUZpUGxTUHVLX1NDNldPWnZKc0diSFM2eTRtZFhncVBDRnY3bmNPbGdnSQ?oc=5",
      "src": "Forex Factory",
      "at": "8 Dec, 19:50"
+    },
+    {
+     "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeWhIQTNmWUFUUC1Rc1pqaERKV2dPWm9GQ0ZfZWp6MGFfZGVZalRsMzh6eTh1ZGo1UHc2Qi0xX2xFNGlma2RfanUyLWNrdG1yOEtDeGVOaWdvS3RkeFVfXzNpSlpMbm1jeXNYMENldjZFUnVqZTVGME1xcExQSUZ5TWNBWdIBiAFBVV95cUxOb3l3cXh2UUhNdkpCSWZJYWYwRkZYYU0zQ1ltVWhiQzJINGtqeTdObldGM0JYM3B5NWw2YU9jS1A4alhCaEtUakdvT3R0bUtSUUg1ZmZ5TjBzQmVURXN5RTdBM216YlFFUDVDZWNkTWp2YnFXamkweUVqWks2R2hqNlo1QTA0N3ZL?oc=5",
+     "src": "CNBC",
+     "at": "8 Dec, 10:18"
     },
     {
      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
@@ -1134,22 +1128,22 @@
      "at": "8 Dec, 20:41"
     },
     {
-     "title": "'I'm also waiting': Jaiswal keeps cards close on IPL future",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRjVoSklyNXliYzFZVk1fVmZMdHh5RDNkb0NvcXdHMm9ldkNPckg4bkZ2WmdBcEpLQndYTXNQa29LaElsalpqalRkQnFRR3g1eE1XRVVSY1NwWklWMG9xU28yLTI1OE02THBUa1NIOUxPRlJkQmhlaEN4YkZlNDEwQlR1aDF6WmhsdFc2MTZucy0zbjg0MXFuVG5BUHk0dFR3UWJiMU55WDZQcVQxSkxXMHY4Ri0tV0x4ei1JS3Z3?oc=5",
-     "src": "Cricbuzz",
-     "at": "8 Dec, 17:47"
-    },
-    {
-     "title": "Esha Singh named ISSF Pistol Women Athlete of the Year after stellar 2026 season",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DUm15QnIwN3QzODFwbFBsNno1ZUdWR241RmN0QmZ6WmFZSDV6b2ZhR3Y1THYyWFdIZ0xBNUUtVDRjbWVjTkFySXJhcTYxbF9xbDdLRlpha1EzT2lsOFFpOGFVc2Fwa0RDdUdFNXNhWXZVZw?oc=5",
-     "src": "Olympics",
-     "at": "8 Dec, 13:53"
+     "title": "'Score 600 runs': Sanju Samson gets massive IPL 2027 target to revive India T20I hopes",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaVU3OGVJSTBXTHJUMktRSXF3RjRkYm1iazMzRVh5WFZmazB2ZlZMMGZzai12cFE1U2pfUXlZSXdQaGlZbmdMMWdpRFAyWUFoa2hvTUxpUHh2bkpCeE9LOEdNaUpDMjJlQUJrXzlwdFYzXzNCd0o4Z29PUjl3QkMzRjhOX2dXZ2xuYTAzMFRsU1cxaHFlQXlUcTFMUHZ4Z0pLWmVaUmtKY2U5RDR6V2FodXJXWjdYeWMxZGZrN3FHRnZJMDN0T0JKc1JUQnBjOHNSU29WUXFFSUN5aU40dXdNclE4M0k3Q0dtM2RfWVBxc2dwX00tb05Qd1hXdU1EV2I4QkJz0gGIAkFVX3lxTE1uenQ2UGFqajl4Q1d5eGgtOUtXT0s0LUxJMUtYbEowTFo1R25KVTRHNklMUTZpbEk5X3preDFnTk5raWpuSUhjNU5fR2ZrZXRwR1VKSnlqTEc3d1Fqam42RzRicXItN3UwU0duQlplUmhycEJLbkFHRUJ1M2pDSWY2Z1RRanlFS2FCU3lSWURHS05icFotWHQtM3B6amZoQ0pSVFpWRU5Rd3dNTWdFWE5ZTGt4Sk9lQ19HckNVSFFZMUFIdW1wbG5mT2t3UGZxZ2oxZFFPczV5VE1qREhab1dHZnFWeTB4U2liTDNFUU9XVW5GZXJIN09ZWW1jbUkxSXFORGlWbEFBdA?oc=5",
+     "src": "The Times of India",
+     "at": "8 Dec, 16:04"
     },
     {
      "title": "Chennai To Host Historic BBL Opener As Perth Scorchers Eye Indian Investors",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEY3RllKUkxpajhwZi1hdkJ3dXdWeHNwQVc0VFFtOEgtLXNVS1VMN1JfOURaakxfc2wyTVMxMzFsSHRaMHhsNEFBekpvVU12SHFSWjB5RUxScGx0bW1OWnNlX19iV0tSZE5VQTJLTzB4OVU4clhGV3QxaUJhZ0tMcWdjT1FWMzJkaElLVXVqZ2VSdUFELVUzSzBsc0FLblhXZll5THFrampobnNBV3l6M0FzTm1KSUJVT2JhZm51ZnpUZ9IBxwFBVV95cUxQTkxIVng5dmhyTFdUeXdyVUp3b3FBampPZ2ZOMzZ4LUhubU5fN3R2Z09qUDNDRTA5bTkzQWJQTTN5c25xTEFpZlFzN1ZYVF91aUs2dHp2a0JrODZrQVh4RXNKc2hsbkVIenZRMDNWdDBaR0dQcFExdnQ0M0xtc004bHJuYVRVRXc1QlUyXzN5UGxyMnAyUEZrYTk1d3YxVjhFa3NlUnR6cVpJazBuOFdfYlZUQWUyRm9VemxGemplX2thYmNHTVlJ?oc=5",
      "src": "Rediff.com",
      "at": "8 Dec, 14:07"
+    },
+    {
+     "title": "Wolvaardt: 'I feel like I would be well-suited to Test cricket'",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTEQ2RlJrTFJrVTVDWGlkMFNoRkYxY1Y1TFJQNzZVN3NMcDVGV1dPZjFTUXJpY0dFM0kwQmlfSGRvSEQxcFFlMGtId3BhaTlSMHBJOXhFQndaX3lSSlNaUURZQjExS3FkeFEtMkoxUjZsaWtyd3dGRTZFX2ttRFVBRXRUQUhNLXRYckM3WTFHMlQ1SDB0V3dlbFJPNzRtYzVRUjVwY3JpSljSAboBQVVfeXFMTXJDVzZQY3hqZ1ZxcUdwU21GcHFaUFVJUW1oWmN3eDhZTWNETTg2TmVNTFk1dGlqaFN6NnlPSGp2RGc3ZzZmMjI1MXhSSHBMTFNqcnE5VG5xZEtTSXR0WHZkRWYxbFY4NW05aFhlMnlNUjB2aDZFMi1HSHhJcVhsVVlfZ0VOTFJOdmhYeEJlM1Yta2x0M1hFeXl3SHE4d1hVNTZLa1pCNUkwQkdyaDQwZFRJRHJWWXd1ckRB?oc=5",
+     "src": "Cricinfo",
+     "at": "8 Dec, 21:27"
     }
    ]
   },
@@ -1163,16 +1157,16 @@
      "at": "8 Dec, 23:03"
     },
     {
-     "title": "LG Electronics to Unveil Compact Soundbar H5 and Subwoofer W5 at CES 2027, Expanding Lineup to Six Models",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NU2RXSi1DVWtPcVpUaGlLOVVsZE1PZmNEMjZROVFlX2JlV1JzNGJIRllGLU5zdG5Yb0lULUhJU1ZzaXhvbXpOXzRRYnQ3UjdIZEdjNG0yT3JURnRQWi10NmVheFpFNVp2eE9QREVpaVE0V1h4a0E?oc=5",
-     "src": "BigGo Finance",
-     "at": "8 Dec, 06:55"
-    },
-    {
      "title": "How to download Minecraft Bedrock 26.70 update on all platforms",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOam1iTDlEWkkzTUhfNE4teFpOZWF1VG14U29yQWRja0gxU0xadWh3emVkazdYRkk2dTktYUlqNzhqcENmaHFtNkxTOW5CUjFKVlh0c1oyN0ZlUVdiZmd1bGUyR2xXNWs5VmNsaklkcmlhVmRIVjB5VERubUtyOGJpMC1kcnFkd2h4VHpwMkxhTUw5ZGNLNUZJZERhR095YW94MmJlcnBxQnBNTkhGemNCVUNPbE5QcTB2bTR5Yllxb25NQUpvSWhYZTJxaUthTlBUTjMzMFdOSlZ5TE9UOEo2djVOdzfSAeoBQVVfeXFMT0U1bFIxbHBkOVhVUnRTOTFBa2F4ZF8tVXI3OUZWazhLSk16V0dLZExsSmp3aTdkZTNzZFFDMEVqdm5qeUZlLXN1MWI1TkZqekx6aUNoNHE4X3dFYTBSVkkxR1VkM0xvZHJxVDc0N1BENlBLWlpMVDZ6SjZzd1NTWGU1SW94WW5IN2VfRlhsLUR3VnFGaHdzQ3ZhUzJadkVNYUZMNkV4UTJHYnZzdGxFWmh6QXJvRTR5U1pldWN1ZURzRE81TnVlTmxsal95VGJFRmdLTDAzTDRITmdudnU4LUdrMmhWN21VTFR3?oc=5",
      "src": "The Times of India",
      "at": "8 Dec, 22:25"
+    },
+    {
+     "title": "LG Electronics to Unveil Compact Soundbar H5 and Subwoofer W5 at CES 2027, Expanding Lineup to Six Models",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NU2RXSi1DVWtPcVpUaGlLOVVsZE1PZmNEMjZROVFlX2JlV1JzNGJIRllGLU5zdG5Yb0lULUhJU1ZzaXhvbXpOXzRRYnQ3UjdIZEdjNG0yT3JURnRQWi10NmVheFpFNVp2eE9QREVpaVE0V1h4a0E?oc=5",
+     "src": "BigGo Finance",
+     "at": "8 Dec, 06:55"
     },
     {
      "title": "iQOO 16s is official with a 7,650mAh battery, coming to India next month alongside the iQOO 16 - GSMArena.com news",
@@ -1204,16 +1198,16 @@
      "at": "9 Dec, 01:22"
     },
     {
-     "title": "Learning in a feedback loop",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwQTBBb0swbE40ZEdLNFQwdnF6QjgtYzdiTmlWR1pDb1RaZlBTZWR5Q25rM0JTdVVTNHlFLVp2OFlEYTlpSEN6Nm1rZzl6QWw2Y3NOQ3lKWl9JallsZUFYOFdhV1dnYTU2c19xb3BlRm9PbEpzME9oRnBYWlU?oc=5",
-     "src": "Deccan Herald",
-     "at": "9 Dec, 01:00"
-    },
-    {
      "title": "AI made a quality recommendation, but who owns the decision?",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRXBCZ0xkS1VJNGlXX2ttLUlRWTJGaXdOU0piOVFhaDFMVDg1UHpHSjV2cjhKbVJTTzc0d1Z0ejd0SHF0N0FlbnV5RkxUNUp5YnptRi03c25mZ0oxcHEzLW0wS0pkZlVQOUpNTUsxYk1xN3VMeW9qdlAzdHp0N0lYUDBZSndWd1A1Nm9Oejc3ZndzQjNpWnVNTGIwVUdvWXlrdDFzLU5iR1FCMG81VWFNMHRsdUptZGJmRk1kSzRBU2JiYU5wS04tT2NGamZuVW5sdDR1UmNmOA?oc=5",
      "src": "Putman Media",
      "at": "9 Dec, 01:51"
+    },
+    {
+     "title": "Learning in a feedback loop",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwQTBBb0swbE40ZEdLNFQwdnF6QjgtYzdiTmlWR1pDb1RaZlBTZWR5Q25rM0JTdVVTNHlFLVp2OFlEYTlpSEN6Nm1rZzl6QWw2Y3NOQ3lKWl9JallsZUFYOFdhV1dnYTU2c19xb3BlRm9PbEpzME9oRnBYWlU?oc=5",
+     "src": "Deccan Herald",
+     "at": "9 Dec, 01:00"
     },
     {
      "title": "What Happens When AI Can’t Get The Power It Needs?",
@@ -1222,16 +1216,16 @@
      "at": "9 Dec, 02:02"
     },
     {
+     "title": "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTTdKV01qQ2ZTS2t0NURMRXpJTHBadVdqZmdQM09zaDdpUklfS0JtT3JiOGhWUlhzdTlTaUl5Q19KZ1k2RmtVQWZNTHZRT0FxVlRIbEtXTlV1VU9XaWdaRFVnQkUtX2VMdWEyaWVCLUNDaFJ5bEc1VVlnSXhZMTFsalZoNVNCcGlrN2Y4dkRQUEVqR0t2SGpTeTZ5R1MzT1FWeVVfQm1JMzd4cHdkQ1VMd2xSNGtPUTZaNUxhX3VyczBlQQ?oc=5",
+     "src": "UC San Diego Today",
+     "at": "9 Dec, 02:55"
+    },
+    {
      "title": "Artificial intelligence in Fintech: US legal and regulatory perspectives",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkhtMXpwVERMajBlWjBjTVNkRWZPYi05NlhDYmNPMWxvMDJYYXluRkRCTFdzbEFmNHhBWkJLRllvZlBlU1I4MGR5QnB3ZHBjZDN6b3p0TE9zVUkySTd0a1pRVDNMUldiM3lVYVRQaE5pN0Njc29yb1NSZENwV0s5NHpPVjZNMjQxcHh5aExVUnp4dnVuSGZz?oc=5",
      "src": "White & Case LLP",
      "at": "8 Dec, 17:30"
-    },
-    {
-     "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
-     "src": "Robotics Tomorrow",
-     "at": "8 Dec, 19:07"
     }
    ]
   },
@@ -1351,10 +1345,10 @@
      "at": "8 Dec, 14:32"
     },
     {
-     "title": "There is some alleged worry at Citi after job cuts were announced yesterday",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcTFrcFdvWklHRnlSRjdyQnJlSnd3b1ExUm1FUHpRcFAtTWZyYmd4ZEFaaERJQlFmYWZtVlE0QnF1MUZuQzlJNllTSUZadlc0djNpQkdaSFRVeE0zSFozSzZ3NnRmampMeVQ1OVRodE84SzZoNXFqOGhPd0FBU2RmLU43ZFdkUnl0UGJjVEZzTXNMYW95dzAwb1N2UGxVd1FQcHdHWEZ3V3lsTU54OHZYSHdwNkc?oc=5",
-     "src": "eFinancialCareers",
-     "at": "8 Dec, 18:59"
+     "title": "Tech layoffs make headlines, but retail has lost the most jobs in America",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObE9lS0luWWMzYzBoUzhsNDBtc2Z0d1ZPUGg0V3JBVTM4NVBpeXVaTzJmLS1CeWltMnpyYXd4S19yOHdKVy1XQ2ZzUmVlNTZJVmpVNHl5dkJadWRDT3h0UF81NnlGWUJjWlB4MFQwLXg2S2hRbFBaUVBQa3hXeXNOdWdKUi1SblVtNXJweWlVMFNkaC1lbnNQSXBKRTBNZVVwMjNQNlZ0d3dHY0g0djFnM2s0YVJMOGJOMFBz?oc=5",
+     "src": "The American Bazaar",
+     "at": "8 Dec, 20:12"
     }
    ]
   },
@@ -1421,22 +1415,22 @@
      "at": "8 Dec, 19:25"
     },
     {
-     "title": "US Rep Alexandria Ocasio-Cortez announces 2028 Senate bid to succeed Chuck Schumer in New York",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQclFRaXc0djZuZk9RYXIyOU9FNUZJdDlTVHp4c3FzMFFHSWJORFZXcXM3eGpZaEtaa0JIZHh4bHE2NC1xaVB1eTZoNlRlVVhSOGdBZktFeXRnNVQ5ZnphX3lXWVF0QWhoQ2doaUEwRmtqeEdZLXlIdmRzM0ZYelhsRlFEMnJaUEdKcGJsX2xUc096TDdhal96blN2RVA3LWkyRG1MWWtyNmVWTGVxdVNwRGplSDRaci1IcHFYcnRQNWE0MWloSVMwenNzck43dmdPUVhNRHpUdmU3X1cycTRLNzNZbVgwUzc3UVdXRE53VTlFVDdRdjBMQtIB_gFBVV95cUxQRHo4WE9sUGtfUU1oRmZDQ0lXN2JxV0NOMGszSUlIVXliNmwtNmlJNW1zSHpnaUJXXzNGUTh1NzhIaXU4MWJmV0t0dWJqeUtXamxCZUpCY0dKRWtzRTkxbzV4aEVMX2FGWUNNLUlHZkh5TUt2b3ZNTFc4bDhNamRkRy16Q0o3MENOdEhpY1d2Y2gtSmJDWFZMbWlzMnJqTVI5S29DaFFhbjhDSjJ3NklRMXZCdW1GRFV2aXVuUjAtTG9zU25Fa3phQTJOZnJaYWxnbFBvNDAtemZIbXBZdnRQX0JHY1FYckllb1czNmtpbndudndOa2ZBRDhCYXo0Zw?oc=5",
-     "src": "The Times of India",
-     "at": "8 Dec, 19:22"
-    },
-    {
      "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZzJ0YVFqNmZZazBnVFlReU9xY19fdGxUYmFMendfTVQ2dUV5R2MtR2JKdnY1RThfeXJlWVJfMk9aaGxldlFzdEtzN2YwYzJVTVJqbFpMMWlkQ0xpaUc2Yk4tNkdZQmhua2JyUlVvR2k5QV9fTU16ODVJTjZlZm1pNGpNbWF6ZTYtTHFqTEE5MDdNLURvby16SlV5QjhObVFoZ0kwWlQtRFp1QWprWW5CQtIBtgFBVV95cUxNVVpfX25PQXVfMzhucDRmNEZvRWE4RkdERFhGRzdmZVRDM05YYjhUT3A0bTBXMmRwMzlmRGh1VlhMTFhoaDltT25GZl9XNFA1anhpcldLTVllT0tNbWJMemFFazBIXzZOUFluYjdCZmppeEMzMW94U1h2SW1IckZqVUZpbC1ET2ZGa2dtUjVWOUlUNGluWWZ5Q3ZTLUx6QzZERmlyLUpTSTV5R1JuUjlvTlNodjdKdw?oc=5",
      "src": "Al Jazeera",
      "at": "8 Dec, 13:06"
     },
     {
-     "title": "Trump To Use $300 Million From TikTok Settlement For Washington Makeover",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEE2QURnUUUtaWJ4Rlc2c3JvX3NlNlZoM0xScFh5WENydmxZN3FsbWhlMVJ3WWZVMDNIOVBMcTRPbWdHbzNYc1lsMDNIbVZPeEtxMGdsT0J2VDlOV0h5S2pyQXBlaUFuamZ1Y01jVXRKR3E1WkUyUTZ0VDA5SXlmMVd1bVI2Z1FZWi1LNjNpRzZGV0FhcFdVM2M4SGdKMVd1MFFlYnVNSGlhWFc4V05jckp5ajdZM2YyM1A5UWVDNXpTdmFJbGVLNmpLODBON2R2R1hjUlUzY9IB3wFBVV95cUxPNnB3MExiXzU3UlV5OVdVWi0ybjc4MVZtLWtCX2tEQm1XVlV1aVM3QWh3R0VGVG56OVBUQ2xfV1hBWEhwOWxfR0thVWFGTlZUX0s4VERrcjBYRTBQRzBCMWNjUkJTOVlLZl9ldVRiS05wSlpza3JwLTY2c3A0SG0wNWFnSmpJaUx4X0toOFRnTU13V05GUkdaSDM4aHlVRzhTY2xJQTNIeXpGMXN1aV9OVy1qYkhJcWNzOC1IbUpoNm5YaUhkMFJXWWZ0dTZGREJSZjNfVHdXMDJVOTk5cHJZ?oc=5",
-     "src": "NDTV",
-     "at": "8 Dec, 07:26"
+     "title": "Vanity counter: From Arc de Trump to TikTok Tomb",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3JIRmQzSFlGWFhrWmhaeHQxMFRaQThmeW5TNGhqNXg1M0gwc3VKbVBBZXVyS3p2c0FsV0RUekpBQUNlYy1NM2dpcktmQzdOQVAzNW1NczNzX28yd1RkRUN2MWlTc0hjUHpkOWxCZ2dFU1R1M0ZOZjRQcUF5Q29KMXFZRlJIdkNWc1lPWHRkYTd6VUZ4QUZibHZPNnlWQWtxeEx1OUo1X3IxNHJFTHR6MWtHaFFlNDRRMVE?oc=5",
+     "src": "The Times of India",
+     "at": "7 Dec, 21:51"
+    },
+    {
+     "title": "Bangladesh garment factories fire, suspend workers after wage protests",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXpPRXRIWkdWM1RoM1hBenJFckpCUGNIMDFRakhxOVZrbm9SbXY4Vm5nRk1xWENfa2NneFJnOUQxQjVBQTZVbTRMM3VaZUdlSVExSHZkSUgtWHM5UUhkczhjTG5sdGFEQlN6OUdIUHBCRmp3ZzN3akQ0dWh1WC1wTWV1VXAtRnNqQ3pRbHhEWFNTRnVuQk5WcTNnVV96ajhSTjZhc1JqSVhGcUdpcEhhZVk0Zk1NNzd3X2hkSU9CdGhFUQ?oc=5",
+     "src": "Reuters",
+     "at": "8 Dec, 14:29"
     }
    ]
   },
