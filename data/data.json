@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T16:20:50.782Z",
- "label": "18 Dec, 21:50 IST",
+ "generatedAt": "2026-12-18T16:40:52.250Z",
+ "label": "18 Dec, 22:10 IST",
  "markets": {
   "indices": [
    {
@@ -28,7 +28,8 @@
      25728.55
     ],
     "fx": false,
-    "ok": true
+    "ok": true,
+    "stale": true
    },
    {
     "name": "Bank Nifty",
@@ -41,7 +42,8 @@
      63909.6
     ],
     "fx": false,
-    "ok": true
+    "ok": true,
+    "stale": true
    },
    {
     "name": "Nifty IT",
@@ -54,8 +56,7 @@
      32692.7
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "USD/INR",
@@ -324,8 +325,7 @@
     13.39
    ],
    "fx": false,
-   "ok": true,
-   "stale": true
+   "ok": true
   },
   "etf": [
    {
@@ -339,7 +339,8 @@
      294.4
     ],
     "fx": false,
-    "ok": true
+    "ok": true,
+    "stale": true
    },
    {
     "name": "Bank BeES",
@@ -352,8 +353,7 @@
      661.51
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "Nifty Next 50",
@@ -366,7 +366,8 @@
      791.89
     ],
     "fx": false,
-    "ok": true
+    "ok": true,
+    "stale": true
    },
    {
     "name": "Gold BeES",
@@ -519,7 +520,8 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 14.5
+    "pe": 14.5,
+    "stale": true
    },
    {
     "name": "ICICI Bank",
@@ -563,7 +565,8 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 39.4
+    "pe": 39.4,
+    "stale": true
    },
    {
     "name": "L&T",
@@ -577,7 +580,8 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 33.3
+    "pe": 33.3,
+    "stale": true
    },
    {
     "name": "Tata Motors",
@@ -605,7 +609,8 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 20
+    "pe": 20,
+    "stale": true
    },
    {
     "name": "Maruti Suzuki",
@@ -655,17 +660,16 @@
    {
     "name": "Sun Pharma",
     "g": "SUNPHARMA:NSE",
-    "price": 2075,
-    "chg": -9.3,
-    "pct": -0.45,
+    "price": 2170.8,
+    "chg": 95.8,
+    "pct": 4.62,
     "spark": [
-     2084.3,
-     2075
+     2075,
+     2170.8
     ],
     "fx": false,
     "ok": true,
-    "pe": 45.4,
-    "stale": true
+    "pe": 47.5
    },
    {
     "name": "Bajaj Finance",
@@ -679,8 +683,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 31.3,
-    "stale": true
+    "pe": 31.3
    },
    {
     "name": "Adani Ent",
@@ -699,6 +702,20 @@
    }
   ],
   "gainers": [
+   {
+    "name": "Sun Pharma",
+    "g": "SUNPHARMA:NSE",
+    "price": 2170.8,
+    "chg": 95.8,
+    "pct": 4.62,
+    "spark": [
+     2075,
+     2170.8
+    ],
+    "fx": false,
+    "ok": true,
+    "pe": 47.5
+   },
    {
     "name": "SBI",
     "g": "SBIN:NSE",
@@ -726,8 +743,7 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 31.3,
-    "stale": true
+    "pe": 31.3
    },
    {
     "name": "L&T",
@@ -741,7 +757,8 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 33.3
+    "pe": 33.3,
+    "stale": true
    },
    {
     "name": "Maruti Suzuki",
@@ -757,20 +774,6 @@
     "ok": true,
     "pe": 31.7,
     "stale": true
-   },
-   {
-    "name": "Infosys",
-    "g": "INFY:NSE",
-    "price": 1098.9,
-    "chg": 3.7,
-    "pct": 0.34,
-    "spark": [
-     1095.2,
-     1098.9
-    ],
-    "fx": false,
-    "ok": true,
-    "pe": 14.5
    }
   ],
   "losers": [
@@ -801,7 +804,8 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 39.4
+    "pe": 39.4,
+    "stale": true
    },
    {
     "name": "ICICI Bank",
@@ -844,11 +848,12 @@
     ],
     "fx": false,
     "ok": true,
-    "pe": 20
+    "pe": 20,
+    "stale": true
    }
   ],
   "breadth": {
-   "up": 7,
+   "up": 8,
    "total": 16
   },
   "trending": false,
@@ -915,13 +920,13 @@
    }
   ],
   "insights": [
-   "Breadth: 7/16 stocks up — mixed today",
-   "Top mover: SBI +2.7%",
+   "Breadth: 8/16 stocks up — mixed today",
+   "Top mover: Sun Pharma +4.62%",
    "Weakest: TCS -2.62%",
    "Hot sector: Pharma +1.48% · Cold: Bank -1.3%",
    "5/8 sectors green today",
    "Nifty 50 up 0.27% — flat session",
-   "Rich valuations: Sun Pharma P/E 45.4, Adani Ent P/E 51.3",
+   "Rich valuations: Sun Pharma P/E 47.5, Adani Ent P/E 51.3",
    "India VIX 13.39 — moderate volatility",
    "Global cues: Dow Jones +2.21%, Nasdaq -0.03%"
   ],
@@ -1011,10 +1016,10 @@
   },
   {
    "tag": "World",
-   "title": "Alice Huang, At Centre Of Nvidia Scandal, To Be Indicted Soon: US Official",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUi1KWnJBaFJnN0tNS3l0ZGdvSG82TnZxRlVCNWE3OUt5ckVMQXpFcEhRaTRhclNrQmIxOF9YRzVzaXRxY1g2QnVLTzJDT3JBbXFadnN0aG1kSkhhQ3pQWUNIMjBKSjltSkRybmQ5MzAxN0luN3RIUUVVNG80ZFl5anEzbnNpVEYwWFcyVDNtV200Nno5MWpGRmNtaW5xeUo5LVdwSG1CMEV4ZHctTlVwUVJiT0FvSTZSY0E5VmEzTjEzY0tGNnF3?oc=5",
+   "title": "\"Abused By 100 Men, All Were Pakistanis\": UK Grooming Gang Survivor",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzFMZDNOc1ZYY2xwQ29BWDlpbTUyV0hrUHplSUtRUTZ1UkVmX2N2anpCeG5QeTBwRWRHcG5LcF9vNV9JRnlpM09qY1lYSWo2OV9KZFpMZmQzVTN5S0ZkQlBKd0hGQmdwREhGX0ZSVjE5blBnUzRRRmlIQjVHQTBPbEE1Q2E0aFJKS0k5aXNjWlJVRlNPUm9BbEJjWDBrRjlnNnB6ZzVJYw?oc=5",
    "src": "NDTV",
-   "at": "17 Dec, 20:23"
+   "at": "18 Dec, 21:15"
   },
   {
    "tag": "For You",
@@ -1059,10 +1064,10 @@
      "at": "18 Dec, 15:59"
     },
     {
-     "title": "Ueda Speech: BoJ Governor discusses policy outlook after the expected interest rate hike",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQazBWVWxXOUFMRVpmbE1aT1ZSbUhEaWZJNVc1ekY1bE5ZRGhneWNhWmtscVhIMjZIM201NXpiSUJUcjctaU15NlFoclNpZ0NlcHU4QzYyRHFERk1nVFZhM01CaUotcWRQdXMxN3JxN0wwR1pHeXA3VzJrZmRTRzFWQk1aOGFzTjVTbVlhMm1ZSFhmd1FTMDhJUkN6c1U1dUJ5N1RQTUk0SXhtTGVwNlVlR2V4YVNpbVoyNm5GWFIzMlVNNUtO?oc=5",
-     "src": "FXStreet",
-     "at": "18 Dec, 12:30"
+     "title": "PSU Banks FII investment increase - Here's how much inflow the lenders could see",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZTdKQllsNVk0SzRUa2x2U2RyckgzVHRZSVlaUGxkd25xLUtxZzNUaHd1VTJPemM3ajd3Q0RrWEdqNkdFRzNzd0YtSk0yTjBBMk1jTXg5a3d1MTJPVnlPQzNnSC1zTTdpX2FfZExmOWltZ0UyM3NFRmVnaF9NcUlFQW5PdEk0WGJ2Tko4YmphM3ltR0xWdmdtdnkxRFQ4VFdYWUVpTGJZNkdvNFZFOV84V2l2SGl5Xy1uck1kZ1RoSGZYWVl0TWwyTjhEQ0syRUN6SXdhZnMtR0VVWWRnWW5GWlFYTExuS2xfMEVtenlTYU9DU1htc1hZd1VyRXFtMDBJ0gGGAkFVX3lxTE1vUUZUR2xZcmFXVEpuWXVNeXJ4X2lOWkVVal8tSXVQZkVZVjZlN1k2WVhmbG1xdXFNbnhjOUN4czk3SVNacHItRVZERHNOV2E0THRORGZWWGE3akZhc1hwWTh4YzR5aTVwVFdkTU50MU9WT2l2Wl9ucmhyOXpqODBxZHdYclNLdnRkbTRIWHFhbUh1VXNaZEZzZ0hhVGFlOXhZVkRPLThnMlpnME94Xzd1aVNvM1htTnBoNm1hYmFraDhMWEtrT1RYck5OTFlYTDVIamxXaTlnTVJXNzhwd1lXRllpWEhqdHdSQWdHR2Y1NExJSXdQZGh2OEdEbUJEM0lDUm01QlE?oc=5",
+     "src": "CNBC TV18",
+     "at": "18 Dec, 14:23"
     }
    ]
   },
@@ -1123,10 +1128,10 @@
      "at": "18 Dec, 14:41"
     },
     {
-     "title": "No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcW5uZ2lZMnMtTDBKRHZNUllVaHR4VHpyQ2l2WHlnbXd4NC1PVEdDVkVMZmRjOTc1YkhXQUxITWFMZ0tuRDJuRzhyS3hIWEwwU2FTX20ydDVyczdHOWRNN0dJb05FbDZvTklOZUJHa1gwYnREUGtldWhuc0Z6VnFQUkZxRzdBMWdnUUZRVXE5Ykxic1RfQ0NLY3RfcW55TnEwSG5zNjFRTDEtZGFaVGpQNkQ3b3ZiU0xsT0JCOENad3hUUQ?oc=5",
-     "src": "NDTV Sports",
-     "at": "18 Dec, 07:35"
+     "title": "D Gukesh’s Instagram post with Hungarian chess player Kata Karacsonyi swirls dating rumours",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUHk4Rm1pM0J6bHZPUzhJNldtSndWUXdwOVVhb1hHcDlNeEhKSDk5RDdPUHBzZUFZb3F0Mkg3Z0JtdlA2YV9RRnF5eENkVlBrX3JuZVRHb0JtZjNBa1dtVUNfT3R3NmtqM1VPTnB0VlZ5MXhFU1RYaVhKS2Q0TVVlTGdpcklOSkVRUkRQTTVxVlJtakswQl9PRERtUmdnQURRQjlDUTlQc2RPV2huYzUtVGJ0N1BkeUtPdk5JV3hReEJibmxmSXZkaGhLcFpwN0hXV0g0ZGZ3MVJrUGfSAeABQVVfeXFMTk9IQkI5UV8zcll3OTU5Z0pWQUJha2k4b2pmZldQTmdhTk12RHRScl9QM2dRWlp5aUlfMEtKWG1zRWoxZzRFTjhBUkp1SWJnMDFCWEFmRi14R0c2ZU1kMHd3bFpLeXl5NE01dm15SjZpSE4xQnAxZmxBdHo4TXVwUnRyb2ROdkRac2xwbzNuZHJhTzJBMnNQUzRJTTBPZi1oVFR3Z2EtUDJuUlRNYzRJV01TTWZOYlByUWVXMFJwMXJMVnBSdHVERXMxNzlyOUw2cktmMjhIb3RVVDJFcnBfc3Q?oc=5",
+     "src": "Firstpost",
+     "at": "18 Dec, 11:09"
     },
     {
      "title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'",
@@ -1135,16 +1140,16 @@
      "at": "18 Dec, 08:08"
     },
     {
-     "title": "'Little bit of understanding': Ben Stokes on players leaving IPL as Mark Wood flags growing threat from r",
-     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbWl6VW5MSk56bF9wQWx6UXJKOU0xOTQtRXhseTNKZlpOaE42b0gwRkdYWlhIWThiTnVDNlNCajBuR191WmxmZi1tV0NBSkMxNE1wWXlRQ1pGT09hSGQxUzlnejB2VWxzQ2wzX3FRVVgwak5welVDSWVDaG9KUk9oM3NMLXRGREFaMzltZ1dpWnNDQ015ZVNRbFZiSWNHS1FYYmt1OEt3UlM4Q3FpdlBsNk5GUnowLWZ3RnV4anFPVXJvbmk3QVg4eGVWUVhUaFBfOVFfYXlCZXp6d3NSQnBaVjlEeC1nd1dRMkc0X1E1UFdibE9nUWNmb3NjaWtqaTFKLXJ0ZG5ya05kR1FhZDRGRkJEZkNMYmVURnNXRl9jQ0tNaG5pZnI2NVcxM0g?oc=5",
-     "src": "The Times of India",
-     "at": "18 Dec, 19:13"
+     "title": "IPL Franchise Proposes BCCI 'Rs 5 Crore Solution' To PSL Poaching Mess: Report",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdUpvZVp5MUNKMExpRy1UVkhmeGhqSkNEWlpxZEFtRXpKYW5uVjZ6NmJXc1BQaDBVQTd2a0xZT2V5WVBaYjR1QlZoSmp1bDl6OWpiWlZhX29rRGNpaWdPQm1rTUwzR3FoNVlqSmlVOUFyWHpWNThta3VHM0NVUm9vdlpLc1M0SXo4T3VrcU5MY25EdUlEMG9VNFV0OTNmNmh1T1AxWi1YZ2owMmZQTlJyeWZraHY4em9L?oc=5",
+     "src": "NDTV Sports",
+     "at": "18 Dec, 11:02"
     },
     {
      "title": "IPL: BCCI approval obtained for RCB takeover",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdklMMWtzT3lTX1hyRkNKWU04OUxyR2tuOW1YNTZ1ZDNTY19yQm14ODZ4eDRscXdGZkZPNUdkbnVDbXV0Rlg4U0FKSTQyNWNiOVdGVWZvRElzY2ZfaTViX3I0eGZfbGdoQy1PSVpfNy1vYjFyS2g2dHJfUlBFUzVORktZZjUxcG1pVF9sTXE3bHpldw?oc=5",
      "src": "Cricbuzz",
-     "at": "18 Dec, 16:22"
+     "at": "18 Dec, 16:30"
     }
    ]
   },
@@ -1158,16 +1163,10 @@
      "at": "18 Dec, 21:30"
     },
     {
-     "title": "Microsoft rolls back Windows update after bug, asks users to reinstall Windows",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUGFtbGh2VkhSX0I3SHZ3MUZLRzB0VVdiTDA5TWdaRnhuMlRjU1NTekhiQ191S1dFbWU2R3pFOUZ2czJrZ0ttNVFEVU8wMV9vcmtuY2g4eVdidC12cTZiUldIQWEtM1pLUWZnbzBlLWVQWGVGR20zaWJ6dHF5a1FSWkdjQ1ZBSFZlZ3ByNXZJRmhSdmV0N1pOdVNZYVoyVDN4ZGh6QjRfa0w3c21MVDZsZ21zNzk5VkNuZWl2YmlHRzJJOTll0gHKAUFVX3lxTE1vZDNsanEySWFBYzhKMkhyRjdFVFZaNDVwa0VXbGxIZ2p1MV9vVlJfSnJYcTJyNklMUXJIMW1teWdLdlJ6SDJtZlQ3NDV1SVN2TEtVQ3V2QjVqZG1IcENsNW41MEVUVmFJelEydnZpb1o2ZzRybFFSbXRoQTF1S1FFVFNDVXQ5WGZtV2R0ODQ4M3hyRENnWUhBVjdya3BhaWpUYnlpaDVxak5lelJmSWJDR2c3SUl6Z09uNTl6ekIwWGt6ZlVYWjE5QUE?oc=5",
-     "src": "India Today",
-     "at": "18 Dec, 13:57"
-    },
-    {
-     "title": "Google Issues Second Emergency Chrome Update This Week Over 'Critical' Vulnerability",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMGs0V0RlTkFhOWdITlliRFhvdk5PeldzenZ4MnBwallDN2V0U0RnMEQ3ZmM0NkpUWHRFTmVSTlJvLVJUb3JuM2thM00wVGo2WHI4SDhLSjdxS3dqcEVwdXQ1Z1kxTlc4S3QyandfSzVVUUpkNGc?oc=5",
-     "src": "BigGo Finance",
-     "at": "18 Dec, 13:35"
+     "title": "Windows 11 - Reinstalling via Windows Update lets you keep your files",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qaHB1SW5ydGV3WEM5QlBpalppWVhmdTdGcy1Tajh0QTEwMk5fTkJ4VFQtWm9ub0JBX3hnWlhlYWVuU3d6T001blFURmIyOWxabVRYTXBNUXpVd29HeVBNNmtqN2x3TFk0TVRtNG5QWVMtbWU0TjdzTXJxM1liOWM?oc=5",
+     "src": "Korben",
+     "at": "18 Dec, 13:39"
     },
     {
      "title": "Vivo's new mid-range smartphone with Zeiss camera and 7,000 mAh battery gets wider release",
@@ -1182,10 +1181,16 @@
      "at": "18 Dec, 21:12"
     },
     {
-     "title": "THA vs SGP Live score - Thailand Tri-Nation T20I Series 2026 December 19, 2026 4th Match in Bangkok",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdTdPZExkbU1oX2p5bzZGWGNodXA1SVBZWEN1ZTd0bzdlVVBvWjN2Ti04dnA1WkJQNTBIRUlaamQ3Q2lnbnVGbFlXZzhxYzYwNzdmWTV0ZWM0Tm9MQTRDZktJVWRxYTc4TE5BRW9raDktaTJqUzRvanBLN014Y1BpZVMtaWNJOUFVQkhlX0c0UEdzdWw3dzRBUFFXWG9lZDFRMkd3THRZU2lLTjZDd3BKeHNEVXVaYWctd2hJRExZZEFjc054dXlNcmd3cXE5WFBVWDhtWmx1RVZFSUg4?oc=5",
-     "src": "Cricinfo",
-     "at": "13 Dec, 18:48"
+     "title": "Oppo Reno17 is coming to India alongside the Reno17c, here's when - GSMArena.com news",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUi1ZamU1dUlIaTZGUDFfMDdpY3FRMUxPM3EtSm9Ld2wtdllZWm1rNzBOU1YyVXNLZFNleWxUaGZqNGZrQkdDV1JIeHpnd1JGakhNYzg1cEsyemdtYUxMOXhvQzJyMFotcFQ1YXo2dWtudG43THdVUklJVG05UUNJSUxNRlB4S0xuYXZsSE9lMjJBVGhzUXlpWlhzV1NFb3ZhZkVOakxB0gGiAUFVX3lxTE10N2hoX3pFdExKM2tiQ240TUxnanlHTS1rWkR3N0dFM1BzaHNsSDNwQnlqb0JJUW5OSVByeUNvN3FoSE8wdkFkZ0Z0amI4VDB5ekJYdHhNdGdTVHlCR1FNLWxDUGUydWxEam1PRW1WX1FQUUMzODBKZkNYWHF1NzJtcnVCMVo2c09FV2V3MmMyLThnTW40TllwTmk4SVUzSjlMdw?oc=5",
+     "src": "GSMArena.com",
+     "at": "18 Dec, 12:32"
+    },
+    {
+     "title": "GoPlus Security Warns of Five Chrome Flaws With Crypto Theft Risk",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yckZCbS1TMUliaEhVUTB5Z3pHWDBwM2NCaU1MLTQ1dGtWZEs3dEZNSjVOQy04RTZmX0EzeGk2UFJYcDdVMjRlTDM5NHVzSTUtd0loLUNqbC1jNE0?oc=5",
+     "src": "www.tokenpost.com",
+     "at": "18 Dec, 12:14"
     }
    ]
   },
@@ -1246,7 +1251,7 @@
      "at": "18 Dec, 08:09"
     },
     {
-     "title": "RBI MPC minutes: Members flag broadening inflation risks, El Niño threat; differ on pace of rate hikes",
+     "title": "RBI MPC minutes: Five members back 50-bp hike; Nagesh Kumar backs smaller hike; RBI MPC minutes reveal",
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZGV5WFI0N3oxUE93bV9DVVVFWkhMLXd4SFNNMllJUnd6cUhFc01SNEs0ZGlWRFloeHFIZEtyNzNSTzlna1lZM3VfOHhvWURLY1lvNk9jandtQTFxS1JlTlFWUkJCQXZ3Y1djanRFYnBCSmw5RWRyT0FsS2VPWTJRNDBUc3RoT29zTzRWcVZEb1kwcmdNclU0UG8tY1ZROWZSYzFiQ21iM2RtMS1udUptXzBBYzk1WVYwZmxVZjB3cmNFZlEtbkw4Y1hIRjB4NGlDZFJnTEZuTzlIY3Rfd3VZMVhqVFEzZVRQNkxRb0pScWpZeF9w0gH6AUFVX3lxTE5fbloySUhKTjZHTTB0Ymc4dEJ2enJLNHNGdV93SkpJWmwxa3BiOTNEMWlqTm85UWNzaWpzSjUwWm92WWU2aGlQX0Rxbl9UTlZ4OHFMRllUVHE1TmJrNmhXOWVoajF3c3VXSmdTVzFrQ3VVS2dyeEVZc0JtTzhvelZzWEY5bUFxZExNTHJ1ZV9pME5ubkh4bS1acE8xSzJNdl9EQnRnTUh4NDRNV2piZVVoNERldS1aUnYzbUE1azVrRmpNWl9xckdVeWpjdzloLUI1SVdDTUJtSDBXSklKN2lfS1AwVlVsdGMxdGpVbTAwaTlHb2lkUmVjZ0E?oc=5",
      "src": "Moneycontrol.com",
      "at": "18 Dec, 18:01"
@@ -1287,28 +1292,28 @@
      "at": "18 Dec, 12:39"
     },
     {
-     "title": "Israel under Eisenkot is changing course, but India must remain at the heart of its foreign policy",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ2t3N2ctWTB6Y0k3eFNDeURBRHFMblIzMUFmZ3MwVDI3bUQxd1haVFdwT3BsUFBSMlZyLUc1dExfRjFfb2NCNGJ0R1JCbERXelN2TWJOUWQ5T1JJT0xvUjRzWVEzbFZIWWc3NzhCaXR0LWFOcW9uWndTSkg1VDhIdVViVkZROFlMc0l4RjdobE9kcXNMaFdfOUJpZUZ1eVVnZi1qRkd4R2pNWGF5SGpBengtcERJeGk5c1V6cmRNanhNSW5JekxDcXByenlSVEVCSzFfcS1QQ2h2UnVjSEHSAeMBQVVfeXFMUEI2RGlZblVWX2lpUnFtX3VLZ1RmT3N4V1g3TUFzcjFWNDBlN1NyeXRHQ3pEVkI2cy0xR0FlWmVzdmRMUDZ0ejFmN3REeGxQM2Z6UXowN1lhT1lqX1laZGdmRTZpRWtYdDE3LUZZQ3lqRW5wV0dnOWFUeUJEVk1CLUNwODVZU0NnUnpZX1JuLUc3TUxSdWlLUEItTl9fdEhXRk91bDB2S2VvLVJZbTZWVW5jdUNjMWJpMVpnRmVnWFdSS1ZiWW10Qm5HWUlfZTNxdmJNSmlDbk5GSHJacjhOeHdxVVU?oc=5",
-     "src": "Firstpost",
-     "at": "18 Dec, 14:51"
-    },
-    {
      "title": "‘The pressure is on’: Serbia's deadly factory blast puts the Student List on the clock",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYUNwTGNhbkNzSFFwT2s5NExmT0U3cGZJQkVDUjBvSjlWVjZ3REhkNzhDOXh6VXMtT1VoNF9YbUhJbmJ2NUFtRktWT1JpaExDNDkwTnhHWU9oenpmTG5qNENxWWZOa3c5Yl9sdmc3VHh1OXdkdjFkdE9OeWdYdnBkSW5Vb09ZZkxIb3FMVU8wb2o2T25PdzVYZktEclpSV25tQVdTYkU4UTVfU3dkbmlPOXp0STFReE9BY0pkX3ZDRFVRN21qT2VSZ3JtVDQ?oc=5",
      "src": "The Parliament Magazine",
      "at": "18 Dec, 13:24"
     },
     {
+     "title": "Israel under Eisenkot is changing course, but India must remain at the heart of its foreign policy",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ2t3N2ctWTB6Y0k3eFNDeURBRHFMblIzMUFmZ3MwVDI3bUQxd1haVFdwT3BsUFBSMlZyLUc1dExfRjFfb2NCNGJ0R1JCbERXelN2TWJOUWQ5T1JJT0xvUjRzWVEzbFZIWWc3NzhCaXR0LWFOcW9uWndTSkg1VDhIdVViVkZROFlMc0l4RjdobE9kcXNMaFdfOUJpZUZ1eVVnZi1qRkd4R2pNWGF5SGpBengtcERJeGk5c1V6cmRNanhNSW5JekxDcXByenlSVEVCSzFfcS1QQ2h2UnVjSEHSAeMBQVVfeXFMUEI2RGlZblVWX2lpUnFtX3VLZ1RmT3N4V1g3TUFzcjFWNDBlN1NyeXRHQ3pEVkI2cy0xR0FlWmVzdmRMUDZ0ejFmN3REeGxQM2Z6UXowN1lhT1lqX1laZGdmRTZpRWtYdDE3LUZZQ3lqRW5wV0dnOWFUeUJEVk1CLUNwODVZU0NnUnpZX1JuLUc3TUxSdWlLUEItTl9fdEhXRk91bDB2S2VvLVJZbTZWVW5jdUNjMWJpMVpnRmVnWFdSS1ZiWW10Qm5HWUlfZTNxdmJNSmlDbk5GSHJacjhOeHdxVVU?oc=5",
+     "src": "Firstpost",
+     "at": "18 Dec, 14:51"
+    },
+    {
+     "title": "'Consensual' path to replacing House of Lords exists, PM tells BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTemJhTXctVDAwNC1wTkMyUk5aLVFpMno0ZTh2MUFDcGpqNWdiNENfaHJENWJLVlJFc3d1eEwxTnRpZWRKRm5MdjhfUXREdWtORUN6bjlYMlNOWWc?oc=5",
+     "src": "BBC",
+     "at": "18 Dec, 14:47"
+    },
+    {
      "title": "Parliament Winter Session: 6 key bills on deck — GST relief, bank rules, and Delhi colonies",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSWV4am9SMFAyaFdKRnJBbVFvOTZVOER0cGdfTEtEQUV6blFNeXFrdENOZjJ6dnpGMFl4aGNDR1dpUTZTZnRIQzRKV2I3S3dSbm1BeUJlTTJ4WTNBZm04RzViMHU3dlNMUDd5dFR0Ymh6Wm1INXFmZC1HTFNWSEd5TVR4Y3JPSHJQM2ZKM0RKNTlfMjcyTUFaUWFtdE1LVUxaaTFRMTRIUmF2VXdteUU1bE5IV3lwRUdaX0lMQWp0OXNNUk9MV0RBRFl0Y1VfcDRyV2dIczNiVUNlRnZseF9jMEtkUdIB6gFBVV95cUxPeEI4QW1zSzVKX0ZMREUwR3VaSkJ4NkIxWXNkR2lTdnk5N2xEVU5GRU5rVVBxNnRRU21xVGlIUkRVMFZ0U0hmZ3I2WXppWk10b2VaNUw2b1ZTYWlBZDJORFZBdkI5YzBlVGRuM19ieHMtd3k0QjhuUkNNcVphcW9LeHNXR2NBSlNkdWQ4b2tJOE16RURxck5iZ2dnV2ZsZml2YWRCUGxEd1ZFOG9rRnpxZW5palJyemFVSWJWZ0VwdVB6VzBOVHNaOXpKeE5rQVc5ZHdSQWhKUkdjcGhXYlM5eTlPY0JTNG5FRXc?oc=5",
      "src": "The Financial Express",
      "at": "18 Dec, 13:56"
-    },
-    {
-     "title": "Govt to introduce Bill to align PSU banks' governance with modern global standards",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUUJteHRUVkV4bUthN0w4VE95eGN6YS1xbXF1bVBRdThXejZIWlA4eWM5V1JiLTdqNG1GcnZaNmtYeXRxNGhmUWRxYTJTMGxaWU14TUdRaXJhaDdGV1dIcGNyc1BCWWJOSVhwbmg5aERpM3BqVV80bFZPV1JfbUtKQ3B4c3pRYXZSM19VUjkxS0lGellpT0xFSU9rR0hseXFKcDBSeHhXTm9LT2VKanMzSGFSS1VxTVBkS3QxTWtBMHRzMkhNQWVKMHRHOUhmVTZtWTQtNXhKTUNPWWFkSmswUUFoSHFqYzdfZVViT3NvSdIB9AFBVV95cUxOV09Xd1NWaWhPNmw0ckdfS05vRHIwUnJNcjZoVF9QbFhudWM3OGxPRTVaMllRbFhfRXdIbGY0alZ4emlOY3FUa29BOExJUTc4cDQtMkV0OEllbFc4dDdGQ2g3R29HQUxncy1TNFRFdVhXRG9jZzNSOF9KZHFpUlN5RXVTLXZmdDB2NC16enFjQVRPNTB2eFpMTGpYdE5vX29CemwzVFM5MjNOMnc3M3FFQVg3Mk5TTUVJNjFfYy1DZm1hSkpad0xUSUZfLW5kamdWemxxVTE2X2xjNEFBdm5NNUZkU0xSTkFwZExlckVYMU45OGF2?oc=5",
-     "src": "cfo.economictimes.indiatimes.com",
-     "at": "18 Dec, 14:26"
     }
    ]
   },
@@ -1328,6 +1333,12 @@
      "at": "18 Dec, 11:52"
     },
     {
+     "title": "Kroger asks laid-off US employees to train their replacements in India",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGxRbmU1dGRXYjNyWmU2NDJEZ05tT21rQXAtQlJtYUdvRnFYV3pnV2RIbHktNWJMaTdCcW16elphSzM5c3d3NVFYQ1NSYzFyYmFXemllNXNhWU1kSG1FZG4xLVpqOWdPQmFxVEQ1c3hBUi1CVURaQ3VBSFpZVnd1Nmo1MzBLR1BJcnZuMHVzdWZnX3BYLTdvZ3NFbzBGTTdZNV9GLVpTT2M3OG5hSmlkOVgydmg0QnNCd2h2cDZEOA?oc=5",
+     "src": "The American Bazaar",
+     "at": "18 Dec, 21:50"
+    },
+    {
      "title": "Qualcomm layoffs confirmed, workforce reduction may impact India teams",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnktTFFQT2xmQldEeGxDU3c4N1RWWDB4SEU3UGV2a1JGWjBNUzdpRTJaN253YmxLaXBrQnZvQnIwZlp3WVljbGthR3lZREZveEtwLWptQ3dEaXUyMHFhR3AtT2FKNVAzb21hV3Q1bEI3QVk2d0kyOTdyUzdzdDZfTERGQkQzYVBfMVJqMVhnWU1LQ1YwQTBKR3FRWmZSaURfcG13cDh3UEJUTldBTWlvaFY2c0xiM1BsV2VPY3haT21veENOVVFzTW5R0gHPAUFVX3lxTE1uZEFWbXRLQUFFRHo3dkozaEZGM2RzYXZSRjJRMThWUHhzbzBOZW1EcGw5OVFJTF82YW9JakZxNkRIaVh2dDV4ajdYTUNScHhsTlROZFBQaDZTbnprYnlNRFZGSGhla1Z2dmc2aXpTTnRkTmxtZFJJaFZKYlJub1FXUnFJMmJBejVKX1A1S1hqQmFTNUZDN1c4TnFZUnVYR2pweXktbkprU3JmRy1mcS1MdF9kTnVETUZERUgxbUZDZW1PQWd0T1ZPbjUxRUFXdw?oc=5",
      "src": "India Today",
@@ -1344,12 +1355,6 @@
      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQi1zZlU3U2lZdUQ4Q3RrdGpOSUo5ZTgwcFRkd1kxMXZaOUMwdXFXMlF5WXM4TjZuN0E0UTJua3pZOUpjSXhfc2Y4ZlFkRUYzUnBGak5CbFd4dDF0WGhWUVd0SnVYNEh4cHhsQ3JiaXJaR01rRWF6ZEpjVjhPS3Y0bUxORkxRQ0RLMjNhRWdrYTNiS1hVUkk2SkFvQ1FJcHNFNjJhTEJmQkNwSHlmT2lfS0ktQnF4RS1teTZ2dXBiT042dnBGQnFSVHRvaVdwUFBrV0lCRTQyTXp3RVhXSE03aDlFMjEta2FmU1AtcVdvcE1wUHMwelpGT0dHYVdIaTNXaDBVNzhVYVJxVXpoSTVGT9IBlgJBVV95cUxNNl9mZUdxdDN4WVBuVTd5MGl4QUpOc0VXbk03VzNhWktMb0dWWlZqdW42bERhR2UxYkJYV0F0VXpFakw4ME9VUVl2S1NxUU1iUmRIWmVTeXlVblZjY0dtS3FlUDJTbm1pU0hjWElzSXdoWjYtVlB3WFBtTWkybElfTE9jeWUzbFZzRmZ4aVMzWTZzSXVqODFvRGZnMnRsTUZYekVwc2xVcW4yNlFuMkR5Q3FQRS0tNTM3cWdvY0Q2amlLaXUyalVwU2ZWaDVDSmNaRGk3V2xrNnhWZjZacXRtajE3NmtwYjA3Vl80dW95azRoQnRZdzM4ZmMyNjhUMnVHUWk0Nlhnazk4ZE85SHdHQ0Vzcmk1UQ?oc=5",
      "src": "The Times of India",
      "at": "18 Dec, 15:38"
-    },
-    {
-     "title": "Qualcomm Layoffs: India Teams May Face Job Cuts As Chipmaker Reduces Workforce",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVENEdFczaENyOGVuSEVLVHlxa0xYbGNLb2FoWTVlazJFZnFUU3lfanZFbHBDMjVfdGxNdnZKQmZ1bGw2QlFjVzBJN2pSV1NRaGJ5dFJVa3l0VVpDdnZSVnhrSmUyb3JvOUlOSTB0VFB3TS1yUUFIRDd1S3JQOE9xbGNIbDc0Nk0xUXZOVUU1aEprU3F4YjRUaUJCWThlcTZZRkUwMVNSSEo0SXl5V2g0bnhDRQ?oc=5",
-     "src": "Mashable India",
-     "at": "18 Dec, 16:31"
     }
    ]
   },
@@ -1398,16 +1403,10 @@
    "tag": "World",
    "items": [
     {
-     "title": "Alice Huang, At Centre Of Nvidia Scandal, To Be Indicted Soon: US Official",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUi1KWnJBaFJnN0tNS3l0ZGdvSG82TnZxRlVCNWE3OUt5ckVMQXpFcEhRaTRhclNrQmIxOF9YRzVzaXRxY1g2QnVLTzJDT3JBbXFadnN0aG1kSkhhQ3pQWUNIMjBKSjltSkRybmQ5MzAxN0luN3RIUUVVNG80ZFl5anEzbnNpVEYwWFcyVDNtV200Nno5MWpGRmNtaW5xeUo5LVdwSG1CMEV4ZHctTlVwUVJiT0FvSTZSY0E5VmEzTjEzY0tGNnF3?oc=5",
+     "title": "\"Abused By 100 Men, All Were Pakistanis\": UK Grooming Gang Survivor",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzFMZDNOc1ZYY2xwQ29BWDlpbTUyV0hrUHplSUtRUTZ1UkVmX2N2anpCeG5QeTBwRWRHcG5LcF9vNV9JRnlpM09qY1lYSWo2OV9KZFpMZmQzVTN5S0ZkQlBKd0hGQmdwREhGX0ZSVjE5blBnUzRRRmlIQjVHQTBPbEE1Q2E0aFJKS0k5aXNjWlJVRlNPUm9BbEJjWDBrRjlnNnB6ZzVJYw?oc=5",
      "src": "NDTV",
-     "at": "17 Dec, 20:23"
-    },
-    {
-     "title": "Raped by over 100 men as a child, all Pakistanis, testifies UK grooming gang survivor",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGRQSnRIY2Z6eVRTZFZFb2dVdlhwak9QZnVZcVR3dzlMTDF4MXNXYXd1Ql94UGhmaHFnR0RhR2FTcE5SWTFsaWdueDBna2NHMmRNNmJVN2pxTGtuc05WSTV3Mk1RTlJSQ2lzaFB3WndTY3JJY0pqM2Y1TnFrWlg5X3NCVm5iVEI4MVhiMmtBaWRocW50eTZDa0xaX0QzaEw0TlZra3lFS1ZhUDhkUWVRaWxZV3lwdkQxVkt6N3NEUzBhRzR4dUxHQ21mNi04TkJ2RkJtSG9kUFA0ZFhlZEU0?oc=5",
-     "src": "India Today",
-     "at": "18 Dec, 13:54"
+     "at": "18 Dec, 21:15"
     },
     {
      "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
@@ -1416,22 +1415,28 @@
      "at": "18 Dec, 19:57"
     },
     {
-     "title": "UK Man Goes To Pakistan To Marry, Relatives Kill Him Two Days After Wedding",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjh5VzlaVENRWnJwMDR6YS0wVWcwV0JMSDl5SHdSRWhOYk5Oc1JMVE16X1ByUWhXa2FVQVptQjFyRTV3Q1JjWGdxbXBGMlNqUFhLeUxWUGpjcTdPeDRDSmVIcjctVXpKSUE4RG50eG1XMVE5YnNKcEVoaGp4TnFhRk03X0VBWmpZbktvbkRLOFBOcVNLTTJQZ1Y2U01YQUxSWmN3NjJxZWZ3V2xIbTJydDdxeDZsQdIBvgFBVV95cUxPZ0JCb24xMkZmeW1XSmlad2lkYnNVN2l4OFEwSmMyZjZpOHQyM2lQWGYxdlVqenhybWREYXVyWndnZVdCcXFybGtJQWlnYWgyVV95QmdFai1tNHpGM3puNGh6d05vNnJVaDZmdXJ3WEJ1QVAwd0V4RzJta3RUcXY2RkRrMUFjVmVKR2dHamM3Z1JpMGZXdUUwQWdGTEpDcDJuRGpSeENNS2pCRHhtMmFESTBJUktfV3hqRkV2d0FR?oc=5",
-     "src": "NDTV",
-     "at": "18 Dec, 15:07"
-    },
-    {
-     "title": "‘Grabbed her neck, bit her chest’: Pakistani media mogul accused of violent rape in Las Vegas",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNM21qUm03YmFRUHlfTXp2U3lVYzhyRmktRnd3VElobWlBNDc2ZnZxUWd4S1VZUEZuREgwRXlQNWU5bkVZZjQzUUR5OVpPZWE2NzVKN0M5Z1BHcUkzdFR5Vk5WN1k4dHRGZG1nQlM4bl90aGh6aEJYdFZyTTQ5OFVncm0tRGpRX3U3VFdKQVE2YnJhNTRJZFpfcWw4WWQyT0FiOHZLYmZmYk1OWnRmaG5tTDM2dEN5dW1JNExvMElYN0lyNzRQRTRqQnFhYTJTVUwzMEloWGlyMjVxUndSQTFLaUlKQWxYcVFzWUFDZWRpeVl3NjZwd1JSMnRR?oc=5",
-     "src": "The Times of India",
-     "at": "18 Dec, 09:49"
+     "title": "Biden ate your homework? US senator corners Lutnick over Nvidia chips reaching China",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN0MwUjlGalEyc3NfQzdaaFNOTmdUeTJzNG02akN3WEhkOUZDUmcxX2hVWE1mTG1TeC1FeXIxNjFZTTlPRkdwWHh1ZGpsOTczWHl1aXNZVUxrNkhiN1JtcFlxN0EtLVlUM1BFSktQRmxNckIwd19xZWNfSUF2ZDRweWZHd3FUWnhVOHlmODlLWElTbTZXZmN2R19CUjNRWGlBd2F5V2U1UHZCbUJQLXptYk5ER0xFbXJpMC1ZcnA1alhTX0sxZnlfbi1QdU1KNmJra010MmI1YUUwZkRMU1JCQnAxcGFGckJndkHSAe8BQVVfeXFMTXl6Z3pMOVJLNmhZSlpjaU9PcUN1T0JZZENHZlBKUzh5VVlIM0Y0V01CNVJWSDZ5b3ljVXFKOUk0Z3FRTUhEelk3bThJX3dHXzZCMHZvRzlRR2tJNUo5WkYyUzQxOU5RZFRadUtyaGJKdkhpU1RHaFl1dWxlQnh6OHRwQS1pcnV6WGNZNjJaSlVzUDhYbHVKaUpINlJyQ243RTVEYXc0dWZObWdMQjZTTW9qNmJrVjItUzFGeHdYMzNvQWZ5WERiQ0FmRXZ2SHllVWdqRUFZcEdqYkhuWjIwNmMzM3p5Q2VqMnlJNGZlSEk?oc=5",
+     "src": "India Today",
+     "at": "18 Dec, 09:12"
     },
     {
      "title": "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSXhBQ0ZoNGlTM0w5c2xmWTJ3V0JoeElMLWF4Q0RKdFN2dWRUWXRBSWdGSEF2ZHpVMnZrTlZLM0h0NGx2VlAxRXpIbG95V1hycG1DbGplenpIbzNTWWgzVlMxcU54d0dyYjZJWkplb3lLdEFWQXgzY01vdy1tMlVlaTgwdVJtODYwbWZMVnNCRVF2dzVpWGtRM3owRXVBWmc3NDVLQXhZTk5HVnNnT2d5S283WlVqak01UEpOenlFMnp6V1JybHFXREFBZ080Yk3SAdYBQVVfeXFMTVFrMjZWNndkTmVhc3lzeG1nQURJZm1SSUIzWXVTdWg5OU01Y2FDb3BKTE5Rc2RuMUFyUXc5dndwX0RkNDlac1paYzZmeHRhdzE1dWQ3aVlzak5oOGhIdThscDFybXNjUkJiS2NZRXMtd09oY1FxMlpYUjkzMnR0V3hxSFNtMnBOTTBSc0pnaUdhYUMxcV9PUkIxOG9qYTJIckN4Z3lTLVFpQlYyQ3JicmY5bFMtc1VqRkxZNjdCRTRSNE1fWVg1RndRNktCak5zbXh2M3pJUQ?oc=5",
      "src": "The Hindu",
      "at": "17 Dec, 18:30"
+    },
+    {
+     "title": "'Grabbed By Neck, Bit Her Chest': Karachi Kings Owner Salman Iqbal Accused Of Sexual Assault",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ1Y1YklSRkt2RmRSdGp2U21Qb2tlUzFhT19wVElvc3VaWERmWkhoVUNwcDNuWGFyamg3LXhUVmlDR0xrRmtuc0luQUFDSDZOd1F2T3lkNFNLa25qZTlUdkdTVjY5TkE4MGNQaFowY0w4MUQya3lNeVEwRXJkWFBUNFhSX2ZmandWcEdXVFM1VHBYRXVHNTgzYjZpMlBidTE0QlhVRlRvOTRSNXEzd1R1cjg1MU4zSDhHQWo2Z2NzLUZjWDRFRFhKcDNVMTlnSDZZU0HSAdcBQVVfeXFMTnNGNFd3elMzTWx0TEpwQkQyYnJvTlRyU1VFeEVmOFNETDFVb0w4QlpTWElTTnNkaU1oM1lpeEhZQUJQYTZnQzVTb2tuT0lfR2hkRnJPMjNCQU9iZFdDY3FHbk95WXJrNTFlT0dCajBMUzVXd20yd0d6QzYzUkdwcXVyclRXcHlEV1dvMFlVZ0FKVU9naFVSMmRBdlhLQ2VBZ0I5NC1ObkJ4S1dfUnp1empHbHAxZnppN1c3OENLbDVJRGt5R1BzUkloVmw5WmJhcHZ2c25Sck0?oc=5",
+     "src": "News18",
+     "at": "18 Dec, 13:18"
+    },
+    {
+     "title": "US-Iran War Live Updates: Iran’s IRGC warns tankers over unauthorised ship-to-ship oil transfers in Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPd3JWd0xGZEJTZVNqdzFFS2lyM1hWeHU0UkN6S1RWTGMzWjB5MDBtUDBZc0pHd2JKX3g5NzV0SnBXbTljWnJic09VazVkVU5GWHlydVZ0Rl9SQktUTzh3ZlhnWWQwSFJVYUNaY0xFLUJXWUQwT1N4OGhFN2UtM0VYNkluSkkydDdjOEpBU2RvVmFwejJzNkwxZ01KMUtqVllRYl9MZFd1dktwOFQ4VmtEbkdHYlhzRVA0UUt5UTB1VmZfd0l4TEdURnpMNllPbkE5OFc1dDF1N1VDeTFDSnVQaXZycjJQUHZKaWtKaHJqc2TSAfcBQVVfeXFMTWRXdjRYYmhxam84d1IxdExqc0l0Vkk3NUduNGpVXzctSVJ1RjFSeWUtVllKbnR5UTFmaTk0OTBUNW9aQ3cxc2hQUllza01oYUJ2RXJTNC0yUlF3VXZSVFZRbldTSEVESmY2Y0lRQ1NvQjVzSEszUU5VNHdEVjBFWnlEUDQ3UmNUcGtHNUlPdkU1NVZ4M0tCMXFpQndaT25VTzBKWm5nZU9nNDU5N2RaekN4dnZkbWUwM1E1dUtocl9uRlNPSmZFeHhmU3NBTzNGS2ltNzhvM1lLLWc4NzZqSUc3bEFJYjJ1UnowZjhOcDNoME5zRVlhSQ?oc=5",
+     "src": "The Indian Express",
+     "at": "18 Dec, 21:01"
     }
    ]
   },
@@ -1457,22 +1462,22 @@
      "at": "18 Dec, 16:31"
     },
     {
-     "title": "Qualcomm confirms global job cuts amid AI chip expansion",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFNjX20yMFJCSjhsdjE4R3JneUFMVHVSdzY2ei05elhNTTRxcExuVUp1aENrLXBjOU92Sk80Qkt3TnJQRktUaWl1VEZQTGItVVhFN1dmajNzQmVkYk9qN3FvUVdrZ2lkZHlqMVctSUdRSXlTTHM2ZDZhY2hNaUozRXdFU25JN1V0N005R3FwUUpOZEpfaU5IdzJoMmhHeGVQQWtz?oc=5",
-     "src": "https://internationalfinance.com/",
-     "at": "18 Dec, 13:28"
-    },
-    {
      "title": "Big cities lead India's job market, but smaller hubs compete on pay",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaWt1V1dCQjdUajlYU3ZvNDN3bnVJc0Fxam9HalVEOU1XMUdZUktvNUtfT0d4ZF9Wcm5LQXlYQlhDRW1ILTFRalF0dVRyMVg0YXVoVjJNcUJNQndzclc3RmZQdndXVUpURXRfNmFiUDFUNGw0OXE0YmgtdG1KOHVveDhNYmpNTEMxdndWN1k5bnR1ZlA2eFJlcDg1MVh4QmhoQXdPUDVR?oc=5",
      "src": "Industry Odisha",
      "at": "17 Dec, 22:30"
     },
     {
-     "title": "Sun Pharma surges 5%, hits new high; market cap crosses ₹5 trn, beats HUL",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUW1BcUg1SDMyaVc1MThIaFNRdTN0UW1odVhYQk5ZaTBTaFQ3VWFrUWdGVTRBdWRrV3ZHYVZMMTNFci1IaXFiSFNULUd4b3hYdTNycTN5WDNNNWI5dnVfd3VCZ2ZEMnd1S2txcnByRlNGT1dORlc5enMxMlpKRTJRVWxRUlVSd2I4WFdtSkE3V0szbi1LMFVDR09OTEZ1SFZVWWFUNFJkQQ?oc=5",
-     "src": "IndiaIPO",
-     "at": "18 Dec, 16:03"
+     "title": "Qualcomm confirms global job cuts amid AI chip expansion",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFNjX20yMFJCSjhsdjE4R3JneUFMVHVSdzY2ei05elhNTTRxcExuVUp1aENrLXBjOU92Sk80Qkt3TnJQRktUaWl1VEZQTGItVVhFN1dmajNzQmVkYk9qN3FvUVdrZ2lkZHlqMVctSUdRSXlTTHM2ZDZhY2hNaUozRXdFU25JN1V0N005R3FwUUpOZEpfaU5IdzJoMmhHeGVQQWtz?oc=5",
+     "src": "https://internationalfinance.com/",
+     "at": "18 Dec, 13:28"
+    },
+    {
+     "title": "Stock Bull Run Powers Ahead After Blockbuster Jobs: Markets Wrap",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUd1alN5Q3dTVFB3eC1WcjFRX290S1RWeDFXSGdBQ1N5OVVNOUlYeVZYM1VIanJWU1BoYndHS01nTVVsMzAwOWNHTFJtT1dPdmtqb3huTFdvYURSWV9LRi11TmI1cWZ5b1FTRnhUV0J0ZlAyMGt2VW5hNlpfdVJkMUNTaTVVS3VsUFRBMURfY9IBlwFBVV95cUxNQ3lQLUJRY1E3RkszUXZkRmpFRFRNNXlwa3JDQ2hnTG42TnpnNW9qczRsaDNKS3VTendxRmpwS3laMHlFQlVmUU51Z3FnaklVSFZkZi14Tk1RU2xLYlJpZ3pqTVNLZEJnVTNVZndJV0hrbW54WDlva1Fha3VZc2VBNFc4UTZhaTBZVjJQOEtKaml3QVFpdURZ?oc=5",
+     "src": "NDTV Profit",
+     "at": "18 Dec, 03:28"
     }
    ]
   }
