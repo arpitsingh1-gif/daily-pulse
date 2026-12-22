@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22T09:31:14.615Z",
- "label": "22 Dec, 15:01 IST",
+ "generatedAt": "2026-12-22T09:51:08.649Z",
+ "label": "22 Dec, 15:21 IST",
  "markets": {
   "indices": [
    {
@@ -270,41 +270,39 @@
    {
     "name": "Hang Seng",
     "g": "HSI:INDEXHANGSENG",
-    "price": 22237.14,
-    "chg": 22.34,
-    "pct": 0.1,
+    "price": 22230.68,
+    "chg": 15.88,
+    "pct": 0.07,
     "spark": [
      22214.8,
-     22237.14
+     22230.68
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    },
    {
     "name": "FTSE 100",
     "g": "UKX:INDEXFTSE",
-    "price": 10753.45,
-    "chg": 68.61,
-    "pct": 0.64,
+    "price": 10795.7,
+    "chg": 42.25,
+    "pct": 0.39,
     "spark": [
-     10684.84,
-     10753.45
+     10753.45,
+     10795.7
     ],
     "fx": false,
-    "ok": true,
-    "stale": true
+    "ok": true
    }
   ],
   "vix": {
    "name": "India VIX",
    "g": "INDIA_VIX:INDEXNSE",
-   "price": 13.42,
-   "chg": -0.19,
-   "pct": -1.41,
+   "price": 13.4,
+   "chg": -0.22,
+   "pct": -1.6,
    "spark": [
-    13.61,
-    13.42
+    13.62,
+    13.4
    ],
    "fx": false,
    "ok": true
@@ -313,12 +311,12 @@
    {
     "name": "Nifty BeES",
     "g": "NIFTYBEES:NSE",
-    "price": 289.51,
-    "chg": -2.22,
-    "pct": -0.76,
+    "price": 290.4,
+    "chg": -1.33,
+    "pct": -0.46,
     "spark": [
      291.73,
-     289.51
+     290.4
     ],
     "fx": false,
     "ok": true
@@ -326,12 +324,12 @@
    {
     "name": "Bank BeES",
     "g": "BANKBEES:NSE",
-    "price": 646.46,
-    "chg": -5.43,
-    "pct": -0.83,
+    "price": 650.45,
+    "chg": -1.44,
+    "pct": -0.22,
     "spark": [
      651.89,
-     646.46
+     650.45
     ],
     "fx": false,
     "ok": true
@@ -347,17 +345,18 @@
      775.33
     ],
     "fx": false,
-    "ok": true
+    "ok": true,
+    "stale": true
    },
    {
     "name": "Gold BeES",
     "g": "GOLDBEES:NSE",
-    "price": 101.27,
-    "chg": -1.13,
-    "pct": -1.1,
+    "price": 101.3,
+    "chg": -1.1,
+    "pct": -1.07,
     "spark": [
      102.4,
-     101.27
+     101.3
     ],
     "fx": false,
     "ok": true
@@ -365,12 +364,12 @@
    {
     "name": "Silver BeES",
     "g": "SILVERBEES:NSE",
-    "price": 137.22,
-    "chg": -3.67,
-    "pct": -2.6,
+    "price": 137.09,
+    "chg": -3.8,
+    "pct": -2.7,
     "spark": [
      140.89,
-     137.22
+     137.09
     ],
     "fx": false,
     "ok": true
@@ -378,12 +377,12 @@
    {
     "name": "Nasdaq 100",
     "g": "MON100:NSE",
-    "price": 287.6,
-    "chg": -2.44,
-    "pct": -0.84,
+    "price": 287.76,
+    "chg": -2.28,
+    "pct": -0.79,
     "spark": [
      290.04,
-     287.6
+     287.76
     ],
     "fx": false,
     "ok": true
@@ -443,12 +442,12 @@
    {
     "name": "Reliance",
     "g": "RELIANCE:NSE",
-    "price": 1221.9,
-    "chg": -13.6,
-    "pct": -1.1,
+    "price": 1227.4,
+    "chg": -8.1,
+    "pct": -0.66,
     "spark": [
      1235.5,
-     1221.9
+     1227.4
     ],
     "fx": false,
     "ok": true,
@@ -457,54 +456,54 @@
    {
     "name": "TCS",
     "g": "TCS:NSE",
-    "price": 2505.7,
-    "chg": -8,
-    "pct": -0.32,
+    "price": 2525.4,
+    "chg": 11.7,
+    "pct": 0.47,
     "spark": [
      2513.7,
-     2505.7
+     2525.4
     ],
     "fx": false,
     "ok": true,
-    "pe": 17.6
+    "pe": 17.7
    },
    {
     "name": "HDFC Bank",
     "g": "HDFCBANK:NSE",
-    "price": 863.65,
-    "chg": -4.8,
-    "pct": -0.55,
+    "price": 865.7,
+    "chg": -2.75,
+    "pct": -0.32,
     "spark": [
      868.45,
-     863.65
+     865.7
     ],
     "fx": false,
     "ok": true,
-    "pe": 16.6
+    "pe": 16.7
    },
    {
     "name": "Infosys",
     "g": "INFY:NSE",
-    "price": 1105.5,
-    "chg": -9.5,
-    "pct": -0.85,
+    "price": 1113.5,
+    "chg": -1.5,
+    "pct": -0.13,
     "spark": [
      1115,
-     1105.5
+     1113.5
     ],
     "fx": false,
     "ok": true,
-    "pe": 14.6
+    "pe": 14.7
    },
    {
     "name": "ICICI Bank",
     "g": "ICICIBANK:NSE",
-    "price": 1624.8,
-    "chg": 0.4,
-    "pct": 0.02,
+    "price": 1621.1,
+    "chg": -3.3,
+    "pct": -0.2,
     "spark": [
      1624.4,
-     1624.8
+     1621.1
     ],
     "fx": false,
     "ok": true,
@@ -513,40 +512,40 @@
    {
     "name": "SBI",
     "g": "SBIN:NSE",
-    "price": 1073.6,
-    "chg": -9.4,
-    "pct": -0.87,
+    "price": 1084,
+    "chg": 1,
+    "pct": 0.09,
     "spark": [
      1083,
-     1073.6
+     1084
     ],
     "fx": false,
     "ok": true,
-    "pe": 11
+    "pe": 11.1
    },
    {
     "name": "Bharti Airtel",
     "g": "BHARTIARTL:NSE",
-    "price": 1968.7,
-    "chg": -48.2,
-    "pct": -2.39,
+    "price": 1982.2,
+    "chg": -34.7,
+    "pct": -1.72,
     "spark": [
      2016.9,
-     1968.7
+     1982.2
     ],
     "fx": false,
     "ok": true,
-    "pe": 38.8
+    "pe": 39
    },
    {
     "name": "L&T",
     "g": "LT:NSE",
-    "price": 4257,
-    "chg": -33,
-    "pct": -0.77,
+    "price": 4257.8,
+    "chg": -32.2,
+    "pct": -0.75,
     "spark": [
      4290,
-     4257
+     4257.8
     ],
     "fx": false,
     "ok": true,
@@ -555,12 +554,12 @@
    {
     "name": "Tata Motors",
     "g": "TMPV:NSE",
-    "price": 248,
-    "chg": -3.15,
-    "pct": -1.25,
+    "price": 249.45,
+    "chg": -1.7,
+    "pct": -0.68,
     "spark": [
      251.15,
-     248
+     249.45
     ],
     "fx": false,
     "ok": true
@@ -568,16 +567,16 @@
    {
     "name": "M&M",
     "g": "M%26M:NSE",
-    "price": 3455.5,
-    "chg": -29.1,
-    "pct": -0.84,
+    "price": 3466.5,
+    "chg": -18.1,
+    "pct": -0.52,
     "spark": [
      3484.6,
-     3455.5
+     3466.5
     ],
     "fx": false,
     "ok": true,
-    "pe": 20
+    "pe": 20.1
    },
    {
     "name": "Maruti Suzuki",
@@ -596,54 +595,54 @@
    {
     "name": "ITC",
     "g": "ITC:NSE",
-    "price": 300.45,
-    "chg": -0.55,
-    "pct": -0.18,
+    "price": 301.3,
+    "chg": 0.3,
+    "pct": 0.1,
     "spark": [
      301,
-     300.45
+     301.3
     ],
     "fx": false,
     "ok": true,
-    "pe": 19.9
+    "pe": 20
    },
    {
     "name": "HUL",
     "g": "HINDUNILVR:NSE",
-    "price": 2137.3,
-    "chg": -38,
-    "pct": -1.75,
+    "price": 2150.1,
+    "chg": -25.2,
+    "pct": -1.16,
     "spark": [
      2175.3,
-     2137.3
+     2150.1
     ],
     "fx": false,
     "ok": true,
-    "pe": 33.4
+    "pe": 33.5
    },
    {
     "name": "Sun Pharma",
     "g": "SUNPHARMA:NSE",
-    "price": 2139.6,
-    "chg": -20.4,
-    "pct": -0.94,
+    "price": 2151.9,
+    "chg": -8.1,
+    "pct": -0.38,
     "spark": [
      2160,
-     2139.6
+     2151.9
     ],
     "fx": false,
     "ok": true,
-    "pe": 46.8
+    "pe": 47
    },
    {
     "name": "Bajaj Finance",
     "g": "BAJFINANCE:NSE",
-    "price": 1067.3,
-    "chg": -17.7,
-    "pct": -1.63,
+    "price": 1068.6,
+    "chg": -16.4,
+    "pct": -1.51,
     "spark": [
      1085,
-     1067.3
+     1068.6
     ],
     "fx": false,
     "ok": true,
@@ -652,204 +651,154 @@
    {
     "name": "Adani Ent",
     "g": "ADANIENT:NSE",
-    "price": 2274.1,
-    "chg": 8.3,
-    "pct": 0.37,
+    "price": 2264.2,
+    "chg": -1.6,
+    "pct": -0.07,
     "spark": [
      2265.8,
-     2274.1
+     2264.2
     ],
     "fx": false,
     "ok": true,
-    "pe": 48.8
+    "pe": 48.7
    }
   ],
   "gainers": [
    {
-    "name": "Adani Ent",
-    "g": "ADANIENT:NSE",
-    "price": 2274.1,
-    "chg": 8.3,
-    "pct": 0.37,
+    "name": "TCS",
+    "g": "TCS:NSE",
+    "price": 2525.4,
+    "chg": 11.7,
+    "pct": 0.47,
     "spark": [
-     2265.8,
-     2274.1
+     2513.7,
+     2525.4
     ],
     "fx": false,
     "ok": true,
-    "pe": 48.8
+    "pe": 17.7
    },
    {
-    "name": "ICICI Bank",
-    "g": "ICICIBANK:NSE",
-    "price": 1624.8,
-    "chg": 0.4,
-    "pct": 0.02,
+    "name": "ITC",
+    "g": "ITC:NSE",
+    "price": 301.3,
+    "chg": 0.3,
+    "pct": 0.1,
     "spark": [
-     1624.4,
-     1624.8
+     301,
+     301.3
     ],
     "fx": false,
     "ok": true,
-    "pe": 19.9
+    "pe": 20
+   },
+   {
+    "name": "SBI",
+    "g": "SBIN:NSE",
+    "price": 1084,
+    "chg": 1,
+    "pct": 0.09,
+    "spark": [
+     1083,
+     1084
+    ],
+    "fx": false,
+    "ok": true,
+    "pe": 11.1
    }
   ],
   "losers": [
    {
     "name": "Bharti Airtel",
     "g": "BHARTIARTL:NSE",
-    "price": 1968.7,
-    "chg": -48.2,
-    "pct": -2.39,
+    "price": 1982.2,
+    "chg": -34.7,
+    "pct": -1.72,
     "spark": [
      2016.9,
-     1968.7
+     1982.2
     ],
     "fx": false,
     "ok": true,
-    "pe": 38.8
-   },
-   {
-    "name": "HUL",
-    "g": "HINDUNILVR:NSE",
-    "price": 2137.3,
-    "chg": -38,
-    "pct": -1.75,
-    "spark": [
-     2175.3,
-     2137.3
-    ],
-    "fx": false,
-    "ok": true,
-    "pe": 33.4
+    "pe": 39
    },
    {
     "name": "Bajaj Finance",
     "g": "BAJFINANCE:NSE",
-    "price": 1067.3,
-    "chg": -17.7,
-    "pct": -1.63,
+    "price": 1068.6,
+    "chg": -16.4,
+    "pct": -1.51,
     "spark": [
      1085,
-     1067.3
+     1068.6
     ],
     "fx": false,
     "ok": true,
     "pe": 30.7
    },
    {
-    "name": "Tata Motors",
-    "g": "TMPV:NSE",
-    "price": 248,
-    "chg": -3.15,
-    "pct": -1.25,
+    "name": "HUL",
+    "g": "HINDUNILVR:NSE",
+    "price": 2150.1,
+    "chg": -25.2,
+    "pct": -1.16,
     "spark": [
-     251.15,
-     248
-    ],
-    "fx": false,
-    "ok": true
-   },
-   {
-    "name": "Reliance",
-    "g": "RELIANCE:NSE",
-    "price": 1221.9,
-    "chg": -13.6,
-    "pct": -1.1,
-    "spark": [
-     1235.5,
-     1221.9
+     2175.3,
+     2150.1
     ],
     "fx": false,
     "ok": true,
-    "pe": 20.2
+    "pe": 33.5
+   },
+   {
+    "name": "L&T",
+    "g": "LT:NSE",
+    "price": 4257.8,
+    "chg": -32.2,
+    "pct": -0.75,
+    "spark": [
+     4290,
+     4257.8
+    ],
+    "fx": false,
+    "ok": true,
+    "pe": 32.8
+   },
+   {
+    "name": "Tata Motors",
+    "g": "TMPV:NSE",
+    "price": 249.45,
+    "chg": -1.7,
+    "pct": -0.68,
+    "spark": [
+     251.15,
+     249.45
+    ],
+    "fx": false,
+    "ok": true
    }
   ],
   "breadth": {
-   "up": 2,
+   "up": 3,
    "total": 16
   },
   "trending": false,
-  "ipo": [
-   {
-    "title": "Sillverton Industries Limited IPO GMP Points to ₹78 Listing",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb1c2emNVQWs5ejE2eExoajIxWWdHel93TDNDYWVZRm1SdzdBQm9Zd3JRbm83VEpNU1lXUm1pY2NRRjJfdmdQTk5YMVNxYVRCV3dfV2dzQnhmSURMVmphWEszQm91dE91d2Y1WS1ITWVXdjFRYU81bDVpbVQ5QkxxM05fR3BWR0pY?oc=5",
-    "src": "Multibagg AI",
-    "at": "22 Dec, 11:30"
-   },
-   {
-    "title": "Sagar Defence Engineering’s Rs 3,410 cr IPO opens today: Should you apply or skip? Check business overview",
-    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNd2M0d1B2Q2dnNE9NdVRxc1NuWEJRbllneXNxTUhPX3AwTXZHVExRaU5sTUhYZlF6a0MxNDdnemsydWVmTEdzbGItQkUwaTJ5cF92SXZIanNMa3UwMnV4MjZxZW1leXk0V2pxOXMteEpqbHJBS2VEWjVUZ2xkOW5ONmc5UE9LZTA0enhOSTVRRXFodWJvS0EwZ1VkbU1TWFAxRFhxV2plenNsb0Fud2V1MUVISGpZeElOZDlGRm9HcFlUNjBnc1RCTzRwUWhzS1Z3NGVLR0ltX01iYmNubkpZclNQQUc5THlscy1fbENCakhBV3hrSEg2T0lqTElIdlFVNFh4RTlTcTlScUJYUzdzTk1kM2l2bVVZNl9hMV9sY3gxd0FoVHRtWDhMWXTSAbICQVVfeXFMT0ZNTVdwdXRoYk40eURfV0tjbFA1dmNQYW4td19ZZURzdjVRQlBrUjExbkR1NEhSYnh3N2k3ckRQbWpxMkxGQnRjQ2FBQUpES0VMSjJPUU5CR3ZGY2NyYUIzTmZuMEM4WlliZ3VrRnhvSmoybWhLSk12LWt2WWQ1bWZ4WEZYZU1kOVlBeURXLVZlTjJBSm9zVXVfVDJmS0VDVFJhajZPaG9JcUltUU1ibFRuZWNRWTRQcnUwT25pWl9pQXZCV3B4TUc3SkMwc0NIVDNFVlFaaDh3c2VVcDBleHJQLXp3YVJEX3hnMzRTdjBweDluUWN6cEE0LUFUZGdwQWFKUHA0UHRmNUhVclRhXzFtU1FUaGwyUFZBeTh4WFp4bHJQSnd0WURRVGx1Ylk5enZ3?oc=5",
-    "src": "The Economic Times",
-    "at": "22 Dec, 08:59"
-   },
-   {
-    "title": "Maharaja Polyfab IPO: DRHP, Issue Size & Review",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vVmozVUVMejc0THFWVjZpdjVlUHo4MEFrNmY4TDNCWUxUc0JnV09FVnVxV0ZVbUozQkRvWmtiem9FcGEtNmVyT0YxZEdZeFpiOXVyVWZoeWdOZmdaM2RuTDU0Tl8?oc=5",
-    "src": "IndiaIPO",
-    "at": "22 Dec, 05:58"
-   },
-   {
-    "title": "Sillverton Industries IPO GMP Signals Muted ₹2 Listing Gain",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMnREak5zOW8zeWhGSVU5M1BsMHpMXzhnR0pDdFEzVWZWNFNCSVFnNUJBYXVHbmpBbFdkSGJrUXgxYnJ6dE1KTjNWQld3X3IyZklSQ2N2R1hlY3VwRWxtVUtMcC1WT2JZblV3TWs2eUtuUEQyU01QVk4zcU1sUlc5NlVXb28?oc=5",
-    "src": "Multibagg AI",
-    "at": "22 Dec, 09:30"
-   },
-   {
-    "title": "Krishna Buildspace IPO Date, Review, Price, Allotment Details",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRGg1ZTlLeXBKdEw0amVvanRPN1l1dG53MGE3dzZDNDROZmo4OXNNLUtlbmVDaTNxY3pfNDNMUDgyc2Nrd1RDMHdzcWdNMDRaQzF3am5oM1d0S05OS2JURA?oc=5",
-    "src": "IPO Watch",
-    "at": "22 Dec, 13:38"
-   },
-   {
-    "title": "Supreet Chemicals Limited IPO: 13.87x P/E Trails Peers",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcjRHQ28xanNlVmZoMC0xd2laQmNFZ0gycUptaExxVUVFOHRmZUxlQ1RiNGVWWGVJS3hUak1RSTB6aXJLT2NITTdvRkN5dV84Y1RWRlBVaTlOQTJveUJUaUxKZ0xRTjkzT19yMUdjb3VqQW0wa3BjSHNRM2lsTTVWYzB3Mm1RUWM2LWYwZA?oc=5",
-    "src": "Multibagg AI",
-    "at": "22 Dec, 10:31"
-   },
-   {
-    "title": "Sagar Defence Engineering IPO Opens, QIB Demand Unreported",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXlaWHZFRlB3NGhwRmhCU3ZJYkx5VG9Ec0RGVVkxMFZMREluZXE1VEk1QnlOUEIwOXNpUVZLM25HZkhpOVpWZ0NWeHFLdHpTTEd1QmZDN2RmWEpaZWZ4WWZuWFFjN0xsSDQzUWhJa0l1TlhQMkJETlZua2tsVzNMSnltUFI?oc=5",
-    "src": "Multibagg AI",
-    "at": "22 Dec, 09:31"
-   },
-   {
-    "title": "SEBI Restricts IPO Grey Market Premium Sharing by Registered Entities Under Its December 2026 Advisory",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTExhZmp6amZCQnUtdUxpM2gwQTlRM1J0NE5LcjZjRnZwY01xUnJjRHlia29DU0xsUGRFWnJKWEhWTzNLZkNsalQtVDU4Y01qYmRfSEZsTmthaWNkX2RiU2JEWDNPR2F6emx2Qk0wc3VPTWI1dHVOUmJ6QlFLVmUzTkFCUllDZ2Z0eHlFNm84REVNdk9Ed3hEdFc2d1Q1THBPRGNRZUVoSWRvNTBnSGFOWk5XRGlSeHQ1d1hvUkpIakdvbnpRRjc4cnV6cUk0TTMyd21FM0tuNnIxRG5Mc2c?oc=5",
-    "src": "Kotak Neo",
-    "at": "22 Dec, 12:38"
-   },
-   {
-    "title": "IPOs Today Dec 22: ₹3,992 Crore of New Issues Open; Carlsberg Allotment in Focus After 65x Subscription",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSk01REU2bW83WVdiTGxvRWRHZWM0N3Y2cTdLMUFXUEkzZnU1dDdBVEtmazNnX0pkSklYdUpDVTVqVjJXWUpaMWpNOGV5YldqSTFlZEUtX0swQWQ4XzJwTDRHX2RkM1FRZEllQllpUHBLSnhPT2ZnaF91QVpncHFzNFB3?oc=5",
-    "src": "NiftyTrader",
-    "at": "22 Dec, 10:32",
-    "f": {
-     "sub": "65x subscribed"
-    }
-   },
-   {
-    "title": "India IPO market: Three mainboard issues target ₹3,944 crore",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNanNqU3N4YVQzQlNUbXBqdzY5MlAzS0Jsb09jWWRaMTV2ZllNZnFDY1RPOVJKWUhRU04tcjkzVVFLSjlMeWY3VXlMMGxjV1lmeUhicXdfd2UxQXQ0MkZqQ0dUQWtCR3dkTHllXy1GQU45Y3RkUnRCX04zRW5hWHZqVm5CZThVODg?oc=5",
-    "src": "Multibagg AI",
-    "at": "22 Dec, 12:30"
-   }
-  ],
+  "ipo": [],
   "insights": [
-   "Breadth: 2/16 stocks up — broadly weak today",
-   "Top mover: Adani Ent +0.37%",
-   "Weakest: Bharti Airtel -2.39%",
+   "Breadth: 3/16 stocks up — broadly weak today",
+   "Top mover: TCS +0.47%",
+   "Weakest: Bharti Airtel -1.72%",
    "Hot sector: Pharma +0.61% · Cold: FMCG -0.87%",
    "1/8 sectors green today",
    "Nifty 50 down 0.57% — bearish session",
-   "Rich valuations: Sun Pharma P/E 46.8, Adani Ent P/E 48.8",
-   "India VIX 13.42 — moderate volatility",
+   "Rich valuations: Sun Pharma P/E 47, Adani Ent P/E 48.7",
+   "India VIX 13.4 — moderate volatility",
    "Global cues: S&P 500 +0.66%, Nikkei 225 -0.69%"
   ],
   "context": [
    "Broad selling today — most large-caps fell. Down days are exactly when disciplined SIP investors keep buying units cheaper.",
    "Money rotated into Pharma and out of FMCG. Sector leadership shifts often — chasing last month's hottest sector is a classic beginner trap.",
-   "India VIX is low (13.42) — calm, low expected volatility. Calm markets breed complacency; a good time to check your asset allocation, not to chase risk."
+   "India VIX is low (13.4) — calm, low expected volatility. Calm markets breed complacency; a good time to check your asset allocation, not to chase risk."
   ]
  },
  "news": [
