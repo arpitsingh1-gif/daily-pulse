@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T04:01:44.557Z",
- "label": "24 Dec, 09:31 IST",
+ "generatedAt": "2026-12-24T04:20:53.432Z",
+ "label": "24 Dec, 09:50 IST",
  "markets": {
   "indices": [
    {
@@ -33,12 +33,12 @@
    {
     "name": "Bank Nifty",
     "g": "NIFTY_BANK:INDEXNSE",
-    "price": 62990.5,
-    "chg": 251.5,
-    "pct": 0.4,
+    "price": 62902.95,
+    "chg": -87.55,
+    "pct": -0.14,
     "spark": [
-     62739,
-     62990.5
+     62990.5,
+     62902.95
     ],
     "fx": false,
     "ok": true
@@ -46,12 +46,12 @@
    {
     "name": "Nifty IT",
     "g": "NIFTY_IT:INDEXNSE",
-    "price": 32353.1,
-    "chg": -419,
-    "pct": -1.28,
+    "price": 32103.2,
+    "chg": -249.9,
+    "pct": -0.77,
     "spark": [
-     32772.1,
-     32353.1
+     32353.1,
+     32103.2
     ],
     "fx": false,
     "ok": true
@@ -98,12 +98,12 @@
    {
     "name": "Silver $",
     "g": "SIW00:COMEX",
-    "price": 42.28,
-    "chg": 0.93,
-    "pct": 2.25,
+    "price": 42.52,
+    "chg": 1.17,
+    "pct": 2.84,
     "spark": [
      41.35,
-     42.28
+     42.52
     ],
     "fx": true,
     "ok": true
@@ -126,12 +126,12 @@
    {
     "name": "Bank",
     "g": "NIFTY_BANK:INDEXNSE",
-    "price": 62990.5,
-    "chg": 251.5,
-    "pct": 0.4,
+    "price": 62902.95,
+    "chg": -87.55,
+    "pct": -0.14,
     "spark": [
-     62739,
-     62990.5
+     62990.5,
+     62902.95
     ],
     "fx": false,
     "ok": true
@@ -139,12 +139,12 @@
    {
     "name": "IT",
     "g": "NIFTY_IT:INDEXNSE",
-    "price": 32353.1,
-    "chg": -419,
-    "pct": -1.28,
+    "price": 32103.2,
+    "chg": -249.9,
+    "pct": -0.77,
     "spark": [
-     32772.1,
-     32353.1
+     32353.1,
+     32103.2
     ],
     "fx": false,
     "ok": true
@@ -425,17 +425,17 @@
    {
     "name": "Axis Small Cap",
     "cat": "Small Cap",
-    "nav": 137.82,
-    "pct": -0.8,
-    "date": "22-12-2026",
+    "nav": 138.92,
+    "pct": 0.8,
+    "date": "23-12-2026",
     "ok": true
    },
    {
     "name": "Axis ELSS Tax Saver",
     "cat": "ELSS · 80C",
-    "nav": 118.3,
-    "pct": -0.63,
-    "date": "22-12-2026",
+    "nav": 119.07,
+    "pct": 0.66,
+    "date": "23-12-2026",
     "ok": true
    }
   ],
@@ -610,12 +610,12 @@
    {
     "name": "HUL",
     "g": "HINDUNILVR:NSE",
-    "price": 2153.8,
-    "chg": -35.2,
-    "pct": -1.61,
+    "price": 2155,
+    "chg": -34,
+    "pct": -1.55,
     "spark": [
      2189,
-     2153.8
+     2155
     ],
     "fx": false,
     "ok": true,
@@ -638,17 +638,16 @@
    {
     "name": "Bajaj Finance",
     "g": "BAJFINANCE:NSE",
-    "price": 1087,
-    "chg": 19.3,
-    "pct": 1.81,
+    "price": 1079.3,
+    "chg": -7.7,
+    "pct": -0.71,
     "spark": [
-     1067.7,
-     1087
+     1087,
+     1079.3
     ],
     "fx": false,
     "ok": true,
-    "pe": 31.2,
-    "stale": true
+    "pe": 31
    },
    {
     "name": "Adani Ent",
@@ -679,33 +678,18 @@
     "fx": false,
     "ok": true,
     "pe": 49.5
-   },
-   {
-    "name": "Bajaj Finance",
-    "g": "BAJFINANCE:NSE",
-    "price": 1087,
-    "chg": 19.3,
-    "pct": 1.81,
-    "spark": [
-     1067.7,
-     1087
-    ],
-    "fx": false,
-    "ok": true,
-    "pe": 31.2,
-    "stale": true
    }
   ],
   "losers": [
    {
     "name": "HUL",
     "g": "HINDUNILVR:NSE",
-    "price": 2153.8,
-    "chg": -35.2,
-    "pct": -1.61,
+    "price": 2155,
+    "chg": -34,
+    "pct": -1.55,
     "spark": [
      2189,
-     2153.8
+     2155
     ],
     "fx": false,
     "ok": true,
@@ -754,22 +738,22 @@
     "pe": 20.1
    },
    {
-    "name": "L&T",
-    "g": "LT:NSE",
-    "price": 4257.3,
-    "chg": -28.1,
-    "pct": -0.66,
+    "name": "Bajaj Finance",
+    "g": "BAJFINANCE:NSE",
+    "price": 1079.3,
+    "chg": -7.7,
+    "pct": -0.71,
     "spark": [
-     4285.4,
-     4257.3
+     1087,
+     1079.3
     ],
     "fx": false,
     "ok": true,
-    "pe": 32.8
+    "pe": 31
    }
   ],
   "breadth": {
-   "up": 2,
+   "up": 1,
    "total": 16
   },
   "trending": false,
@@ -799,18 +783,6 @@
     "at": "24 Dec, 07:32"
    },
    {
-    "title": "Gray Market (Grey Market) in IPO: GMP Meaning, Formula and Risks",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xMWxjSl9OVjFzQ0p0czh1Q2dUaHhNanVaUHBiU0d6eHNJX2lHRnctM3NPaGQ4OTlmTGVmX0hOd2stTUNNVklVdmk3a0gxSEZDcXBwMXl4NS01ZUhz?oc=5",
-    "src": "Univest",
-    "at": "23 Dec, 22:20"
-   },
-   {
-    "title": "Carlsberg India IPO Analysis: Apply or Avoid?",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTS1VOEQyT0N2NFdRU2dRVnhPczl5eHB2VHZ0TDV6YXlqN3FjcFZPeDVLcXV1V3lxMUxhWDF5MFktUnlZSl9TNWN2UUZEWlQtVmo5YzZlYmVhYnA3WkotQ0lYTzc4QQ?oc=5",
-    "src": "IPO Watch",
-    "at": "24 Dec, 07:20"
-   },
-   {
     "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5",
     "src": "IPO Watch",
@@ -823,24 +795,36 @@
     "at": "23 Dec, 10:55"
    },
    {
-    "title": "Carlsberg India IPO Allotment Status: Check Online",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3QXRaTUp0S0lJRFNYVU5HTWYzMlJCLWptbFVmWUhwN3VXU2ZmMXJmTzJsbEJHdmtQa1dsY1JHa05jN3VIcHQ3X215cGlvQXBHMl9NNzI0anItRkZ6VmhDLVExRy13aFB2?oc=5",
+    "title": "Carlsberg India IPO Analysis: Apply or Avoid?",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTS1VOEQyT0N2NFdRU2dRVnhPczl5eHB2VHZ0TDV6YXlqN3FjcFZPeDVLcXV1V3lxMUxhWDF5MFktUnlZSl9TNWN2UUZEWlQtVmo5YzZlYmVhYnA3WkotQ0lYTzc4QQ?oc=5",
     "src": "IPO Watch",
-    "at": "24 Dec, 07:36"
+    "at": "24 Dec, 07:20"
+   },
+   {
+    "title": "Sillverton Industries Shares List at Discount: Buy or Sell",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaEJsMlA5OElqQVhOYWFmU25ZaHRycVljMWt3N2d6TjJ5QV9EVHBmT1JqOU1rSlBhMmlTRWtTUE9SSHVYTFBQbFlvTkhaeV9HMmFYbDFOZUppUzRjYTlhX2prem5tSHpJd3kzTWN3cHNfNllkQTZvZk94ZWhZMUx2MzcxMnJpZWlDdUJGMm1IeFdEa2cxU0o3enpjNkgxNkZCMm1tZ0g2ZEtYOEw2dXNxdkRVWEFPbmF3eFBLbFEtRENRVFJ4bi1Jams5T1NJeFhQaGExb1VIMGdaMGtNNzk0?oc=5",
+    "src": "Univest",
+    "at": "23 Dec, 10:56"
    },
    {
     "title": "Maharaja Polyfab IPO Date, Review, Price, Allotment Details",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9meXRrOG9DSkVUVG1tS09XTElaMGtJSkFDR0kyOHVTZDNVT01WdUZmd3NBS2xMd3FuR3ZYVkRFUnRsTlo2VGoxM2R4TWFvSk1BZTliX0VsLU9vbWpIR0E?oc=5",
     "src": "IPO Watch",
     "at": "24 Dec, 01:17"
+   },
+   {
+    "title": "Neptune Holidays IPO Date, Review, Price, Allotment Details",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zQjhIdmhIdC1kUnhmU2VHNUdxNlFjMnRETlpZR0o1NXVxN0ZKYnlkMWRQNUg3YU1nWFBrYldWYmNsV2dfbEdDeVhrX3MwaVZLTU5mWnkwbThVR1IwRkE?oc=5",
+    "src": "IPO Watch",
+    "at": "23 Dec, 18:46"
    }
   ],
   "insights": [
-   "Breadth: 2/16 stocks up — broadly weak today",
+   "Breadth: 1/16 stocks up — broadly weak today",
    "Top mover: Adani Ent +2.36%",
-   "Weakest: HUL -1.61%",
-   "Hot sector: Bank +0.4% · Cold: IT -1.28%",
-   "2/8 sectors green today",
+   "Weakest: HUL -1.55%",
+   "Hot sector: Metal +0.13% · Cold: IT -0.77%",
+   "1/8 sectors green today",
    "Nifty 50 up 0.24% — flat session",
    "Rich valuations: Sun Pharma P/E 47, Adani Ent P/E 49.5",
    "India VIX 13.13 — moderate volatility",
@@ -848,7 +832,7 @@
   ],
   "context": [
    "Broad selling today — most large-caps fell. Down days are exactly when disciplined SIP investors keep buying units cheaper.",
-   "Money rotated into Bank and out of IT. Sector leadership shifts often — chasing last month's hottest sector is a classic beginner trap.",
+   "Money rotated into Metal and out of IT. Sector leadership shifts often — chasing last month's hottest sector is a classic beginner trap.",
    "India VIX is low (13.13) — calm, low expected volatility. Calm markets breed complacency; a good time to check your asset allocation, not to chase risk."
   ]
  },
@@ -876,17 +860,17 @@
   },
   {
    "tag": "Sports",
-   "title": "IND vs ZIM: Shreyas Iyer named India captain for ODI series",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMHRrM1N6a0V5ZTgyb2FTUjEycTZfd3MtWE5RTnhJQzVrZG9DV0FTaVk5Qy04Z2tmZnp1M2JmQ2JmYnR1V0x1QmhyWTExamtMTjVBazlNX2dQaEtBbFZoUmsxT3dfRHdaSkE4NUhMUDRuQUxUMldiU3dzMHRWZEJrZ1VPTHdtZzRZaU8zUndrR1VaTXF3ZkZnQjVzNVhTREp1SnJ4cFBLSlEwYjTSAbIBQVVfeXFMTzV1Ujg0bGo5bnV5eDE2Z0dSUGFMTDh3TzBVRDRseDJYSXNLWVM1OTQxNGVOTi1hZUhzOENBQUVUQ2hSOFZBUWdpLXZEOXZiWWFta0RrN2dKZjhRWW05ckpfWnlKa3M5YnB4Zm1jN0NQRjdISThPemtDRzVkUGtrNzNMN1dxQktsV3IxclZHYnRHSUVmbGxVODFvZGV0MEk5aGk3QTI5QzFMTVZkNGVrTm1pZw?oc=5",
-   "src": "The Hindu",
-   "at": "23 Dec, 09:41"
+   "title": "India vs SL, 1st T20 Win: Why Rajkot is special for Axar Patel",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZEJURmVJRkdFY2NUVkVZelE1UUFiQ0ZuN2NoaU9VMzZYWDd0TGJONWpGd19XNmdUNHhadzhXdnVsV25hN3hqbi1hY1NxSG1oSEZfZjlaaVlxZWVzUkV6bnM1Y0thVGw5NE5CU1ZlaUZucUk5bEFwWlhLQS1lWUtLTFI2OHpBZWZtM2E4cXZvdXozSWFINlFrQlBkX29FTzQ5M2Z5N2lfQ2ZzSDRlVXfSAbMBQVVfeXFMUExGUkZFOTBoZ3M2aG04UHBYc1JsSnoyZW94Z2k1c0s5RGdxVFAyQkEwLUNjRDl4WURQeDJtd1pTOEZyVXUtRG9iQ1EzbzhodjNaWW1WcVcxLUEyeFBFVHVMaHdHN0EzZjhlRFFrd09UR0pPYmVmNDBvWlc4VVdib0NXMTRWV2V6ekhsX3Z2eTRFUDg0cmVhLXR5X3k5ZDNhT0drX2pTZVM4dFY0VDN2THpROEU?oc=5",
+   "src": "Rediff.com",
+   "at": "23 Dec, 19:17"
   },
   {
    "tag": "Tech",
-   "title": "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGh1T3JTWnVLQm8zVkdpWUJKQXR1M01LTktXV2RfanI5YkN1RUdWLVBGSWt5SkxRS1dNc0J2OE01eEkyXzgxdVZQU2FHZWk4azdTcEVtcktpQ29nSklzSWhyVm5WQV9BTE9QY0VXbERtWlJnTUVnMGtBZnNEUjVpRGF4eW5zTlRlemJtSA?oc=5",
-   "src": "LinkedIn",
-   "at": "22 Dec, 23:30"
+   "title": "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y0gHjAUFVX3lxTE1nV1dTOTUwZm83MXd2YmhPdERaWmhVeDNQSmRQWngwdS1VWUlCUlVLS21HNzg2Wm04S0E1R2cyZDlCYVhkZURuS0JSUUlYSVV2TVpxczJ1QVpCeHk0SXJPa2FmRjNDS1Q3WXhUSjd0WjVaUzZBb21oZVRJay1OeVpGbGxfSEhxNmZPbzhYZ3R3X2ZXV3NaQU5wN3VGYW1JS2hjcDR1QUxGN1Q2WHcwY2tzZlp6YXgzQS0tclNmM0gxd3pOZUhFT0N0emdlSE1oOUtwWmNuTVNJUWQ5SldLV0xvdzlR?oc=5",
+   "src": "The Indian Express",
+   "at": "23 Dec, 17:36"
   },
   {
    "tag": "AI",
@@ -962,10 +946,10 @@
      "at": "23 Dec, 17:22"
     },
     {
-     "title": "Trump: The biggest problem we have is the Fed, and their ridiculous interest rate hikes!",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUm5KQkUyMDYzcjF4NUROdEVLSXFDUXdHczVaS1RucktZU2FBdXdmUFY5d3lObkZNblB4Y1EtQy1PS3NBWm92cU1qdEMzZEpkLVFLOVBTN1hhOUpfd0lVdHRxYUN1T0I0ODEzZVVZS0dNSUhjakR4SGRCdjA4bzJPX0xqTFhVckUzNmfSAY8BQVVfeXFMUFZMRDdfYUprVzU5RmVQT0VNQVltcHZDMUJMbmZrcF8wd3h2QW1HRUFkVThXa3VRZFdkaXJGZWpVSlQtMGVvTFdjMC0tYWZNSTdwQ0VfWG9iaVFpdHprOTRLZ1pubE9vbXVYeTdwaHplUnhGQXRsSENsZHRoUVVZc1gwZlhRa0tVaXZ5QklWTEU?oc=5",
-     "src": "Forex Factory",
-     "at": "24 Dec, 05:06"
+     "title": "'Biggest problem isn't China, it's the Fed': Trump lashes out at central bank over interest rate hikes",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZGlsYnIyYWxZTXg0VGo4SGFma1pqZXFPQ0lkTmE5U0plcDNBaUtfd2FoZ3pudTJhN2F4OVdnU0lQNDB2cEtoZURvTUlUampLcnBVUFNVOUtuc1hXODVGaGZjMjVVVkxfaVlUVENlQ1J1czlLQkdSVUpyZlFJU0czUHJ4UHMtaTdOcmwxXzdGck9NbklFWV9zeW55R0JMM0ZQcEs4Y3NmZHdGNGtaT0NDenZSc2VzTmxOVXhRTnhabFBtTzQ1WTJOVW9tRFNhbE5MTnAzRWVkeFZKUmJwOHR6MllZQktBcXluNlZTRkF1ejJPMVd4U3VoQW1SVkoyRWw5UkRCYlVTbEV1MktR0gGSAkFVX3lxTE45Ty1LYUdSSTZ4RXNkd0VoLW9mSTlqUkFSOHgya2ZYZXdDSWJuWHIzX1U4UU0wcmdDVmdHLVJsZVdoc29XYzJlaUEwRjBBcGVLVlBMWi1QMjFiR0I2UjQ4cUNiSWd4eElKWlc4dEJWM3hrS2Zta19GTkctdl9jQ01CZTh2VmpFUkc3TkV1TUhBM2VhMWVXSWJ3c1g1cmxwOUthSW9EdHRKY2ZZWURiRmY1eV9XNWJIaU5TcDdqOHJEMjAwVFhVQ2FDMjR0a2x3UnVnOVVSQ3BpWmYzcU1MdU1DZ0Z2NXJOXzFiaFQwM2RQY20zM0JHYVBhUjlpazkwRFVhSGpkOG1YQ1R0T2VqbS1IWWc?oc=5",
+     "src": "The Economic Times",
+     "at": "24 Dec, 07:10"
     },
     {
      "title": "Carlsberg to list tomorrow: Brokerage sees 41% upside from IPO price; here's how you should trade",
@@ -974,16 +958,16 @@
      "at": "23 Dec, 18:06"
     },
     {
+     "title": "8th Pay Commission salary hike: Employees may get arrears in two parts, but not on allowances, says Axis Bank report",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVklkb09jbzVrSEZRR3VjdzREVUVNNXd6NnNUTlhKRXZTRFQ2X2RFSTdqMUZIbzF4Rjc2M0NrbWNYN1NvM3hoekdiMjlVUXRUNDItMDBGUTBJcThCNk9wVm9xWEZfRk9kYWFrWVRMVVZsbHFmUFJ6RmhyNTBTNDRWWkJzRWpHaHRwdXhyakVoWHJXaERHR3RmQy11SVdCcUI2UGl1TEg2N3EzQTlJREZUbzhPSTdqNjM3MjNmZXRpUGl2cUdtdjRzU2lrLU9LdjBHUWQ4Z3FSV3o3THFUWGI4Rldlb29ocnhMSWJkMDgtNWNUUm5aLXJYNGoteFJ4aW00WS1fZ2hwbzN4NXNzT2fSAZMCQVVfeXFMUF9TRDdyd3hTa0oxTXhGdWExU3dvOXRQMERzVUh3RF92RkduOVBXN3RBdnFIcFNXcFJmemFnUVlNUkxWOWc4Q1ZCeUNUeUFoX0JWcjZVMTRTeDRoRjFScEtsekdoLXJhZmo1N3l4MTJfMTFrUHppdXpHeER1bTJScW04dFZxblB4c2p1R2pBWm1DYnQ0S0VOTnJMTkIxMm1FaWJVQzRTY2JOODNCam0ycnFQY1hOUVdNcHpZRnEySVVFX19WbzQxOVBhUUNtc2NSUGQ3UjRESVNsNFNrRDZYejJQX210SXJ0YVl5ZkdQVUYzY00ySjZmQ3dZZFhseFBtU0NjaTFvalp6VTNwWjdXcU4yLTQ?oc=5",
+     "src": "Livemint",
+     "at": "23 Dec, 10:45"
+    },
+    {
      "title": "Nvidia employee salary data revealed, H-1B software engineers get up to Rs 4 crore",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRWNVNEpSbHoybE9VNkUxSjdzZW1SY2FRSXBIalNiYk01Zks2bmdfaEpKRXFUR2R2eTd1TFpGQzFWNk9IdEVnTGdHTTJXMGNxSmJETDlkRjN2OVI2dFAyMm5xYzhwMlVmdjJ0LWx4ZFVQbDBuVEtNVVV6S29vaW5uc0dyaXd0eVBpNDJfLXJ0ZTcwdURPRkFxYzEwSUc0Z3pkLUJia2VmUmZLS21mZHE0Yl93VFVicFJyRldjb0s0VE1MaGZDWnNtTVRtVHVqczBSQmRaZU9aT3JjNEpyMDg1blR3?oc=5",
      "src": "India Today",
      "at": "23 Dec, 17:10"
-    },
-    {
-     "title": "SAT grants relief to Franklin Templeton, sets aside over ₹500 cr refund",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWTc2VHFUaDRGV1ZNa0ZBZFNSaEI3cVo4OEljVFVTbG93ME4xR2V4R1pSZzgwbS16ZHNCZGJrRmUtTEpRa3lSNUZFZGZJZ2JkYjJMWVNvc2tNNEp5RGVQRHpVb0xjUWU5dU9fU3pTTXQxbk1xU1NqNy1YVXZ2WjZkQ0lIbVp4UnpzZUdOQ2kwN1Z2OFFZSWdxYzA2b0g2Yk51a25JcGpmdkZWY2lSeUx1a01MUzZPaHJGd0RmUzJURVB2SFhWZjRfYWpMSVQzVjjSAdQBQVVfeXFMTktaSG1sSHI5bnlQNFZDZDN5YUxtWGhVREFSZDNCX3dVMDd0OWQ1eEJtVEVWQ0pYTTlFYXctNGZVaG56b0pRbU5RWnlNTmtFMnoyR2lCSEk5aUNvSldCc25yajMteTU0b1FJQVVMYkx2LXNINnlzN3BmNDNNUVNSb2hvdlptb0twUV82Tkl0V3RSakpZdi1xSnB1cEQwZWdfLXJZNUZIT3lGZi1SQTBRbmgtXzhfeTBxdWdpX3VZdW4yWEU1dVBBU3pCdUJiQ0hqT3M3Z2s?oc=5",
-     "src": "Business Standard",
-     "at": "23 Dec, 12:49"
     }
    ]
   },
@@ -1009,10 +993,10 @@
      "at": "24 Dec, 07:38"
     },
     {
-     "title": "Stock Market Today: GIFT Nifty Signals Flat Start For Sensex,\nNifty Despite Rally In Asian Markets",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSDR6WnYtNlZSVl9adm84UnBGblJBVjI0Sm1BRXNiak1SUFpJLXI0MmlkZllfU0Z5R1FLR2dTREdHWnoyeU0wejNiZTMtQW5PeHJfdEt2S2oyMFdsb0l1Yjh3a2U3NDZDbWNHc2FtRkppYkpQWlhvQXFfZ05QcnRSZ0RpZi1iTkNWM0J1UDAtZy1wdUR4NlBkSTh0SHVDcjZIVkRSSHpMYWxiUWpneWR0dUxwZnlqZVdlaGhJbDVHRFFpQmxXRFF1eVVGRDTSAdoBQVVfeXFMTVd6U2FJV1lRS05oTGZjYTBhM1c2QzhvTjl0ZHQ0cG9iOEt2NVo4dVF1a1ZJVWNVcFc1eHBKeEl0OEJFQ1VqM1MtNWRRR0s3endiUlotYXBacXIyZ2pIQVNJRGxSTzNVOWUwUkRGUnVZZ05xMThOdGg5TE8zOWVpem9uZkE0TUpUbVhOUXlINzlWR1J2bHhTVjEwckJNUHhRQUhwTnBucDREWF9ObWpKLUw5OHpKUWdMTFhPNms4ZDdoNGhKME1venVuVndjVjZXS2VXOERvQnBlNXc?oc=5",
-     "src": "Outlook Money",
-     "at": "24 Dec, 08:59"
+     "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONXhEUUJXeVMyRnh3Y0wwYXVXV2xpYmhvZDRTTlhfZkUtb21FaWJ4RzZpQVhIQXhvWjBXXzNhQnFRQWxiajBNVlVhQ1BpZTBoYWFzWnhNempiVDYtLUlxV0E1ODdBSjRsaUxXNGRSRHh4cUZQZ0xlRHdmcEVRcVdlMzZfUmlma2pxVDFyUFJNOEx1X3doNXM2eExyR2lxSlNOTVZIUzMxRTB6V0ZLZENqNnJab1I0ZnMtdVctcm04YmJ2eFB4MllxZUFYMA?oc=5",
+     "src": "ANI News",
+     "at": "24 Dec, 09:33"
     },
     {
      "title": "Sensex and Nifty pre-opening: Trading setup for the day",
@@ -1021,10 +1005,10 @@
      "at": "24 Dec, 06:00"
     },
     {
-     "title": "Stock recommendations for 24 December from MarketSmith India",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaU9FQjBELURsZ29Kak9nenVEbGpKb1VSYTYzTGZMdFdqRHFEc3JubEd4WktOSy02WG5rOFpQWFdMNjJXeXA5TGQzOWY1WXVsc3JxMXhkRHF6N1dsS3Y4a0k2UHlOMFJjQ0dpd2g4Y1RFMFdIeU9peUZjX0hncFo3eEZDRzA1M181UHBVQ2xndnItc1NMWlBkMFZ0WGVRUG5lVGJFMHpKR1NfbHVUdS01Y0pKaGl5a2stc0EwMnEtejl6TjU4UXc2cTdB0gHPAUFVX3lxTE10OGRzWFFHRnNFUkRnSXRPWmpER0ZZZ0tOSGwxRGNwRVQ5TXUwZllTZ0hTV1JQZHpCUnduRFl1Yy02U2NqWXhFODVxdVhqSnlBZUppLWkzTEcwZ3RwTko0NlFYR0s2S1NyaWdvdVlZMXQ3VjNva0JrWXJZdUROY21oSWpvQ3J6d3h6a3VBYXNzTWZPMktoZXBBNXBlbmVVdFp6U2dZY2RnSGxsU2hWV0VKTzZQSWZBeHdXT2NjRDhvWVRnbG04SXBNcnVSN1BXVQ?oc=5",
-     "src": "Livemint",
-     "at": "24 Dec, 06:00"
+     "title": "Stock markets decline in early trade after 2-day rally",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcl9Xdjh3cVkwNTRPSjNQZVh1a1NwR001S0FVS2xMNzlIb1hOdkNpLWs0b2FSQ0E4SUc1enFCS0U0X2pnekdEcHREU0Zhdm04V2kwYlNzRlRZcXFtWmtpRU5YNGNqUXNwZW5kcHpJcEhnS3lEcld0a1RzazhzRG5Kc3lHSkF6N2M?oc=5",
+     "src": "DD News",
+     "at": "24 Dec, 01:25"
     }
    ]
   },
@@ -1032,10 +1016,22 @@
    "tag": "Sports",
    "items": [
     {
+     "title": "India vs SL, 1st T20 Win: Why Rajkot is special for Axar Patel",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZEJURmVJRkdFY2NUVkVZelE1UUFiQ0ZuN2NoaU9VMzZYWDd0TGJONWpGd19XNmdUNHhadzhXdnVsV25hN3hqbi1hY1NxSG1oSEZfZjlaaVlxZWVzUkV6bnM1Y0thVGw5NE5CU1ZlaUZucUk5bEFwWlhLQS1lWUtLTFI2OHpBZWZtM2E4cXZvdXozSWFINlFrQlBkX29FTzQ5M2Z5N2lfQ2ZzSDRlVXfSAbMBQVVfeXFMUExGUkZFOTBoZ3M2aG04UHBYc1JsSnoyZW94Z2k1c0s5RGdxVFAyQkEwLUNjRDl4WURQeDJtd1pTOEZyVXUtRG9iQ1EzbzhodjNaWW1WcVcxLUEyeFBFVHVMaHdHN0EzZjhlRFFrd09UR0pPYmVmNDBvWlc4VVdib0NXMTRWV2V6ekhsX3Z2eTRFUDg0cmVhLXR5X3k5ZDNhT0drX2pTZVM4dFY0VDN2THpROEU?oc=5",
+     "src": "Rediff.com",
+     "at": "23 Dec, 19:17"
+    },
+    {
      "title": "IND vs ZIM: Shreyas Iyer named India captain for ODI series",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMHRrM1N6a0V5ZTgyb2FTUjEycTZfd3MtWE5RTnhJQzVrZG9DV0FTaVk5Qy04Z2tmZnp1M2JmQ2JmYnR1V0x1QmhyWTExamtMTjVBazlNX2dQaEtBbFZoUmsxT3dfRHdaSkE4NUhMUDRuQUxUMldiU3dzMHRWZEJrZ1VPTHdtZzRZaU8zUndrR1VaTXF3ZkZnQjVzNVhTREp1SnJ4cFBLSlEwYjTSAbIBQVVfeXFMTzV1Ujg0bGo5bnV5eDE2Z0dSUGFMTDh3TzBVRDRseDJYSXNLWVM1OTQxNGVOTi1hZUhzOENBQUVUQ2hSOFZBUWdpLXZEOXZiWWFta0RrN2dKZjhRWW05ckpfWnlKa3M5YnB4Zm1jN0NQRjdISThPemtDRzVkUGtrNzNMN1dxQktsV3IxclZHYnRHSUVmbGxVODFvZGV0MEk5aGk3QTI5QzFMTVZkNGVrTm1pZw?oc=5",
      "src": "The Hindu",
      "at": "23 Dec, 09:41"
+    },
+    {
+     "title": "Real Madrid congratulates Cristiano Ronaldo on Super Cup triumph in Saudi Arabia",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWXJ4UUVFQ0IzOXpaQnN0a1NONFNhRlFMcnFZaXhzaHhhOHpVNzVvZFhiOE5lNTR0WVdDMkhQeGUzN1ByMGV1R1FsYVVfOVFyTXZnVXU1MGlXejNuU21ydnJua20wdnh3R0VidmxJckNTZXlVM2RkSzA2QUduRmlyTHZGeXFQWWFya3NOeHdSLW9Fdko1c2dHY3RTblE5LWhzUXkxRFh4MUgxaGoySUxBakEyNGxVdmJMc1NMeGpWSXE4TTUtNVFxRG1B?oc=5",
+     "src": "Managing Madrid",
+     "at": "24 Dec, 01:36"
     },
     {
      "title": "New world record for India! Kerala’s Sajana Sajeevan creates cricket history with nine maiden overs",
@@ -1050,22 +1046,10 @@
      "at": "23 Dec, 20:04"
     },
     {
-     "title": "‘Give us money as well’: Haris Rauf asks for same money as overseas PSL players",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObW90cjJnc0VRSlgwTHd5NDl2SmpLU0lpX3NjSThRTERGT1lGQVFOWm0yUnh3Q2RoYWpSdHJmdUhmYXBCUUpsMzlXRTB0SHN3WExscUpscW80bWxhVjR0S21GcVFMNkxEeVRnc2RTakp5bnBKVXgzcE1adWs0MTJQWWZEakxjY3RrWW9yRTJNMExtTDhEdnZiSEdjWllPZzVLVmZNOFJmdjBZMjJpcG9GZVJFVkFJUmNxOTRBc0pseFhtUdIByAFBVV95cUxOWjdQdlpBcG4wTkJkSGtUajlxRnA1ZkI0TmplUTMxYTRmN2RoOVQ0Tmc3VkdEeGphMERaQWhfVjZmaHJ2eE43Y2ZSc0FGZ2dZTktGYlhzdFRZaHljSHUyMGsyYnZRMFp1bkFUYWwwNklZb2dBTFlKLVZqQ0lWVmFnU0VOOUpFT3lVcDRBOG5oMkl3UDlYc0pIOEVvU3VlUElVU0ItTVM4bFltX0RWMVVPMGFqRm1rMFMxbWJ6OXN0cUNJNkhsYUNkaQ?oc=5",
-     "src": "The Indian Express",
-     "at": "23 Dec, 16:58"
-    },
-    {
      "title": "Fraser-McGurk's record BBL hundreds sets up Renegades victory",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1EtQjg5WVpxUEwwLW9wV193a3ZJaTdiMnJRNnZiNGNlMmtyX0xhZUpMZk5aV0cxNktaYlY2U21DT0w5Q3FTM1NFV09YeDl4UjA4bzI4cUNrTVpFRGhyNm1LMC1YS3BCLWNsck5YZ2s2S04wQUwxeGQ4NExsLS15MFBQYk1OTEF2akUyTWNVZ3IzSGxKQ1hpa2dtMzVTMzVfaC10RXNJQlNPampUZkpYT1pKcHJXSGpuTlFRSjE0ekptbzBmUXB2a3BMcw?oc=5",
      "src": "Cricinfo",
      "at": "23 Dec, 04:52"
-    },
-    {
-     "title": "Rs 41.73 Crore Deal For Steve Smith From Pakistan Super League, Joins Compatriot Mitchell Marsh",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObDlyZUtJUzYyYUFubHU0aExsM2cyZVJIZENEcTBqZ0l0RkYydWRuWnBRUkc1dzVBMGJmVktLUnZCNTNjMWZhaXZFeEFoQkw4cGFYNmlnUFJyMTJCYV9HeEt6VG1kZ2ltQjZSVzhqU1ZLZlcwdzlLSTdKYklCTi1UdWIyUTZhRjk4QzM0SzAzTW1YM3Vud245QmhaQlBKZ0o2Xzc0eGFiWEhaZ1BjVklrX01EbWZ1ZWQwQ2lUUG5jaEtkbzZMYTUxNEV1eUNHVDV3?oc=5",
-     "src": "NDTV Sports",
-     "at": "23 Dec, 06:42"
     }
    ]
   },
@@ -1073,10 +1057,10 @@
    "tag": "Tech",
    "items": [
     {
-     "title": "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGh1T3JTWnVLQm8zVkdpWUJKQXR1M01LTktXV2RfanI5YkN1RUdWLVBGSWt5SkxRS1dNc0J2OE01eEkyXzgxdVZQU2FHZWk4azdTcEVtcktpQ29nSklzSWhyVm5WQV9BTE9QY0VXbERtWlJnTUVnMGtBZnNEUjVpRGF4eW5zTlRlemJtSA?oc=5",
-     "src": "LinkedIn",
-     "at": "22 Dec, 23:30"
+     "title": "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y0gHjAUFVX3lxTE1nV1dTOTUwZm83MXd2YmhPdERaWmhVeDNQSmRQWngwdS1VWUlCUlVLS21HNzg2Wm04S0E1R2cyZDlCYVhkZURuS0JSUUlYSVV2TVpxczJ1QVpCeHk0SXJPa2FmRjNDS1Q3WXhUSjd0WjVaUzZBb21oZVRJay1OeVpGbGxfSEhxNmZPbzhYZ3R3X2ZXV3NaQU5wN3VGYW1JS2hjcDR1QUxGN1Q2WHcwY2tzZlp6YXgzQS0tclNmM0gxd3pOZUhFT0N0emdlSE1oOUtwWmNuTVNJUWQ5SldLV0xvdzlR?oc=5",
+     "src": "The Indian Express",
+     "at": "23 Dec, 17:36"
     },
     {
      "title": "20th-Anniversary iPhone Rumors Split on Quad-Curved Displays, Screen Sizes, and Whether Apple Will Launch Four Pro Models in 2027",
@@ -1126,6 +1110,12 @@
      "at": "24 Dec, 04:26"
     },
     {
+     "title": "'Models surpass humans': Sam Altman seeks federal agency to regulate AI",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTG9Lb1NIVGlPNVlQV1VFbExlUEZxUXQzVkFLbzlHcUk4cHJrQkR1bmlyQmhHbEVPd1dOUTVEQkN4VEtDUXp1NHZURnBfT1cwWjI3UkszamdtQ2t0VlhpeDRoeEtqNzFwdVg5bUlmZHJ3VmtmdmVLbkZCb19DVzhqc01xdENuSEY1TGxBMVJNZFRyejFYSFpQc3A0T0tvS2pNMHVxVUlHMjhOV0ZidjJNSUYyQ3k2WnNYekFFTlpReDQwOUlzS29xZS1QWV9MeTlBZWxsVnRRZnA2Y1h6c2JRekdjbF9kWTk5OHE5NmhZWHZaa0Fz0gH6AUFVX3lxTE8xM3MzVFpGNTVXNmdtU0JNNWtKY2x1VzRzNjhxVGZIczNHVWVwaVBsS250TEtZeUkzMU9YT2dhQ2NvSWd3RlFBdTd3ZWRvcVVrR3N3R1BPT0xFWjU3elZFdE5TNVhhMjVBU083TG5XVzZvWW9wRUFHSVFScXE0TTlYczhVeEZWemJXbDNvazNWbU9VYWhPQWVDXzFoUzREOFpTaFU2a0RyNGlCaWMtZXlXd0RXU1ZuOHg0WE5ZYXlmVThrRDBKREtENnpmSWRudVhiOVkwdUdPc1V0QkMzXzFqRy15bmlueHJoMmp0eUxyb1pTVGpHbTdwOEE?oc=5",
+     "src": "Business Standard",
+     "at": "24 Dec, 09:32"
+    },
+    {
      "title": "Business use-case for artificial intelligence set to rise",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fMmJONzIwbEI4M0pmNmVxY2RFXy1CdjlYeHIyc3pNWFJDNDRKeEVkSGpkQTVqa0NCQzZDaHR6bEJqXzVMdnFWMFM5dk16NmF6ZEVpU2UyMm9CQ1dQTEdYX05jdnNzVEk1MXJCUzFTRWxLNXUxemlQRWJ2elREdw?oc=5",
      "src": "China Daily",
@@ -1142,12 +1132,6 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43aUFCSXNrSG1BRVBKdnpRRFZCSmZHX2NIbGFucTUyZEIwTk1tQ1RkaGh0dVhzX0pJSEtwMmN2aWxoZ0twdHdQc3BHd21YT0M0NW9UbnNid3BHeWRHc21n?oc=5",
      "src": "Nature",
      "at": "24 Dec, 09:30"
-    },
-    {
-     "title": "How small language models can help bridge Africa’s AI language gap",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGRWSjdvUnVIMmhacTRmWUtvQmxMNEoxeDFYWVZ4QWd3OVBYalFQclBRSlpVRlFLemFoM3ZCYnVXTFBHS2Z0bms5UjZXMzEwQ3NWRm5zdEc3RnF6MEI3dGZTbndXWWs5dlcxdFlQRExDdzFHcTdVY1BCWTMxSHRCbmJXXzJnNG1XbDRqUWg1N1lTRzctd3NlUVBpLWRmX0c1UGUxRVJ3VldlV3doalE?oc=5",
-     "src": "World Economic Forum",
-     "at": "24 Dec, 00:51"
     }
    ]
   },
@@ -1202,16 +1186,22 @@
      "at": "23 Dec, 18:32"
     },
     {
+     "title": "Parliament to adjourn early today after GST bill business, rules out Christmas eve holiday",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMjVUcGdUTFRRdnlreGZMczdTbjI5VENHdmpCYkxlcDZmb0Q1UGdOclhONzh5MTEyTks4TjJrQ01mcUl6a0FWeFhqNmVMYTVEek5QZXFvaGRESDBuWHpuNzZnSFNaTnpRNDNqMG0yRXZpa19XQlpjNFlhSXRVUTJ2UFdPMnFDbGh0YV94QzFoZGR2RFVGQ2Y3d3dNY0FHeFZTTkV0dUo1dFdoa05jZEgyODBwakVYYlB1UGVyZmswcHZWRFJPUzRUWlFlai1vV1l0SkQ0YTlCV3JwZw?oc=5",
+     "src": "CNBC TV18",
+     "at": "24 Dec, 07:37"
+    },
+    {
      "title": "Parliament to adjourn early on Christmas Eve, no holiday: Govt sources",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSHJwdEdXbDJaOWtHdnZvVE9vcTdJUHNwb1B1a2kzdnd2bVlYbEVWcmVkWkZQN210Z3B4S3g5X090XzUxR2xlTmpLMzdsSGg2ay1WTDRxN1RJaXUxZlc5STRydU1vQlZlVUs2cDdJdnBzcUNhMEU0OWpMaFE0b29EY2xJNk5kS3hOUlZGeXAtMXNVQldzb3JzRk9NS0xtUXFxRjc3T25rNnY0d3htUEtLMjU1UHc2RVk4U1Zmdm1xTW4wVE1vbURDb2pvZTg1Mkg3b1ByTWpXZVN3UdIB3wFBVV95cUxPcVVBVHdkTTE4NlRwNHZHSExLdnlfelpWSkxPNWQ1RHM3ZmVkWlhuNXJqTV9PNWtLTnVjM1l6RUNpVG1tdXYtQVg2a1lZeE1rUlpGd0ZYZnplQ1hfZngySGJRazM0WXZIaGF5UU1BSUhmWUN0dHFyZ1hvQ0k4N29oVk55NjA3WDNSSm9GLXd3ZjRzTGVwOXdQeV9nV2Q4ZWVVMG5ZcDg0NnhtT2ZwT2VpZnlMXzZCVzVkZmdYeGc3TlBJdkdhVTd4MTB2N3lzWUZMNHJVVVI2VFZSU3hZNzdJ?oc=5",
      "src": "ET Government",
      "at": "23 Dec, 18:00"
     },
     {
-     "title": "Parliament to adjourn early today after GST bill business, rules out Christmas eve holiday",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMjVUcGdUTFRRdnlreGZMczdTbjI5VENHdmpCYkxlcDZmb0Q1UGdOclhONzh5MTEyTks4TjJrQ01mcUl6a0FWeFhqNmVMYTVEek5QZXFvaGRESDBuWHpuNzZnSFNaTnpRNDNqMG0yRXZpa19XQlpjNFlhSXRVUTJ2UFdPMnFDbGh0YV94QzFoZGR2RFVGQ2Y3d3dNY0FHeFZTTkV0dUo1dFdoa05jZEgyODBwakVYYlB1UGVyZmswcHZWRFJPUzRUWlFlai1vV1l0SkQ0YTlCV3JwZw?oc=5",
-     "src": "CNBC TV18",
-     "at": "24 Dec, 07:37"
+     "title": "Parliament approves bill enabling govt to appropriate some funds for additional expenditure",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV295NDkxVFpZZU1TUGxXQ0hxMFFCMk9UcGZ5Nm9MZ21ZTzNZd2lKUDJCalI2dGdQS2tJVTJQVG1fSFVQT3o2WHJpZ3NVRXJELURnbFJRZjQ5eXJRTE5uUzhDTXpXMjRNQ0hobWFYZjE0QmhSWDhlNW1RRk9ldmZMOTBuNjltVUR2ZEpuTTVxYUlZeDZ5TW16MjVsdnBublBNR0NPcHB2Mk1sLXhIWl84cXcyZ29hVmxV?oc=5",
+     "src": "News On AIR",
+     "at": "23 Dec, 18:37"
     },
     {
      "title": "Tharoor backs debate on tribal issues, says Rahul Gandhi will strongly raise Adivasi rights in Parliament",
@@ -1224,12 +1214,6 @@
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeHNSZG9RU1pZb1h2M016Zkl6czRZcEd6UFR2NkswdWMwT084bzFJZkw1OUkyV3ZKWEJJTlVpM0hKdFhWX09LSmlKVGdlRmFPRmxQYWEtTkt2bloyYUk3QnBBazlfV2lQeHYyUUgzYjZ5WEtpNjd5VmJacE1oTDFQaWE0RDZXbnVQN2t4a3hWRjBHZFFZMG5tcTJHVTlHbURJQ0hDSkFxQThCN1p1QmktaUdfdUwxZnc1bXJ5dUFvOGs1ajBvZlpnWDlGSEQ0aVl1RzdRYmVR0gHjAUFVX3lxTE04bkhJd195a01pUVJhQm00aXhucUdQNGZVQTNtSUlCUXMtQnRKTkExRVJxZ3NRYTRrVWhOWGIxeXlVMnhNNDFxN19VN29xZW9jSVp5c1BwQVlNa293Mmk2R2xjSlRuWjlzVWZEOWNNZzRJdzB3NXNldF90c3dkRU1kZldrTDJMckRxOXFVUzBvSmk5R3lTWVIweUZINkdHMVl6ei1SWWpwTDNyaVFmTTRLNmdqQk9iWlA4c1Ftc3o0bWFUeFE0ZkdEZFRUeGpYUmtWbGxmM2NoNnZJY0stQndqQWc0?oc=5",
      "src": "The New Indian Express",
      "at": "23 Dec, 22:57"
-    },
-    {
-     "title": "Christmas Eve Working Day: Government After Opposition MPs' Holiday Demand",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaW1maUpfYnZBSEtzZkVzSmttSFpMNVZMc1lQSXF0bXJPV1FWNmhGNnZZMlRfVkNzWE5NU19NWllWU1NESDVXdlQxNlVGX3RzbDZBTjNXSllzYWRPR0M1NFNaSkFyeER0TTJXbkExUURhR1dqZG1uQzNQSFlzcDVHcmRZR1NJUjdZeHNBcG9DTjFuNHdiNWRqdWdSdmxMck5zVTlDaHdxdVVueDA5NTZMLUFsTdIBuwFBVV95cUxOdEdkbHFsbnN0dncyckNJM1FjNmIxUndmVWt3TnlxREFKemFHQkFfdXE0OEJkQVRIZ1hYR3JDSjJTQmxfN19xUWNwTU0wbGZGVl9fUFQwWkRUd0pDemlIX0tmOFdyLTdyYlE1QktSaEVTQUNJREV5R3VFQUZPWGVrdURZa0FGMEEtSndGV3Z2UHZIdzYxV04xaW5LcG1VVjZZajE2bjdiY25lSzQ5MDhWdGtQb2ppb0dLUmRn?oc=5",
-     "src": "NDTV",
-     "at": "23 Dec, 19:23"
     }
    ]
   },
@@ -1243,16 +1227,16 @@
      "at": "24 Dec, 08:00"
     },
     {
+     "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdF9zWm9qQWx2Q2piZVFRMDYzbU1jblphTEU5YmdtSU1tRVBPVS1rdXZyTFdKRUJmVW9FSDgwckRESDlJbVBKUXBtS1ZXTkFqbVZLOGU5MUdEaGJGbHp4ZU9IcllnaGl6ZXBUT2p1ajJlZU16ZnFPMjJHd0lWM0xvUjYtTWVlMkdmM3BQZEpzMzJwbHNuZUxFUS0zUW5QWTUtQnNZMS1maENUVmZndG55QnA0NU10NFVwdWNFZlJKTUVoUmtRQ2NueE05TmVBdEdldkpoVXd0M3M?oc=5",
+     "src": "Open Magazine",
+     "at": "24 Dec, 09:45"
+    },
+    {
      "title": "Oracle Layoffs: More Job Cuts On Cards Amid AI Gamble? Here's What We Know So Far",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOGRlT3RpVFlTbVJScnc1cjRGdFgyVnBDVy05dkM2NzRBcWpfRU1BZ0ZLN0pxUk1ZRHRJY19qX1AtNWh1RE9ybnJkZjA1VUctV2ZRQnl3dXMwVnYzTDZIUjVEQ1FEOG83UGJ6MTYxYVFmSjF6Q25JaktHQW1IUEwwanRmdEItN1lSZGExMTliQllESWdKLW1sd1BpQk5yRkdvdFF6M1RXQ0owbVlpNEdYcWxCdzRlVHBCQnhEN3B3dW_SAcgBQVVfeXFMTWNsa3U4X050MkVaNHg3VGVPem94dGZBMUlFUGRMcVJQNGdhQU1ldENyUjF0bnhEWVg1UFV3YzRsYnhscUdlNG9FOWpaZ29VZnJjVFR5ZWE5TkduSEhzU1JLWEJmTnRtV2Nkck1YWHotdHRVbkRpU0dvUXhOdzFfVzNTVTAzRWtRUlRtNG5iRWQ4T0xpYm1FSTFvYVRleDhaZjF4MFBDam9yaWxfLU5TOXl1QTMzc0c4MWc4RzJDcWNuQjVmRVcwV0M?oc=5",
      "src": "NDTV Profit",
      "at": "24 Dec, 07:08"
-    },
-    {
-     "title": "If you cut the jobs, then own the conversation",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGV3UXdHQTdlWnFYY0xLMjd1eTJsclpUVTdNT256TUJ6emM2N1JwNEdBOTVua3NGazRmT0pIYTR4ZlUyZWFGb1F3QU9yT1FNMGFCVEwyVmlmcGRLYVZnUU8zWVhjdDRWOXh2cjdvbjlPT1dSamxlZVZDWWtOU1E5b2JfYkVqR1VRVVhmeUJB?oc=5",
-     "src": "TechTarget",
-     "at": "24 Dec, 05:03"
     },
     {
      "title": "Year in review: AI-led job cuts reshape startup workforce as layoffs ease in 2026",
@@ -1261,16 +1245,16 @@
      "at": "24 Dec, 06:00"
     },
     {
+     "title": "If you cut the jobs, then own the conversation",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGV3UXdHQTdlWnFYY0xLMjd1eTJsclpUVTdNT256TUJ6emM2N1JwNEdBOTVua3NGazRmT0pIYTR4ZlUyZWFGb1F3QU9yT1FNMGFCVEwyVmlmcGRLYVZnUU8zWVhjdDRWOXh2cjdvbjlPT1dSamxlZVZDWWtOU1E5b2JfYkVqR1VRVVhmeUJB?oc=5",
+     "src": "TechTarget",
+     "at": "24 Dec, 05:03"
+    },
+    {
      "title": "Allstate cut tech roles before cyberattacks hit systems",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT2NPRTZQUlhlZGlrUlFKS3VUZjJRT3ZyZ2dHZTlDZDNpcDJDR3BBRXBTS1V4eFE1MzBxTTNJZWROWUZ2WnUxdnA5M1NMTl84b25NdmRmRURNN2Z3NGN0SzlRbUNVRWhaMkhySDYzdGwxLTMwb0pmdUpWZ1FSNExVcWZIejBXV0l0eFJuRXlYazZoTW80U2xNTXRHX3YyR1h4NmVqRkc0R3didU9hNUg3dDFpMUpuOGNwXzc0MDBrcGFFR3hKNXBQLWxhNkkwZEMtTjFDcnNYSlh1T3PSAasBQVVfeXFMUF81TXNfRDYxbWltRmZyZU50a3FEVVNvaGtzbmtyc1FObThRU2xRUmpYYUExbDJEczd2Nkp0SnFNVUNDOG9CT3kzM1pmOVhZc29HZG1ybWJNQy1lZGZaWWtqVDlUZ19meDZBZy15MVdVRVI4UGlVOWNfWnFYR0V5ZGxfUGd1ZUYyTHVrUnZURHBNRWlKSTVIbkQ5Qkp3eWktWDF2SlJza3diNGFv?oc=5",
      "src": "TechGig",
      "at": "24 Dec, 05:09"
-    },
-    {
-     "title": "Trained but unallocated: Infosys employees face prolonged bench periods",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQlBaMFhfMVQ1dlNySU5wS0FIa2t6eFhxeFpEUkpIbHBnSzRMS01FQWVuNkh6NjdQYjZRYXRYZV8tMHB4Yk9USXlJdmZTWFgwNG1yLWx0LTJFQ21LZEljbnMwd2lWcjdNSWdUeG5kMkRIbHA2WDgyVnE4RTRSS016aGc0ZUg0QlltZEhYcEk2QXAyNTd3Q2Fpbm52MS16QlR3VmNHTFJOR2doeHk3WW1OekI1VHRUTnlOUDRMQ1Joc21HcEh1bXVlTXFpTlLSAdMBQVVfeXFMTkU4amtlbUdFRUVtWTlSZkhiaHlyOGpFVVZwN3l2X0lXRENJQ2NMOTZ5cmxYZ2hNSWgybGpYOU56NjJLaU9iU0hONDB6alpKenFyUWZEX2J2Szh4RXVoVWNReDB6NXVtc3RZeGdzb25vVGNPWmdJeU9NZkZuNnR5ellvTXF1dGlNc3pFYW9fQTd6SVI2dTE4Z2FVS1BQbWNCUXE4ZHdidGttcEsyb0VwX2ZCS0t4MGNHTVktOEJOdUoxcGNVa2hZRkZ5QWl5QkpoR0g5WQ?oc=5",
-     "src": "BusinessLine",
-     "at": "23 Dec, 19:50"
     }
    ]
   },
@@ -1302,16 +1286,16 @@
      "at": "24 Dec, 00:46"
     },
     {
+     "title": "India News Live Updates, 24 December 2026: Balaji Telefilms firing accused Tushar Khokhariya shot in leg in police encounter",
+     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPaGZQc3FEZ1BmZmE5cjVqVEFGUEhJcVM2X3lBTVNtRTlfR3FYSHUtalBkMmlkcDFrT0JwSldsUTlHUnBnVWc1Wlo2VzYxVHZuVzlqZUZDdklGSkk0SDdOU1BHR1JqeVZsTHA3MWZnbTBCcTVpUFZHZUtSRDc5c3BTSnM4TGJTZmNGZndaMURiazV0cDFiVEdSU1Vxa3RyUG1ZeFptUDRQcjdfcHhBRzJVa19US0kwYmdmSWJkRmprUVFlU1R1R21OanBOdzRpRDh5c0hmUmFwUHVUMTdvTGFQZXhiaEV6ZGpoX0d5LXpiUUs2QmRTNXJzN21pekpBanBIT2NyXzBSY3JsZzE4Z3JENXZUUW03QnhETDJYSmdyRTJMbXVyQkJlWXVMSHJSMlkt0gG3AkFVX3lxTE5pMk9NTExuZlEzMFpES1dXTkdYdk1pMll3R2Y4RlE4b1ljSFRCcnJuRGxnVGVmMld2czRUdExfUHZkOFdyeEN1REZ3UGZxajJmTG4wNVZnVHZkTG1VMFlhVWZxSHdQVVlpVTB0bDZwaVBweFh2VUhRMHpqVHFqZC1KaUU1VlROcFR2al96c0E2Z3J3Ry1iUmliUlA2U3BGdjM5ODVqUndORkN1QXRKZXRadFpCaTRucWwyd0dXazZVaEFxMDVtZnhrVVRvVGY0eURPTnl2anRhSV9TS1NRd2JCOGNxSmxQX2Mwdm9LcFBnYUhjc2JDV3hzeDFGMFlPT0FIVDhLakIxc240N1VWbXJaVWdCUF9Va2ZCZVdiRmo3MldLc0gzZ2gtU2hLbFN1emF0MFlMV1k4?oc=5",
+     "src": "The Indian Express",
+     "at": "24 Dec, 08:54"
+    },
+    {
      "title": "Crimes That Went Viral In 2026: How Social Media And Digital Evidence Helped Police Crack Major Cases",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPd2NJNU9pdE5yS202QXVaa1Y1djZHdzRmR0dVaWRWTFY5b0s5cWhzSzhlSGhwUXNGZU1QZHEwREZlNFFLbE4wbXk2blJmdkp3YTlrVXUyV0Q2bDhuN0NXcjlIVVFxdVA5QURZTVZOZEtRN1RKdS1INzZEbTlSc2hObElQRGpCWlhWQnNQRTYteGExMHdnWVF4U2xPYzZuTGp2R3V0V0pqY2xSbUV5STBuUFNnZjkzX3hWY29UbUwzSUh1aFhIVVg1YXRjUENvVWl5Qmt2LXE2X25XbFpaWHFUS0oxTdIB6AFBVV95cUxPVW85UWhRSmpvTFRlVEZtdGVydS1wdDBCNlY2ZE5OUERrc28wS2szMmt1VVh5N3VsaFdfX08yMWQwcjNDRG80bmlGWmY2ODZiTy1sUjVVQjhEdC1LY2l2Z0szSGNjMnFnalNLeG52S01adEU5cV9yMFpSZk9JNnZhUk1mNWdwV3NFWTdNVlZIdjQzcWY1WnhFejJwU0NuNXJIV29CTnVqQlVqaWhXdm9obVlmMlYzZEVrUkpaM1BDUUlUTXZJR2tTNTJHUG5yRTRZcDJVVEpoRWhjREd0Wkc5RjZIcnpSaGNB?oc=5",
      "src": "News18",
      "at": "23 Dec, 18:07"
-    },
-    {
-     "title": "Democratic Policing in India",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JcnhLeW56ZDcybER6Rkt3T25JcmU4MzIwNTZLQXUzUHUwVDNuV0ZlLXkzMGc3MW41ZXZQaEFFQW5NbUN1OHdxUU96M2E1VDc4c0o0ekNKc3NMUGhVSVZVX1B1SXMyRktFQUcxczRFRjRfOTdDelRFS3AzaXU?oc=5",
-     "src": "INSIGHTS IAS",
-     "at": "23 Dec, 17:29"
     }
    ]
   },
@@ -1331,28 +1315,28 @@
      "at": "24 Dec, 05:30"
     },
     {
-     "title": "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU3F2X2xNdGNQbXo1M09fa2FQSUpWUV9vdklJdDA5UHVGS201VzJILXVLcXNvUU9MZ3UzM2tub1V2ZlV3ODlUWE1KZGZmSkpDQl9GX3BDX2xncWUybVZFbVR2X0ZqejZ1VnQ1dzg1VHJRRER0eGtnZnFicEw4eFkxN2NVNFMySVhzUE9LVjN3VVVZSFpiSExBSjVndi1paTIyaVZxUmNJZTVERThJSlRVbHRxYzdwUWVk0gG_AUFVX3lxTE1Hd0RzaTRDU0RPcHVzajVCQzcydEV4Q2pVNnlCWFBhdmpQMmlkTTJ5OTNTM005TDZVQmZFSXJNbmNLT0Z0T3ltVmxmZWhCSG1tVDJlcENGOXotMWM3Tkg0TzBoWHRrTjB6dVJyOERhdnRzVmtWdlZaak0xNWpEem5GQ2tfd0lTQ3gzcGVKTExsUTR0YTJ5cjdHLTVyNi1iN3RYRmFwZnhkZHRrSllTRUNob3ZzY0xVVWZSOW1MZkNn?oc=5",
-     "src": "The Hindu",
-     "at": "23 Dec, 07:49"
-    },
-    {
      "title": "Afghan forces carry out strikes in Pakistan, ministry says",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5",
      "src": "Reuters",
      "at": "24 Dec, 03:16"
     },
     {
+     "title": "US, China Agree To Extend Their Trade Truce For 6 Months",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMklSVThMbmp0TzRRbnpsME9sdnBxbDl2bjZUQ1pjaDNKdWJjOG1vWEFYWHd6aENrM3N0a3VzYm9WdGdyQ05qOW9ERHZUeTdxWmVVOGI5akNxT3VabGVmc1FKSDBVaUE1ZGR6c2VoR2kzNmg4dlhCalAtZmJ5OTVndHhDNDBfOFhVZjFxTXpsblllU2w4ZXJOMU9hRjVuV0xqWlJBZXlmTGZOR0tMbmEwTk9HWlNVMVpGeWpTdWhCMXhwUDNLcDBuclBNdzBkeVFTSmc?oc=5",
+     "src": "NDTV",
+     "at": "24 Dec, 03:35"
+    },
+    {
+     "title": "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU3F2X2xNdGNQbXo1M09fa2FQSUpWUV9vdklJdDA5UHVGS201VzJILXVLcXNvUU9MZ3UzM2tub1V2ZlV3ODlUWE1KZGZmSkpDQl9GX3BDX2xncWUybVZFbVR2X0ZqejZ1VnQ1dzg1VHJRRER0eGtnZnFicEw4eFkxN2NVNFMySVhzUE9LVjN3VVVZSFpiSExBSjVndi1paTIyaVZxUmNJZTVERThJSlRVbHRxYzdwUWVk0gG_AUFVX3lxTE1Hd0RzaTRDU0RPcHVzajVCQzcydEV4Q2pVNnlCWFBhdmpQMmlkTTJ5OTNTM005TDZVQmZFSXJNbmNLT0Z0T3ltVmxmZWhCSG1tVDJlcENGOXotMWM3Tkg0TzBoWHRrTjB6dVJyOERhdnRzVmtWdlZaak0xNWpEem5GQ2tfd0lTQ3gzcGVKTExsUTR0YTJ5cjdHLTVyNi1iN3RYRmFwZnhkZHRrSllTRUNob3ZzY0xVVWZSOW1MZkNn?oc=5",
+     "src": "The Hindu",
+     "at": "23 Dec, 07:49"
+    },
+    {
      "title": "Latest landslide in southern Peru kills at least 23 people",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZ3UDRNc1JKeDYtbU50WnFzS3hzRkpwdHRPa19NZzdzbUQzRXV3WTkxX1lQUzRKQnpjUVBRZUM3Q0hvTjl6TDM0RllGM3BPMndBVE1hcjNOaE0zNGhQNmtsRTA2OWdIZDVGTEJDV0lCRFFTMUg5dXl4U2pkdFA5SVdWRjBpVG1WQXlJRlozZ3E3ay1CR2hLdG11SWc?oc=5",
      "src": "Reuters",
      "at": "23 Dec, 17:51"
-    },
-    {
-     "title": "Indian Woman Missing After She Went Scuba Diving Near Pattaya 3 Days Ago",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcnprc193cUlfZ0ZaaFQxdjZzbzRwd1JSeU1Nb1kwellGQUhDODhDa1A2c3NFSURiVEJtR0tQc0ozSGdwd3ZzVXN6Vkg5MGY0RVJEUmo3dm0ydFdCa25tYzdaYWpxWkVLd2JxV0ZFNWlNYk53WjlGcXhUZi0wZzRROUF6TVVhVGF5VmRHY3AzNGduaE1qbkkwRl80d2xhdnFWc3oxdV9ueURSVUlvbTJoRHJDd9IBuwFBVV95cUxOeEhycmEyc1Z0QTB5X1dLWWg3Rld6Y0syVENwSUNobTJzUTRJRE1RMW9jVW1MZ0sxQzFhMk9Mb1k1QkVzc05FZE9LTDBtMWxPVUpfdW1VTk83VjI3MnVWYlBPbXpraWVkVi1yMFptbHlibDlnRDlIa0doYXU4NlRJX1dVSk9pd2ZXWE5xYlJhREN1OUZwQVJSdnl3VWxpTk12VFZSZnh5alpmb2JqakxDejNYaG91TjRMNmlJ?oc=5",
-     "src": "NDTV",
-     "at": "23 Dec, 22:55"
     }
    ]
   },
@@ -1366,34 +1350,34 @@
      "at": "23 Dec, 15:43"
     },
     {
-     "title": "MBA After Engineering: Which Specialisation Is Best?",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN3NMam44V3BOZU5MNFBIblRGMlQ0Q0dyWDVFQk80UTJEZFdvX2NXMnhvSG80N2hwTjJodlBPMFhBQnk4c0FtRlVKYjg5ZjhtOFNxeVFSMWFwWWNsbHQwMFR2MGxCZmhzY1JtNjV3OTdaZ0xyVUxuYzEydjRvZVlsczN5TEVXdVU2d29ZRHhTOUrSAZgBQVVfeXFMTk9IZUpBMTc0VFhldVkxVms1d2tOcHZNR204Q1lxSzNrMG9HNndaTFE4YU5wX09JM2tvdU9jOEdYSlFwQmRwXzN3X2lqMkJmTU5SektFMXI5aDh6QV9EWlhRTURaeUJ0aU9tTnc0eHhLMm1TbDF1WmNHcXQxWDd6WFViT2FrRFE2cVptMGFwV05PV3Y4dTJZb1c?oc=5",
-     "src": "Shoolini University",
-     "at": "23 Dec, 15:32"
-    },
-    {
-     "title": "Budget 2027: India's Gen Z economy is waiting for its talent factory to fire up",
-     "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOeGNXaWJPUFBPVTdTbndfZzVsVDVGMEE4QzlpdVNkY3l6RUdJaTJfT180dHFQTGl1Z21wWW5faEw1MllpeWJ5ZGlvRjNMa0RCRUpYYmZudVVuLTdlRk10RlFoVXhKQkFfZjhSVDVIOVRZYlU0cFFrM2hOeFhNYzNRaXZVQVdwR3h0YXZlX1pwTVFWNEN0UlZyRzJGeWdjSU96UjYxUmxJNmlxU012T0I0YVlmMEhKcGY4Zm5qeURiZmhTWnRaSEZQR1hDTUhOelRBVFpzbHplN0VkR0laNHBmLXdsOFNGUWdVaTY1Y2NCYzBEV3gyTVZkdUlONjNaaXNTZXNnSU80dWRQZHk4eXdYRlJrWFZtdDl0cnRqUWx0YXUyOTJJMGtuWTdlZUxWV2daZlV2MmFUU2NGTWZXYnY5Vi04UWRTM1kzbVhEcTFXNNIB1AJBVV95cUxOVEdsczZNbHpESW1kRFhueEdVZTlYTm00MEVLMXZuVWhzdG5vS0J0MFFiQ2J4OEhWNGRjUXZ0YjhIdkJwZUFWc0I4aWZxNVh3Sm52Yl90ajN5YS1WTHpXWmJNbFplZnlwUTllT3o0M3dIRXJXNUlNalkxM2pXWkdNS1huZEthY2xhVl85NVRLZndVajY4S3dwZFJFNktVM0FDX3dpcFlFcEx5U01fQ1R0U3NsN29OUVV3OXFSNmhlSzF2T1hWOEdndml3RHUwQzBaa0NuZm4yNF9QajJhQVBKcFlZMUpvMjF5LXhMWk10SUxkYWJ3SEVldUFOai16YWdRTHlqQmVNa3g4N0R6QzNpTmhIblR0MWpWOEttRER3azc2emMycmdHQWxIYUc3ckxRWVdjSTE3S0tIZkpZTTlzNEQzZ3p0Qm9uellSeDlDVUlpdm9U?oc=5",
-     "src": "The Economic Times",
-     "at": "23 Dec, 12:28"
-    },
-    {
      "title": "'How Cooked Is Your Naukri?': Researcher Ranks AI-Affected Indian Jobs, From 'Burnt' To 'Rare'",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUWtEbEo3RW81amZLbTNsX1dwVVMzNVFnYk5lVlI1UmtESjVfZHJtd1ZsRzZvdm5laWt0R2Yzd3ZjX25SbjA1ZWVUcnU2S3o5MlRYbzRfZDFaYzRCeTdUdlRkbkozeXl1QkpZbzBSTEtjSGMyc3dTRDNvOVg2SVFMYTZIbWVlbjNOYVExUTVKWDM0ejdhS0NKUHlSdHVuNF9vS2NFblpMUGNUNW1nZHl4SmY0LVNGSXEzc1RJZGllSG5Xa2NKOFRIazVwZ28?oc=5",
      "src": "NDTV Profit",
      "at": "23 Dec, 17:20"
     },
     {
-     "title": "Enterprise AI adoption: what 281,000 job postings show",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fSHZqUkNuTW52MzFKVG9SeXdJTVRKQlFJcUxvSzFSZVYwYU80SXljMDR0QzFCZzVmbGVhelNWUE54bDdwM0NTY3VsYUVhZDVQajNZR0Q5WGM3TTFCN185UndJQ084VjdDQXY5OWs4VmVkcF9WRW9N?oc=5",
-     "src": "Revelio Labs",
-     "at": "23 Dec, 20:18"
-    },
-    {
      "title": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNER0WHNRWlIzZ2NxRENQVmRBOEJYUld2a3RralZCU1phcndkSG9oYlBZRDdqWmJzeGpNbll0Q05sNTNXNExveUhLRUFrbTU2dDFrc1JpVEFWMXNSdkNWQjBSc1lHOVEyMmNDUFlfaFFobm5qTEFXZTNWSFJoQkE1LXpJNkM1Rmt4aXdBMlc2Qmh2dHppTHpiemdycldHRm9jSlVGT0lLU1V6VldvNVV5X0hsT1BwN3RrTUEydVRDTlIxN1BxS2pDRjdzVXdzYW1FWnZzbNIB2wFBVV95cUxPOGYybW4zM3dHNDg5YVhlMHY1eDN3RWU3VVh3TW80M1RqYWMzRTloQ3QybkVPUnlOaEJnXzRTazVxUGZpc0hWRE9MYkgtWEJRd3kzNDNLQl92X0x6MFJsMGd2SlBkQXVPR1pZRW1EeXVCUVBWcmNqZkJldmNOOWNuRTNQMG1WZEtReE5SdG4tS2lEeGs3RlluTjM5YzM2VFhHTXZ0RmU4WEI2Z2cyVlRIVUdlMXhpMDdPZmpPVkNmZkVCblotZUMyak40eDVaNnlVRTBBUVZSNGd4ekU?oc=5",
      "src": "The Indian Express",
      "at": "23 Dec, 18:20"
+    },
+    {
+     "title": "MBA After Engineering: Which Specialisation Is Best?",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN3NMam44V3BOZU5MNFBIblRGMlQ0Q0dyWDVFQk80UTJEZFdvX2NXMnhvSG80N2hwTjJodlBPMFhBQnk4c0FtRlVKYjg5ZjhtOFNxeVFSMWFwWWNsbHQwMFR2MGxCZmhzY1JtNjV3OTdaZ0xyVUxuYzEydjRvZVlsczN5TEVXdVU2d29ZRHhTOUrSAZgBQVVfeXFMTk9IZUpBMTc0VFhldVkxVms1d2tOcHZNR204Q1lxSzNrMG9HNndaTFE4YU5wX09JM2tvdU9jOEdYSlFwQmRwXzN3X2lqMkJmTU5SektFMXI5aDh6QV9EWlhRTURaeUJ0aU9tTnc0eHhLMm1TbDF1WmNHcXQxWDd6WFViT2FrRFE2cVptMGFwV05PV3Y4dTJZb1c?oc=5",
+     "src": "Shoolini University",
+     "at": "23 Dec, 15:32"
+    },
+    {
+     "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVW5KQVdQSExBMklVY3lDelc1UzMzNWNfS3h3UzBLRURvTkNtWDZfc1REa2hEeFVnVzdfM1JITVYza3RkVjUzUndFaHFCck51bUN5MEMwbzRHRFlsT0pqd1BQZzlLYjI4LU5odm5MdlZZOWdkSTM5Z0plWV96b25vRmxpLXlEaDVIUVF0U1otV1JGT1Y2M3RyMlpmTnEyMGc2ZTBwdGR5b3llaWh3ZjhVSjVPVFA2RFZWRFlBOUNPYlpybEN0bl9JOW9fMA?oc=5",
+     "src": "Awani International",
+     "at": "24 Dec, 08:32"
+    },
+    {
+     "title": "Enterprise AI adoption: what 281,000 job postings show",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fSHZqUkNuTW52MzFKVG9SeXdJTVRKQlFJcUxvSzFSZVYwYU80SXljMDR0QzFCZzVmbGVhelNWUE54bDdwM0NTY3VsYUVhZDVQajNZR0Q5WGM3TTFCN185UndJQ084VjdDQXY5OWs4VmVkcF9WRW9N?oc=5",
+     "src": "Revelio Labs",
+     "at": "23 Dec, 20:18"
     }
    ]
   }
