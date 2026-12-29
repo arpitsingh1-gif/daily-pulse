@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29T17:31:20.122Z",
- "label": "29 Dec, 23:01 IST",
+ "generatedAt": "2026-12-29T17:40:58.191Z",
+ "label": "29 Dec, 23:10 IST",
  "markets": {
   "indices": [
    {
@@ -58,12 +58,12 @@
    {
     "name": "USD/INR",
     "g": "USD-INR",
-    "price": 93.63,
-    "chg": 0.13,
-    "pct": 0.14,
+    "price": 93.61,
+    "chg": 0.11,
+    "pct": 0.12,
     "spark": [
      93.5,
-     93.63
+     93.615
     ],
     "fx": true,
     "ok": true
@@ -71,12 +71,12 @@
    {
     "name": "Brent $",
     "g": "BZW00:NYMEX",
-    "price": 88.03,
-    "chg": 0.04,
-    "pct": 0.05,
+    "price": 87.6,
+    "chg": -0.39,
+    "pct": -0.44,
     "spark": [
      87.99,
-     88.03
+     87.6
     ],
     "fx": true,
     "ok": true
@@ -84,12 +84,12 @@
    {
     "name": "Gold $",
     "g": "GCW00:COMEX",
-    "price": 3575.2,
-    "chg": -27.9,
-    "pct": -0.77,
+    "price": 3569.3,
+    "chg": -33.8,
+    "pct": -0.94,
     "spark": [
      3603.1,
-     3575.2
+     3569.3
     ],
     "fx": true,
     "ok": true
@@ -97,12 +97,12 @@
    {
     "name": "Silver $",
     "g": "SIW00:COMEX",
-    "price": 41.83,
-    "chg": -0.07,
-    "pct": -0.16,
+    "price": 41.62,
+    "chg": -0.27,
+    "pct": -0.65,
     "spark": [
-     41.9,
-     41.83
+     41.89,
+     41.62
     ],
     "fx": true,
     "ok": true
@@ -218,12 +218,12 @@
    {
     "name": "Dow Jones",
     "g": ".DJI:INDEXDJX",
-    "price": 50422.9,
-    "chg": -59.02,
-    "pct": -0.12,
+    "price": 50411.69,
+    "chg": -70.23,
+    "pct": -0.14,
     "spark": [
      50481.92,
-     50422.9
+     50411.69
     ],
     "fx": false,
     "ok": true
@@ -231,12 +231,12 @@
    {
     "name": "Nasdaq",
     "g": ".IXIC:INDEXNASDAQ",
-    "price": 25018.14,
-    "chg": -72.49,
-    "pct": -0.29,
+    "price": 24971.42,
+    "chg": -119.21,
+    "pct": -0.48,
     "spark": [
      25090.63,
-     25018.14
+     24971.42
     ],
     "fx": false,
     "ok": true
@@ -244,12 +244,12 @@
    {
     "name": "S&P 500",
     "g": ".INX:INDEXSP",
-    "price": 7397.69,
-    "chg": -21.28,
-    "pct": -0.29,
+    "price": 7389.85,
+    "chg": -29.12,
+    "pct": -0.39,
     "spark": [
      7418.97,
-     7397.69
+     7389.85
     ],
     "fx": false,
     "ok": true
@@ -291,7 +291,8 @@
      10945.93
     ],
     "fx": false,
-    "ok": true
+    "ok": true,
+    "stale": true
    }
   ],
   "vix": {
@@ -358,7 +359,8 @@
      102.55
     ],
     "fx": false,
-    "ok": true
+    "ok": true,
+    "stale": true
    },
    {
     "name": "Silver BeES",
@@ -836,6 +838,12 @@
     "at": "29 Dec, 10:47"
    },
    {
+    "title": "Neptune Holidays IPO Listing Today: Share Price, Listing Price",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1anVmRERhU0lIX240ajJMVHFOV1phYjgydmNWNTJ3TXRQZWRndGd0MGUxUjFiYUcwbTZGMHY0YUhRTFZLT0ZlWVVYOHRveVlkSnlOM05yaXNLSFA4Nlg0eVFXTHZMdw?oc=5",
+    "src": "Univest",
+    "at": "29 Dec, 10:47"
+   },
+   {
     "title": "Shriram Food Industry Limited IPO draws 2.82x demand",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbXZFYlFMS2tmaWJuR09YckdIeW93ME9nekxKaEh5N29ueEFRTFJTaFdRd1pDTC1sYkFleGFyOUVNa2d3b1BucUk3LUxOVG03dmUwSld4VlBFck95T2FyejV6bHNseEIyV0ZJVHdqa19XMFhhajNrMVZKS2s5LWtTWQ?oc=5",
     "src": "Multibagg AI",
@@ -852,12 +860,6 @@
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZUxVTVJXOC1JYy11MXljYWlvem9zOGIzWnlfQVUtUXItME94R3QycDhMMVFMNE56QXVrYXMyY0JSSlpRM19WSVNiWmlhOGtKN2FRSUZSOXN4RnI3T3FLUDFObUtmN3NNOHlwa0FmUG5fTDVhR2l1RGxEZ0hvUGRNaTBkMjlSQ282bElKa3lOdDNzRHN5SFZCZlJUWEIxbG9IMFRHcDAyMUJXaXl6ZnV1YlJNTUpKeE1WeDFsWEE5S3MxYnByZUNkbVdKdmtIN1N1VlltNDhqVdIB3AFBVV95cUxQLXBRaGNqNTFoMjdvZkVkcEktSHRfRzRobDc3bWRUTW91TW5Yam1CZ3lzRnIyd1NEM1FydW9qam5IWlMxS2N3VFdXcEdjZU9hd25ZWE1uWDFlajA1MXk5NE8ycHBzVktSdW8yN09WeGoxbTdnakxXMTI4LWdKWk5Kd0diZ3ZlTlphQ19mV09ud2pDUENwcmJvV0RyQ2tFWUtWQUt0UWZuTHhVVEhTZGRUdXlqMzNGbXc5T3JTd0xQWEtQYVZBN0hhdnRsQkgwWnhudTNtZTlUYTlKRXFy?oc=5",
     "src": "The Economic Times",
     "at": "29 Dec, 10:06"
-   },
-   {
-    "title": "India’s IPO Market Shows Mixed Signals for Listing Gains",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNnR5SG5pX0Z4VXRnUjFCREhDVUxOZEZEdjdUOEhzSHBUTk9ET0xSSVlfcnA2REF2QXp0amI1SW9mS3MtTmRZX1FmS2thR3lwM05PNVBGdUxWX1NVSWFDeHJvQXdHeHE3NFgxdmNXVFlGWHZ0Mjh5STBVOEtCcENLLVFucw?oc=5",
-    "src": "Multibagg AI",
-    "at": "29 Dec, 10:30"
    },
    {
     "title": "Live IPO subscription data for Mainboard & SME",
@@ -881,7 +883,7 @@
    "Nifty 50 down 0.46% — flat session",
    "Rich valuations: Sun Pharma P/E 47.4, Adani Ent P/E 48.5",
    "India VIX 13.1 — moderate volatility",
-   "Global cues: Nikkei 225 +1.35%, S&P 500 -0.29%"
+   "Global cues: Nikkei 225 +1.35%, Nasdaq -0.48%"
   ],
   "context": [
    "A mixed, stock-specific day with no clear index direction — the kind of day where individual names matter more than the headline number.",
@@ -892,10 +894,10 @@
  "news": [
   {
    "tag": "Business",
-   "title": "Stock Market Today Highlights, December 29: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdlh3NFBESWFvNGtDdFR6X29HRXRqSnhxRzIyTWpjSzlxaldZaElfWUhUNTRYQ2g3V0NhaXpUN0V4WXNvczhKMnV4cDV1dUVZUFZCOVJ1Zi1pMVFSRjl2eXlUWklrM2I0LUJHbEVrTnhLYzVLMGFBdWcyUGRfVlp2dkhla09GcXB0MS1ubk9wT0V3c0IyUF90ai1uZXZNM19Qd1J0WnM0MjYzVFI2S0tRc2lOUmxKallZeXVWX3JQRTEyMEVOeHpBaF9B0gHQAUFVX3lxTE1fOUM1ZjA5TTRNaXJSaUh3ekUxZ0FHdUdUSU9laG5xYjNWbHVobkM4aEhWNmV2ZXFCYW5YcXJBSVhpTGxuVm16UzdpdHhfMFZNZlFWUmh0Z0QwU3FFRlFaRWRVYWdVY0xLSnF2bUJIM0ZMa1JORi1sbnFIQmJzNkpnNTBCcmViQXRSTnJXZFE4eGV3QTZpSU90Um5Yc00weEF4X2RDSV9pLUVyYTJsT0VjUFh5LU96RWQ5TDY3WjRaMElvS2ZJVWpoeFBtS1ZwaFA?oc=5",
-   "src": "BusinessLine",
-   "at": "29 Dec, 16:23"
+   "title": "Banks lead losses in Indian shares; elevated oil prices dent sentiment",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
+   "src": "Reuters",
+   "at": "29 Dec, 15:48"
   },
   {
    "tag": "Share Market",
@@ -987,16 +989,22 @@
    "tag": "Business",
    "items": [
     {
-     "title": "Stock Market Today Highlights, December 29: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdlh3NFBESWFvNGtDdFR6X29HRXRqSnhxRzIyTWpjSzlxaldZaElfWUhUNTRYQ2g3V0NhaXpUN0V4WXNvczhKMnV4cDV1dUVZUFZCOVJ1Zi1pMVFSRjl2eXlUWklrM2I0LUJHbEVrTnhLYzVLMGFBdWcyUGRfVlp2dkhla09GcXB0MS1ubk9wT0V3c0IyUF90ai1uZXZNM19Qd1J0WnM0MjYzVFI2S0tRc2lOUmxKallZeXVWX3JQRTEyMEVOeHpBaF9B0gHQAUFVX3lxTE1fOUM1ZjA5TTRNaXJSaUh3ekUxZ0FHdUdUSU9laG5xYjNWbHVobkM4aEhWNmV2ZXFCYW5YcXJBSVhpTGxuVm16UzdpdHhfMFZNZlFWUmh0Z0QwU3FFRlFaRWRVYWdVY0xLSnF2bUJIM0ZMa1JORi1sbnFIQmJzNkpnNTBCcmViQXRSTnJXZFE4eGV3QTZpSU90Um5Yc00weEF4X2RDSV9pLUVyYTJsT0VjUFh5LU96RWQ5TDY3WjRaMElvS2ZJVWpoeFBtS1ZwaFA?oc=5",
-     "src": "BusinessLine",
-     "at": "29 Dec, 16:23"
+     "title": "Banks lead losses in Indian shares; elevated oil prices dent sentiment",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
+     "src": "Reuters",
+     "at": "29 Dec, 15:48"
     },
     {
      "title": "Nine banks hit by cyber attacks in December, digital services and customer data at risk",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb2o4Rk9vMWxmekV4cEFlNEVIQU1ubVo5cDVWVTZNbGNXbHVsMlhxdWJKRkZBYXl3dTctTk9ZdEliQlJQWWFJTmdXTUNQRVJvWk1hVGJoYWI4aUoxUlRGdXdrTnBkQ3RxZE9nWDhZaWxhUFBya05BTTNwMzZyaWY2U25XSUk2N0U5dXFQSUVqOW5ockZwU1Z3ZnBUZEZISlNaeGxQVFNoNGZ6VzRyN0toWVEyb2dGcThhdGRXdTVudmxlTjktWWNlT3hqVUQ1b1BtNWtEakt2ZW9GQdIB3wFBVV95cUxNc2NucDA3N3NFbkpCQ0V6RW1UYkZ6T0t0U1dHZ3h5eTNMN1dQLW43UGdFZTFrRHRuWDY2NU1CQ1IzMGh1XzU4WklkTDRBNjdTdmxEeFowc0gydlJkVThaeGZrYy04aWNEbnJRclJkcE1LdzZ6MWxvSGgyOHdpSWlvYUVWQU02RE9UdnpjNTlOUG96bkVOUGFVQ2pPb090OWNidWtVT05GM2NvN2hZYTRSaW9aYnl2NnAzdjJtM25kLWlOQUl5S18tdGhxaTI3NGU3RlJUNkFncUc1dUp2c0o4?oc=5",
      "src": "Telegraph India",
      "at": "29 Dec, 06:46"
+    },
+    {
+     "title": "Dutch fund to lead US class action against HDFC Bank over MSRDC payments",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLVBablQ1Sm40elZVczZ2Z1FSUEZ4dGFNdFBoREdHRnlDVC1rdkRWa0RZc3liMS05a3Bla2R1V3BxbHI2cERfd2FvU0R0dlg3WnczT0cxWnZVWlpyTGJCdHZVZVpVYzA4N0x6bW9KY2dScDhkWTZBYXRSLTh2QjBjbm9qQ0pjb2w3cEEtOTY1dm94YTN1OHNOV2FoLUFiYVhXVGFlbUFtZS1XaFVBeVVkSjJZeFEyOHlsRUR5aG80MlRydzBCN2RRejRwUlNBTURFcVY0b0tPM0kyeFBZV2VZTGRMYWpvZ191dUHSAe8BQVVfeXFMT2JYS2Mzc0ttVUFfT1NmTUJSNjlVZnEyT3J2TUdGcVhoc1F6YlgtSklLamNlaWl4NmdDd3BXQjJaVHRWM2F5R1hBTVY3UFc5Q0laT1ZvZFhnWi1HUmNlLTJRZEFsWVowTzdIeVl2QjNqTW40aDRHeTcxZndEQVlzYVRkeW1RRWFRaGdZYlVnM3ZuZ2xJYzVTWUhnWXhkSW04aFg0TE5QMFdEUWV3c0Nta1hIN29TOXdfcldaQ1dURmM0VlBaallzb1Q1YlBUQTBHRFAzeUZRM2t6Ym9EQ0p5Tk9FZVlDeVJ5ZWE3SEU1c3M?oc=5",
+     "src": "Business Standard",
+     "at": "29 Dec, 15:59"
     },
     {
      "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
@@ -1009,12 +1017,6 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPckRQaHNFSXU1dFptVXpWTDcxV3VYcGNKOHpGNmVJeDBRRVNBbm5oZ016N1VjdW5FcnNPbkxZZGx5elZ1R3M4R1hGUExTQzNIMXZDTHM0TWVuY3JSM19DcVk0d0RWVzduMXlBUXk5c19wNG1OUTZ4RlUxQjR5OXcxcHZUc2doVGdza0RFZTNhUEx0a29OVkxnRG5PcDNwZThjQ2kxTmE5SV9DRzQzMEZGdU9Xcw?oc=5",
      "src": "Reuters",
      "at": "29 Dec, 15:34"
-    },
-    {
-     "title": "Dutch fund to lead US class action against HDFC Bank over MSRDC payments",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLVBablQ1Sm40elZVczZ2Z1FSUEZ4dGFNdFBoREdHRnlDVC1rdkRWa0RZc3liMS05a3Bla2R1V3BxbHI2cERfd2FvU0R0dlg3WnczT0cxWnZVWlpyTGJCdHZVZVpVYzA4N0x6bW9KY2dScDhkWTZBYXRSLTh2QjBjbm9qQ0pjb2w3cEEtOTY1dm94YTN1OHNOV2FoLUFiYVhXVGFlbUFtZS1XaFVBeVVkSjJZeFEyOHlsRUR5aG80MlRydzBCN2RRejRwUlNBTURFcVY0b0tPM0kyeFBZV2VZTGRMYWpvZ191dUHSAe8BQVVfeXFMT2JYS2Mzc0ttVUFfT1NmTUJSNjlVZnEyT3J2TUdGcVhoc1F6YlgtSklLamNlaWl4NmdDd3BXQjJaVHRWM2F5R1hBTVY3UFc5Q0laT1ZvZFhnWi1HUmNlLTJRZEFsWVowTzdIeVl2QjNqTW40aDRHeTcxZndEQVlzYVRkeW1RRWFRaGdZYlVnM3ZuZ2xJYzVTWUhnWXhkSW04aFg0TE5QMFdEUWV3c0Nta1hIN29TOXdfcldaQ1dURmM0VlBaallzb1Q1YlBUQTBHRFAzeUZRM2t6Ym9EQ0p5Tk9FZVlDeVJ5ZWE3SEU1c3M?oc=5",
-     "src": "Business Standard",
-     "at": "29 Dec, 15:59"
     },
     {
      "title": "Crude's price tag could shrink by 30% over the next few quarters to $63-72",
@@ -1058,10 +1060,10 @@
      "at": "29 Dec, 13:12"
     },
     {
-     "title": "Sensex, Nifty open flat amid geopolitical crisis; FII buying supports market sentiment",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSHQ0QVJpWFhUb0h4b18ya2tHMXFCV1FfUGswdnZOb0xrV1N4X0kyYnlyd2pFZm5neTlxbzF4SFVRM3NzSnpSR2hNT3V6N19vdUIwWUR1dXFaWHpUZXpPV2RDSXExZkxYMmR5Y251MkRReUVCeXdNZGNRWUVURG9nMEtXcm9RVmFPcldJOGRNbEhJWEhQM1RKMzZPeGVsSHhGOUIxS1lpbEktMTF0NjNuLU5obE56YV9wYlUxdzFDUWtDTWdvVGFkS3R0dEhmSUpFMkE?oc=5",
-     "src": "ANI News",
-     "at": "29 Dec, 09:38"
+     "title": "Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS0pPM3RGNk1VVU91NkdMT0FmSWNIaVRXVEF4RDFZUExzV1RTQjV6QkxjNWlzM2poeUNoQmx3MnNMemdMem9pT2FhOHBSck9XRFpXZ05HellvbjNHMzVtc2p2Y0lWeGo0UFp2c0daZ1c0aU51Ulg0QndVMUxUdHVuUmhvSDdvM25GZlY5NDl3WVZDZmtfcjlOY3ZJZTJpMDJQQnU2Y0VnRDA2NGY2QlJNUUdkZnhCdnRRQnh4c1h3LUFLdzNMVXlmemFrdURGWEJJc1lFN3JiRFoyLTkwanFpSkYwTUhvYTh1MHprVzlES1pZamZScU9ndFQwRW5sU0dXREZ2RdIBigJBVV95cUxPM1VhSkJycXZVX3hQdjBNcldpemNRNHBKYmlTbjZnZ19yY2EyNHN2NVFqVE4xcU1hV3N6ejRvbEUybXBDX3F3dTJJdVdWQk1ITzhrWko0NWtLNHIwekRTQ3ViaHVpNXVBLTc5S1pYMjNiTEx1U21EeUdOOXEtbjBFUVJXS2h0Q1dHZG96UXdvakxKZ3JsTF9aOHh3ZGI3Y2NudENkUllNQnJfNTU1OEZHX29kdWRMOXZncnBGbklYNjRsUDdQRC1VazRVSGdCZ2Y5dWFwRzJTUko4OHNUeWJXUndFNnppcE8zMklHYUJyNV9ZM2VELXkzR3Jyb3ZiemRBdmdJNl9CZF9FZw?oc=5",
+     "src": "Livemint",
+     "at": "29 Dec, 06:50"
     }
    ]
   },
@@ -1368,6 +1370,12 @@
      "at": "29 Dec, 19:21"
     },
     {
+     "title": "Democrats vow to restrain Trump on Cuba, plan war-powers vote",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN2FGSlR5ODVRNVcyMmJVZlFVcXRfRU5VM1NCZWNSSjM4ZnNoM0lLRVMxZWlmbm5mZTk0a1IyQXItcTBNSUVNRzFUZFVUVlEzV25EbDVRN3hYdm41MDhWMDBVaVdaWDI4eVVLYzVBYkN2b2xxWlBFMU1Lb2JFVDNCU3BqVUlxdDFTNjRPdHBEa1doTzlZNXNyMVl1QWZ1YnFkRUw1bGwwZVNRWHhpa3d0UlRncmVLWVZJZGpFZHlhRDhSMXEzSXZBOEdtVFltbzctQ2U2SXRBMGc?oc=5",
+     "src": "Rediff.com",
+     "at": "29 Dec, 13:12"
+    },
+    {
      "title": "Netanyahu refuses to vacate state residence, leaving Israeli PM Eisenkot in hotel",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOLTIzcUJzTDhpQjRmOFViSVJGc2dZQUVscUVsNnlqVm5abWU4M2w2ODd0V0tOVDA5M0xGVjdDR0htY2RCd0VZdGZJelNGNlc5aGhrcEZmWjBWamFsdGxqQU1lRzBNbzhId0t0MnZLNnBJbUVuT2Y5cmJHUjQ1TngwTkVCbnUzNHhjZ21nZ0VTc2JuOUtXc0NSRVNwaDB6NndQMkx1aEV0c3dRS3hoQnJMa0JEcFllbWxORW51SU5yeE1zYmdrTGR3UWZNN3BYOEhQbVFOa2FkLVQ1azUxTFFKbGdXUGdoWEFweHNjUDhUR0MwMkxEcGxWRkFQZGZZS05Bbldz0gGIAkFVX3lxTE81bHlWeFAyQjh0OERmYmhhSVhJNVZtZXZjZ2V6THlQMnBNQmFpQXVwZDg0eVdraENUN0tHT0lMcndMcmJ0ODF4czgyUk9zQXFqZDJ3VnY3eFRrUU9PSnA1dFo3Rm5ZNVVlTGNvNXZpMUhxb1R2SGpSQVFVWURPVml0Q0lINXR1M0RsSW9HRkZ3MDVPQzlhRk9jZnFGMnNjNUFjb3FLY0hMYWJRdkpxcVRmcFdtVTNaVDM5VTdsRTVhcklac0NvMG5QczFkSk5DSjhiNFc5bllfbnRIQ2lMc2hNcGJnaE1OVWhNLTlrMWlCRWJaYXktZkRZQ2pQN0dQU1RVaFN5aXVYWA?oc=5",
      "src": "India Today",
@@ -1378,12 +1386,6 @@
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV3VlRHhvaDNocTRYOG5YYzZXY0lSS0dfZkFiUlh3dTY4U3YxUG1GMjlhNWlweHpuT2t3SVBOSUdPV3pVS3NQN1Q4SG9oYXZ4Y0dMQ19XZG9XaXUydHhfaWRKWWl2Q1VPelBHeHBtRTNQaUtFaWw5NU9ja2dMcUd6ZDBGaDl5b3RzZ3VJUEYwLVlWNGdNYTIzajVVZGRwc2lRYldIa0l1b2ZLU2Z4SjFkV3dTamdZSzBBWXprdDFnUjlib2xCd3lMR0RJd9IB2AFBVV95cUxOTGtLMzJfRjhPR0thZ1FXWHlZazZkajhwSnlBQUxPRXR5MVNXUnJfek9sLUYyMEZYZXVyWUtUbEV2UDh5MzZDUmZ4UnVZZ0hIajZqXy1NQUdTaGxDd3pRVDlnc0tQTGsxQ0ZTT0xJaUx4VUkyZ3V2VU16elZlYjdUREJfU01QOVBxbGd5alNZQUNDejVCZDI1ZXgyLV9PSmxTYU5NYXNMNWRDYlpOSVBYZm9qeDBPWnBVRXhhRldiRUptZzNyd1BLb2Q4WXA1c05CbS1ob0FPdHU?oc=5",
      "src": "The New Indian Express",
      "at": "29 Dec, 15:54"
-    },
-    {
-     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSGx1X1ZFQjlqV0g1VmVkVWc4N2FBVFFnU21kMTJSY3hCX2xiTVBSRVNEZXJQSk5vTWRWX2RGQ1FfUVdSUTVfQlJmT1djU3ptd2hIUHpidkdUMEQ5S3J3dFdVaWp0TWNSY0pIMWVmaGJIVjhGU3RjbHM4YjMzSUVYTWYyZ3BJRjhFRjVXaUszSFlRLU1XN1BmNWVmRjdKeFptVGgyN2pLNjJya0xrdmgxSklHM3VjbVFOb041VGZTdjdOY20zZFdYblJRaVBTUdIB2wFBVV95cUxOQmkyWVdiMGIySEd2Q1lkdEVjNTV1SDBtTTFhclhJY1JUQ1ZXWl9zaGNhS0JPTWNLZzA4VjZwZzFPTWFwU0h5Zy1TS0VydW85OTBNZnlVYUtKdkxxOFR6eUFyTVh3M3ozMk1aZzhfMWltbkxTRWcwdGRFelJIZ2tNVmFsX0p4VmdRQVpnOW82RndQcXdXbjEzRVZQNDRDdnZSN0dNTC1SQVMxUFlkYWR6RXFaVXNvZzJ1b1VWYmpoRlhHU0RfbjdUOEhNUVhXU0xCMkhpUG1LeGpaVTQ?oc=5",
-     "src": "The New Indian Express",
-     "at": "29 Dec, 11:36"
     },
     {
      "title": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha",
