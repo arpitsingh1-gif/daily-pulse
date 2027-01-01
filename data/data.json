@@ -1,17 +1,17 @@
 {
- "generatedAt": "2027-01-01T05:50:51.147Z",
- "label": "1 Jan, 11:20 IST",
+ "generatedAt": "2027-01-01T06:01:26.362Z",
+ "label": "1 Jan, 11:31 IST",
  "markets": {
   "indices": [
    {
     "name": "Sensex",
     "g": "SENSEX:INDEXBOM",
-    "price": 82131.29,
-    "chg": -117.9,
-    "pct": -0.14,
+    "price": 82212.92,
+    "chg": -36.27,
+    "pct": -0.04,
     "spark": [
      82249.19,
-     82131.29
+     82212.92
     ],
     "fx": false,
     "ok": true
@@ -19,12 +19,12 @@
    {
     "name": "Nifty 50",
     "g": "NIFTY_50:INDEXNSE",
-    "price": 25248,
-    "chg": -61.9,
-    "pct": -0.24,
+    "price": 25272.25,
+    "chg": -37.65,
+    "pct": -0.15,
     "spark": [
      25309.9,
-     25248
+     25272.25
     ],
     "fx": false,
     "ok": true
@@ -112,12 +112,12 @@
    {
     "name": "Auto",
     "g": "NIFTY_AUTO:INDEXNSE",
-    "price": 28102.45,
-    "chg": -27.2,
-    "pct": -0.1,
+    "price": 28204.95,
+    "chg": 75.3,
+    "pct": 0.27,
     "spark": [
      28129.65,
-     28102.45
+     28204.95
     ],
     "fx": false,
     "ok": true
@@ -151,12 +151,12 @@
    {
     "name": "Pharma",
     "g": "NIFTY_PHARMA:INDEXNSE",
-    "price": 31135.15,
-    "chg": -155.25,
-    "pct": -0.5,
+    "price": 31192.7,
+    "chg": -97.7,
+    "pct": -0.31,
     "spark": [
      31290.4,
-     31135.15
+     31192.7
     ],
     "fx": false,
     "ok": true
@@ -164,12 +164,12 @@
    {
     "name": "FMCG",
     "g": "NIFTY_FMCG:INDEXNSE",
-    "price": 47234.5,
-    "chg": 27.65,
-    "pct": 0.06,
+    "price": 47219.25,
+    "chg": 12.4,
+    "pct": 0.03,
     "spark": [
      47206.85,
-     47234.5
+     47219.25
     ],
     "fx": false,
     "ok": true
@@ -177,12 +177,12 @@
    {
     "name": "Energy",
     "g": "NIFTY_ENERGY:INDEXNSE",
-    "price": 35823.95,
-    "chg": -241.65,
-    "pct": -0.67,
+    "price": 35834,
+    "chg": -231.6,
+    "pct": -0.64,
     "spark": [
      36065.6,
-     35823.95
+     35834
     ],
     "fx": false,
     "ok": true
@@ -190,12 +190,12 @@
    {
     "name": "Metal",
     "g": "NIFTY_METAL:INDEXNSE",
-    "price": 11216,
-    "chg": -82.2,
-    "pct": -0.73,
+    "price": 11247.05,
+    "chg": -51.15,
+    "pct": -0.45,
     "spark": [
      11298.2,
-     11216
+     11247.05
     ],
     "fx": false,
     "ok": true
@@ -203,12 +203,12 @@
    {
     "name": "Realty",
     "g": "NIFTY_REALTY:INDEXNSE",
-    "price": 925.5,
-    "chg": -9.05,
-    "pct": -0.97,
+    "price": 932.75,
+    "chg": -1.8,
+    "pct": -0.19,
     "spark": [
      934.55,
-     925.5
+     932.75
     ],
     "fx": false,
     "ok": true
@@ -297,12 +297,12 @@
   "vix": {
    "name": "India VIX",
    "g": "INDIA_VIX:INDEXNSE",
-   "price": 13.48,
-   "chg": 0.09,
-   "pct": 0.67,
+   "price": 13.38,
+   "chg": -0.01,
+   "pct": -0.09,
    "spark": [
     13.39,
-    13.48
+    13.38
    ],
    "fx": false,
    "ok": true
@@ -319,17 +319,18 @@
      288.4
     ],
     "fx": false,
-    "ok": true
+    "ok": true,
+    "stale": true
    },
    {
     "name": "Bank BeES",
     "g": "BANKBEES:NSE",
-    "price": 651.08,
-    "chg": 0.22,
-    "pct": 0.03,
+    "price": 650.91,
+    "chg": 0.05,
+    "pct": 0.01,
     "spark": [
      650.86,
-     651.08
+     650.91
     ],
     "fx": false,
     "ok": true
@@ -337,12 +338,12 @@
    {
     "name": "Nifty Next 50",
     "g": "JUNIORBEES:NSE",
-    "price": 773.97,
-    "chg": -0.82,
-    "pct": -0.11,
+    "price": 773.57,
+    "chg": -1.22,
+    "pct": -0.16,
     "spark": [
      774.79,
-     773.97
+     773.57
     ],
     "fx": false,
     "ok": true
@@ -350,12 +351,12 @@
    {
     "name": "Gold BeES",
     "g": "GOLDBEES:NSE",
-    "price": 101.58,
-    "chg": 0.14,
-    "pct": 0.14,
+    "price": 101.54,
+    "chg": 0.1,
+    "pct": 0.1,
     "spark": [
      101.44,
-     101.58
+     101.54
     ],
     "fx": false,
     "ok": true
@@ -363,12 +364,12 @@
    {
     "name": "Silver BeES",
     "g": "SILVERBEES:NSE",
-    "price": 140.91,
-    "chg": 0.45,
-    "pct": 0.32,
+    "price": 140.94,
+    "chg": 0.48,
+    "pct": 0.34,
     "spark": [
      140.46,
-     140.91
+     140.94
     ],
     "fx": false,
     "ok": true
@@ -376,12 +377,12 @@
    {
     "name": "Nasdaq 100",
     "g": "MON100:NSE",
-    "price": 277.74,
-    "chg": 2.13,
-    "pct": 0.77,
+    "price": 275.81,
+    "chg": 0.2,
+    "pct": 0.07,
     "spark": [
      275.61,
-     277.74
+     275.81
     ],
     "fx": false,
     "ok": true
@@ -441,12 +442,12 @@
    {
     "name": "Reliance",
     "g": "RELIANCE:NSE",
-    "price": 1226.6,
-    "chg": -4.4,
-    "pct": -0.36,
+    "price": 1223.8,
+    "chg": -7.2,
+    "pct": -0.58,
     "spark": [
      1231,
-     1226.6
+     1223.8
     ],
     "fx": false,
     "ok": true,
@@ -455,12 +456,12 @@
    {
     "name": "TCS",
     "g": "TCS:NSE",
-    "price": 2512.8,
-    "chg": -6.1,
-    "pct": -0.24,
+    "price": 2511.2,
+    "chg": -7.7,
+    "pct": -0.31,
     "spark": [
      2518.9,
-     2512.8
+     2511.2
     ],
     "fx": false,
     "ok": true,
@@ -469,12 +470,12 @@
    {
     "name": "HDFC Bank",
     "g": "HDFCBANK:NSE",
-    "price": 840.15,
-    "chg": -7.75,
-    "pct": -0.91,
+    "price": 842.65,
+    "chg": -5.25,
+    "pct": -0.62,
     "spark": [
      847.9,
-     840.15
+     842.65
     ],
     "fx": false,
     "ok": true,
@@ -483,26 +484,26 @@
    {
     "name": "Infosys",
     "g": "INFY:NSE",
-    "price": 1089.6,
-    "chg": 3.2,
-    "pct": 0.29,
+    "price": 1081.3,
+    "chg": -5.1,
+    "pct": -0.47,
     "spark": [
      1086.4,
-     1089.6
+     1081.3
     ],
     "fx": false,
     "ok": true,
-    "pe": 14.4
+    "pe": 14.3
    },
    {
     "name": "ICICI Bank",
     "g": "ICICIBANK:NSE",
-    "price": 1641,
-    "chg": 17.2,
-    "pct": 1.06,
+    "price": 1637.1,
+    "chg": 13.3,
+    "pct": 0.82,
     "spark": [
      1623.8,
-     1641
+     1637.1
     ],
     "fx": false,
     "ok": true,
@@ -511,12 +512,12 @@
    {
     "name": "SBI",
     "g": "SBIN:NSE",
-    "price": 1072.9,
-    "chg": -10.1,
-    "pct": -0.93,
+    "price": 1070.4,
+    "chg": -12.6,
+    "pct": -1.16,
     "spark": [
      1083,
-     1072.9
+     1070.4
     ],
     "fx": false,
     "ok": true,
@@ -525,40 +526,40 @@
    {
     "name": "Bharti Airtel",
     "g": "BHARTIARTL:NSE",
-    "price": 1975.1,
-    "chg": 13.1,
-    "pct": 0.67,
+    "price": 1971.1,
+    "chg": 9.1,
+    "pct": 0.46,
     "spark": [
      1962,
-     1975.1
+     1971.1
     ],
     "fx": false,
     "ok": true,
-    "pe": 38.9
+    "pe": 38.8
    },
    {
     "name": "L&T",
     "g": "LT:NSE",
-    "price": 4186.4,
-    "chg": -13.6,
-    "pct": -0.32,
+    "price": 4208.5,
+    "chg": 8.5,
+    "pct": 0.2,
     "spark": [
      4200,
-     4186.4
+     4208.5
     ],
     "fx": false,
     "ok": true,
-    "pe": 32.3
+    "pe": 32.4
    },
    {
     "name": "Tata Motors",
     "g": "TMPV:NSE",
-    "price": 245.5,
-    "chg": -0.9,
-    "pct": -0.37,
+    "price": 245.76,
+    "chg": -0.64,
+    "pct": -0.26,
     "spark": [
      246.4,
-     245.5
+     245.76
     ],
     "fx": false,
     "ok": true
@@ -566,248 +567,248 @@
    {
     "name": "M&M",
     "g": "M%26M:NSE",
-    "price": 3473.3,
-    "chg": -7,
-    "pct": -0.2,
+    "price": 3501.2,
+    "chg": 20.9,
+    "pct": 0.6,
     "spark": [
      3480.3,
-     3473.3
+     3501.2
     ],
     "fx": false,
     "ok": true,
-    "pe": 20.1
+    "pe": 20.3
    },
    {
     "name": "Maruti Suzuki",
     "g": "MARUTI:NSE",
-    "price": 12947,
-    "chg": 69,
-    "pct": 0.54,
+    "price": 13030,
+    "chg": 152,
+    "pct": 1.18,
     "spark": [
      12878,
-     12947
+     13030
     ],
     "fx": false,
     "ok": true,
-    "pe": 30.3
+    "pe": 30.5
    },
    {
     "name": "ITC",
     "g": "ITC:NSE",
-    "price": 297.8,
-    "chg": 1.5,
-    "pct": 0.51,
+    "price": 297.1,
+    "chg": 0.8,
+    "pct": 0.27,
     "spark": [
      296.3,
-     297.8
+     297.1
     ],
     "fx": false,
     "ok": true,
-    "pe": 19.8
+    "pe": 19.7
    },
    {
     "name": "HUL",
     "g": "HINDUNILVR:NSE",
-    "price": 2110.6,
-    "chg": -11.4,
-    "pct": -0.54,
+    "price": 2113.8,
+    "chg": -8.2,
+    "pct": -0.39,
     "spark": [
      2122,
-     2110.6
+     2113.8
     ],
     "fx": false,
     "ok": true,
-    "pe": 32.9
+    "pe": 33
    },
    {
     "name": "Sun Pharma",
     "g": "SUNPHARMA:NSE",
-    "price": 2134.5,
-    "chg": -1.5,
-    "pct": -0.07,
+    "price": 2131,
+    "chg": -5,
+    "pct": -0.23,
     "spark": [
      2136,
-     2134.5
+     2131
     ],
     "fx": false,
     "ok": true,
-    "pe": 46.7
+    "pe": 46.6
    },
    {
     "name": "Bajaj Finance",
     "g": "BAJFINANCE:NSE",
-    "price": 1090.5,
-    "chg": -13.6,
-    "pct": -1.23,
+    "price": 1096.7,
+    "chg": -7.4,
+    "pct": -0.67,
     "spark": [
      1104.1,
-     1090.5
+     1096.7
     ],
     "fx": false,
     "ok": true,
-    "pe": 31.4
+    "pe": 31.5
    },
    {
     "name": "Adani Ent",
     "g": "ADANIENT:NSE",
-    "price": 2235.4,
-    "chg": -13.1,
-    "pct": -0.58,
+    "price": 2240.4,
+    "chg": -8.1,
+    "pct": -0.36,
     "spark": [
      2248.5,
-     2235.4
+     2240.4
     ],
     "fx": false,
     "ok": true,
-    "pe": 48.1
+    "pe": 48.2
    }
   ],
   "gainers": [
    {
+    "name": "Maruti Suzuki",
+    "g": "MARUTI:NSE",
+    "price": 13030,
+    "chg": 152,
+    "pct": 1.18,
+    "spark": [
+     12878,
+     13030
+    ],
+    "fx": false,
+    "ok": true,
+    "pe": 30.5
+   },
+   {
     "name": "ICICI Bank",
     "g": "ICICIBANK:NSE",
-    "price": 1641,
-    "chg": 17.2,
-    "pct": 1.06,
+    "price": 1637.1,
+    "chg": 13.3,
+    "pct": 0.82,
     "spark": [
      1623.8,
-     1641
+     1637.1
     ],
     "fx": false,
     "ok": true,
     "pe": 20.1
    },
    {
-    "name": "Bharti Airtel",
-    "g": "BHARTIARTL:NSE",
-    "price": 1975.1,
-    "chg": 13.1,
-    "pct": 0.67,
+    "name": "M&M",
+    "g": "M%26M:NSE",
+    "price": 3501.2,
+    "chg": 20.9,
+    "pct": 0.6,
     "spark": [
-     1962,
-     1975.1
+     3480.3,
+     3501.2
     ],
     "fx": false,
     "ok": true,
-    "pe": 38.9
+    "pe": 20.3
    },
    {
-    "name": "Maruti Suzuki",
-    "g": "MARUTI:NSE",
-    "price": 12947,
-    "chg": 69,
-    "pct": 0.54,
+    "name": "Bharti Airtel",
+    "g": "BHARTIARTL:NSE",
+    "price": 1971.1,
+    "chg": 9.1,
+    "pct": 0.46,
     "spark": [
-     12878,
-     12947
+     1962,
+     1971.1
     ],
     "fx": false,
     "ok": true,
-    "pe": 30.3
+    "pe": 38.8
    },
    {
     "name": "ITC",
     "g": "ITC:NSE",
-    "price": 297.8,
-    "chg": 1.5,
-    "pct": 0.51,
+    "price": 297.1,
+    "chg": 0.8,
+    "pct": 0.27,
     "spark": [
      296.3,
-     297.8
+     297.1
     ],
     "fx": false,
     "ok": true,
-    "pe": 19.8
-   },
-   {
-    "name": "Infosys",
-    "g": "INFY:NSE",
-    "price": 1089.6,
-    "chg": 3.2,
-    "pct": 0.29,
-    "spark": [
-     1086.4,
-     1089.6
-    ],
-    "fx": false,
-    "ok": true,
-    "pe": 14.4
+    "pe": 19.7
    }
   ],
   "losers": [
    {
-    "name": "Bajaj Finance",
-    "g": "BAJFINANCE:NSE",
-    "price": 1090.5,
-    "chg": -13.6,
-    "pct": -1.23,
-    "spark": [
-     1104.1,
-     1090.5
-    ],
-    "fx": false,
-    "ok": true,
-    "pe": 31.4
-   },
-   {
     "name": "SBI",
     "g": "SBIN:NSE",
-    "price": 1072.9,
-    "chg": -10.1,
-    "pct": -0.93,
+    "price": 1070.4,
+    "chg": -12.6,
+    "pct": -1.16,
     "spark": [
      1083,
-     1072.9
+     1070.4
     ],
     "fx": false,
     "ok": true,
     "pe": 10.9
    },
    {
+    "name": "Bajaj Finance",
+    "g": "BAJFINANCE:NSE",
+    "price": 1096.7,
+    "chg": -7.4,
+    "pct": -0.67,
+    "spark": [
+     1104.1,
+     1096.7
+    ],
+    "fx": false,
+    "ok": true,
+    "pe": 31.5
+   },
+   {
     "name": "HDFC Bank",
     "g": "HDFCBANK:NSE",
-    "price": 840.15,
-    "chg": -7.75,
-    "pct": -0.91,
+    "price": 842.65,
+    "chg": -5.25,
+    "pct": -0.62,
     "spark": [
      847.9,
-     840.15
+     842.65
     ],
     "fx": false,
     "ok": true,
     "pe": 16.2
    },
    {
-    "name": "Adani Ent",
-    "g": "ADANIENT:NSE",
-    "price": 2235.4,
-    "chg": -13.1,
+    "name": "Reliance",
+    "g": "RELIANCE:NSE",
+    "price": 1223.8,
+    "chg": -7.2,
     "pct": -0.58,
     "spark": [
-     2248.5,
-     2235.4
+     1231,
+     1223.8
     ],
     "fx": false,
     "ok": true,
-    "pe": 48.1
+    "pe": 20.2
    },
    {
-    "name": "HUL",
-    "g": "HINDUNILVR:NSE",
-    "price": 2110.6,
-    "chg": -11.4,
-    "pct": -0.54,
+    "name": "Infosys",
+    "g": "INFY:NSE",
+    "price": 1081.3,
+    "chg": -5.1,
+    "pct": -0.47,
     "spark": [
-     2122,
-     2110.6
+     1086.4,
+     1081.3
     ],
     "fx": false,
     "ok": true,
-    "pe": 32.9
+    "pe": 14.3
    }
   ],
   "breadth": {
-   "up": 5,
+   "up": 6,
    "total": 16
   },
   "trending": false,
@@ -874,20 +875,20 @@
    }
   ],
   "insights": [
-   "Breadth: 5/16 stocks up — broadly weak today",
-   "Top mover: ICICI Bank +1.06%",
-   "Weakest: Bajaj Finance -1.23%",
-   "Hot sector: FMCG +0.06% · Cold: Realty -0.97%",
-   "2/8 sectors green today",
-   "Nifty 50 down 0.24% — flat session",
-   "Rich valuations: Sun Pharma P/E 46.7, Adani Ent P/E 48.1",
-   "India VIX 13.48 — moderate volatility",
+   "Breadth: 6/16 stocks up — mixed today",
+   "Top mover: Maruti Suzuki +1.18%",
+   "Weakest: SBI -1.16%",
+   "Hot sector: Auto +0.27% · Cold: Energy -0.64%",
+   "3/8 sectors green today",
+   "Nifty 50 down 0.15% — flat session",
+   "Rich valuations: Sun Pharma P/E 46.6, Adani Ent P/E 48.2",
+   "India VIX 13.38 — moderate volatility",
    "Global cues: Nikkei 225 +0.5%, Nasdaq -0.96%"
   ],
   "context": [
-   "Broad selling today — most large-caps fell. Down days are exactly when disciplined SIP investors keep buying units cheaper.",
-   "Money rotated into FMCG and out of Realty. Sector leadership shifts often — chasing last month's hottest sector is a classic beginner trap.",
-   "India VIX is low (13.48) — calm, low expected volatility. Calm markets breed complacency; a good time to check your asset allocation, not to chase risk."
+   "A mixed, stock-specific day with no clear index direction — the kind of day where individual names matter more than the headline number.",
+   "Money rotated into Auto and out of Energy. Sector leadership shifts often — chasing last month's hottest sector is a classic beginner trap.",
+   "India VIX is low (13.38) — calm, low expected volatility. Calm markets breed complacency; a good time to check your asset allocation, not to chase risk."
   ]
  },
  "news": [
@@ -935,10 +936,10 @@
   },
   {
    "tag": "AI",
-   "title": "How Artificial Intelligence Changes the Work of Software Engineers",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5",
-   "src": "infoq.com",
-   "at": "31 Dec, 17:23"
+   "title": "Claude privacy lapses: Anthropic promises data safeguards, vendor audits",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSUhZOWpuQmR2ZENjMndEVldJSm9fdmZLWWE3aUQzbkJVVzNUUklWTWw0cjNPMm5zVmZNMGFRd1JwaGY3VnhtRVA2Vms0VlFxRTU0dEJrZjJzT1NaazlsSHFKTWtZWTBlRzFVc1daTGlGRlNWWGpXa3BrSmR2X0lCbDVjRWZ1N2pnM21Ib0M0N0hYYlJFQVBLemFOeG9RVTI0NElPcXJKRXNMUGpvbXp6VHNLczNxUllBWGZSYjh0SUlCekN3QzB1YWdyVm1UZTFydXo3T1pwUERicDJpY1R4TG1ISFYtV1ZXZkFRYTVfQmvSAfYBQVVfeXFMTU03bnRoc0FUblc5Qm1XUVNfbVlCX2IyQmdjTm5SYk1vd2FUOW5KN0daSXdDbWhxa0ZNM1dCUjZPSm5ycGIxUUIyS1dBY2c0NWQ4dVhpbUYwNDRFdTdKR3VfRW9nY1Y2TUZsVkhzX0NJd3F2b2VabTl6TkNNMkU2c3B5T3hBc3NmNVg0ZFBIMHN2c0dOeV9kT2k2RGE0cmx0WFExNmtWMFV3V1FiZkRvdlNhTHkyRUt4NkpjckhibzV5c0JxUE5qdnpWYmpJUTcxTWJ3WWd1c3VLUjEwQ1E3TUZwVHRab0dPTE1uN1NMYmRnQ0lLZU5R?oc=5",
+   "src": "Business Standard",
+   "at": "1 Jan, 11:28"
   },
   {
    "tag": "Economy",
@@ -956,10 +957,10 @@
   },
   {
    "tag": "Jobs",
-   "title": "1.65 Lakh Lose Jobs In Mass Layoffs In 2026: Amazon, Oracle Led Global Cuts; Flipkart, Swiggy Among Indian Names",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcWg1bnEwSHY3aDFENDJXRy1jbWNJYThva2V6WWlDNGlNa2k3S1d5dnVWMWNOaTFkcjlpX1VjLXB3clkxSkJVcmVSVERvcFJPV2FwOUhkUFhrU1k5NHJYT1JtcVltcGZFejhkX2EzWU13cEM2T0FUVVlENkx4RE4zeUJKbXBFYWt6bmdldzk3T3FFUWVqZWd5UjBpWUFadUtodG5rM3hkZmhJaXF5V0ZaR1VIY1FmaUxTQUhyeU1zdlU3SDZXSzZSSlB2VkUxQmUxSmhSR0VHOG5VQ2szZFZiekw0WjlwUnZsZEh4YVRySGzSAfgBQVVfeXFMUE9vZ28ydmQ1WWI4ak50T2ZkVEtYNGlrc1h1M1VNS2U1U0JNcXZrRFVwSVd5RWpaN3hVUVdLeklkTXZ2clZoR01PQllKdnhjZFQyTmk0YlQ3cm9CYmwxSmRaaU9DMGcyQUhwam80Y21Wc1MtM3pMTG5NTlhxWmtQZ3FTRnQ3eENYNmNYdjZlcmZkSFJUbHNDNzRGR3lMNHA2RGJINmVEMm5UX1JLemwyN0FFUHVqVjMwWGxNX2dkVUtQZUE4bWdQZC1lNTVxY1lVdjc1dmYyNlRQbm9qX2JZd01IX3F4eS1mZnZSaUV0T3VPdURoSmFwOVg?oc=5",
-   "src": "NDTV Profit",
-   "at": "31 Dec, 19:21"
+   "title": "India Inc shifts gears on workforce planning as 2027 begins",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTFAwZW1UT0ZtMWNES1Q1YVlMT25PVDVIUEZoMVpqTXF6OFlZTmJLQnQ2QlcxLWxXSHRISUtVQ0tZRFdOQ05YanNBVDlLYTNWVlZDOXRiU2JuVlV6XzJnUDhoVWFKc191MHBkMnF5OFFhdGtOczV0Wk1tbEZ4QnhodEtkcFNZaFdINF9Wd09CdGZCdGdmazBhNHhMeE1wcWo0aWZuYmF4amV5WFNXZWowQmY2ODBwOTNLQzNHNGhmS1hHSnFj0gHKAUFVX3lxTE1hT3M1VWE2eWJyN2tzc3FqbF8yRzE3S3Z1U2xqdkdfalpNSEFBV2djVmpILUQwR1pCVVgyMmhiWElaTUFSSFc5YmxJbDZMRHlTZ1RtRl9hdmd6V18tdl9VX0ItdzdNSHBQc2VUT2ZtRVRQdHNMQlpvZUpYUEl0R3F4b0YtcTE4cHA4amVoOW9MSlhSZWd5TzRlWUQ2Zkx6WHV3amZBSUJBRUlrajhmc0Y5UDBvWEFyaHdqcW9ZTk9tbHRuY29vRHhCbmc?oc=5",
+   "src": "ETHRWorld",
+   "at": "1 Jan, 11:07"
   },
   {
    "tag": "Crime",
@@ -967,13 +968,6 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56alZHYllKd3dZQ2VRX25iNUxxcTlaUkdIODBvZ2NFVVZRWkdLZHNMS2E0M2JyOUhKdGhJOTVwUHZsbDdLS3pxM2RXSzZvdzNyQWRsOHd5QVRZLWZ2WGZoZnY1czE1WXRTc1ZzcFZzVEdBQk5f?oc=5",
    "src": "PressReader",
    "at": "1 Jan, 05:31"
-  },
-  {
-   "tag": "World",
-   "title": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEM1d0hXaXk3b2FsLVR0UUN3c00zNXpCWTlWN1hmeHIyQlhwSkpKSW40NFVtblB1em40SWdMZzNRMEJoU1Vtb25OcGQ0cWpXdnZVWHJCQkhKdzJDMklGNkdhY2FLcnNkN25raGtXOXNodEZoSWphcnpMeVlQRm5NdG55QUlCNGZMWWhNSW5ycVd5bXFDSk15bGozcFVXU0l3dG1ZaA?oc=5",
-   "src": "NDTV",
-   "at": "1 Jan, 07:47"
   },
   {
    "tag": "For You",
@@ -1041,6 +1035,12 @@
      "at": "1 Jan, 06:50"
     },
     {
+     "title": "Stock market today: Sensex falls 400 points, Nifty down 0.43% on first trading day of 2027 | Business News",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTXZYdWRfM2xyMXBQdWc3eHd6dWNUWjZkRngwUEp1YlZQTXRZYXFxaFlGdFNjOVU3RjFYcVVSQTdzdTJ5NzFPaTJ5TG1uY0YxRUxvbUF6UVNiWE9VeGtWNXMyMmpaNHdRQThnLXVoX1h3ZkJpWm1xbHNoYUotQlpvZ3o3NW8xRk1OQVhwc1ZhalI1OTJjWUdOWDFrdUxtZEZGVVZsSHlGR0FEVDRjUGRyUTFJaXNzSWp0aXFwRk8xemY0Rzl6cHg2bnBZbGJSYU1PZ1d6SlI3U1g?oc=5",
+     "src": "The Indian Express",
+     "at": "1 Jan, 09:25"
+    },
+    {
      "title": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct",
      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORnNISzl2MlpsUVRZMi1NZ1FHR1ZNNUtXUVBYQzRqRlZaWF9yWWJiQnphOF93WXh2Y0JISDRHcXhxR3l5cFpkVFprdkxmOU9jSENBUTJ4ZkFKWUtVX1hORnUyTEotVUZIRmc5US1TaThwQVFMalpnSWt2QWU5VGg1ZWZ6ZVFnZzU1SWJha2YxWW9NQnFLS0VqbHkwZTFrUllZX21sbkk3TGdNV19SOGhMOEFzYjJwUGhGc3E1Ymw2Vl90Uk1zelZpT0RvaXloanBZQURQbzlfek5wbUlrWWlVQnFiNU02ZlQ1YUt2cjBYWHhIMzFKZEVqWHdTTmU4Um1YQmdWZkROdDg5VWdQUXfSAZMCQVVfeXFMT2NIZ3BDTTI0a0xaS2hlS05ocnNUdDlaRWZvTHNLdlhWWmVKX2tHdk5vdkd6VjQ0c0NFbXdTZEFGU0gycnNFLXp2cV9RYWNyV1lHS2pOb2VGcDloTFJ1aXdUUGhMUllQcWp2OWFoTXZ4ZlFJSl9oakNDdnNXUUpuU1doZFRZc2hmNVQwU3RLcG56Um9MOWpQa1hTbDhtcnBuVnZJdnRsSFBUeE1yNk1PaTB2X1RURE9EQmZEa2VWM1lFNHFYUHM1eFhJdlNNWXZTVG1lb1ZHSE5jOGRyVGc5RnU3eGZYdXZycWFXSW1TTFRlU2tCYjE2RHpPRVN2RUFlTnphTk1BNG43Mm5IaEt1c2FtUTA?oc=5",
      "src": "Livemint",
@@ -1057,12 +1057,6 @@
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeTlNMzlsM2dMOUNvYTlxQXRjenVuTGNNUklHQU5kVVhVUl9xSTFFNFhBcTdFd0VCZVRIaDZnY1RCa3diRGhaemV5OHpJYkY2aTdENG91WmcwRWJJd2dXbDdEb2dvS0RIRjZnejIyMzdqQ1BJZlNPTGo4MkpxWXFVa0hVOEo5LVBwODdIcXc4SzFhRGhFWE5XeUlTc2FvMVZlbFUxRDd3OTRyQUozUy05NzBraHgyMlVMejlIaHQ1Q1Jhd09lcEtIeHhUYUJ3Y0ZISG9xbzB5enRRamhmc29Jc3JR?oc=5",
      "src": "Kotak Neo",
      "at": "1 Jan, 08:07"
-    },
-    {
-     "title": "BSE, RBL: Motilal Oswal Wealth Management shares 6 fundamental stock ideas",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNHNGQWY4eUdtdUVjc3JGNFM3UWcyQzZyTHhrTHJSUDdILURhOFQ4dWJ1TThpTUo4UTJfM05peFI4bUF0NXg5QThWQzNhU2YyVGZuN1dBd0RPSjd2TTh5RDV5N2ZiT3VzZWx0WDdzdnlOcGtOa0dIbHA5MDMyRENubGtvZ0s3V055c2dQWjNLYjRQTG9ObnVYOS1JbU52dlRIb1R6WXU5MGVWLTZjdUZYaHFVZjFVVlcwYkJuTkFESUJ4bkZoWC0tdUVlUlFXTnRPaEhmak1tcm5fWjRrRVR5Um1rNHlyUdIB6wFBVV95cUxNUFkzci10Skh1TGhCNEZDcmhaaXJsSGtsZTNyM2l5LUZUQWJCZDdZVDVSdW5KRUx1YjhFREk1RUk5cFptUGNFSFA0d0NIR3c2QUVZVU9mTGdXeS1VeGZHTnd4aVpHOVYtOVZVb1loSUl2WjlobEpibTFjLV9uOU1EZzdaQ2JkcWdMSmVsakJCWFVSenhSLVdEeTdleUJpUXZyTmVLdHlKVFpRSnNvSkQ1ai0tbDJxYXpBejcwMGxoQ09yRlIzNVVXSmxQYmswQnVqV1M4Smh3dkNaSmhtcXJOaG9sR245a1ZER0Nv?oc=5",
-     "src": "Business Standard",
-     "at": "1 Jan, 07:50"
     }
    ]
   },
@@ -1082,16 +1076,10 @@
      "at": "31 Dec, 01:38"
     },
     {
-     "title": "'I was so fearful of losing the dressing room': Ben Stokes makes stunning Bazball admission",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNEM1NzBNeWlOTGpqNEFHTGk4dklKY0N0b1lQZWp4bXRCb0FvNEtrU2hyTVFxVEFmX05GeWVPT0ltU0lIaU95Z0trNGlMaEZlcEFvdkNSaWwzbmR2anVyX2dFQWhNYVljc00zSElYNlJ2eXV2c1FfMEdoZXpXS3ZoTTMzb0RlVFo1bWNCRTVjM2tRdXBXcjVqaFNmUDlwUml2Tjl5a09Gcm9QbThORDFWem5Lbk0xLVVNb2lLREFUV2FJRmd4LWFMT0tJUG56QzBSaWJBXzEzTFlXUDBHWDhlNGRuaXdvLVIwc0FXSGFvX0gxTDc3bmRlaDAyb0Nremc?oc=5",
-     "src": "The Times of India",
-     "at": "1 Jan, 09:06"
-    },
-    {
-     "title": "Rain ruins grandstand finish to third Test as MCG draw sets up decider in Sydney",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNazZoTXFJakVEUnAwUnlIeF92ajJYcDhQdmRSbWVuTi1rRUV1Si1RQ3BEbmRaWkFiUXJJNlI5a3RsS29FUVM1RWdGdlh5blR6SUJVOTBiYTlXNzRHaXhSanNtRnZrLVQ5NXB3b3Q2QXg4dzJrVXdXeFlDMXIyX0FQT0kxSjZwLUVWQ1ZxOWpveDZ5cFRvUy1VYmxjaTl6LTllclNr?oc=5",
-     "src": "The Guardian",
-     "at": "30 Dec, 20:05"
+     "title": "'You are close but also far away;': Rain denies New Zealand famous MCG win",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZlN2UEhvLURUYW5UZ0s2S09fckdncHRiMEQ2alJBUDc5dGxWSnNkaWM0Qlc2YWUxcEk0cEV6VnpUN1VZVUhmZUp2U2NYWGcta0pKTlg1UGw0ejRhUGdCNUJkS241RTNPd202YXpCVFlKcm01RWNYZ2NZb2ZUcHVNY3BIdTVnVFNOS0otTVB1Y0o1aXdOaDMxdGVqa2dNU1drSTNueHBGQkZFSjZxMGFjT0hKd3lsaHVZTjNEeTNMaWFPR2pLOHF1Q2EwcTh3Q3lVbUVxdFFFUi0wYzcydEJ2T3ZCWEQwWXhCTWl0RNIB7wFBVV95cUxOQkQtanp3b2lFZHlQUC00RlM3UElpWHE0SlZHTEQybmNMQ3d3SjgyTzJVeDlZMFhPWGR6alNzZW9IV3BRYUJHODY3VzYwUWJhU3lrZ25vRzl5My1nYlV6MEhJMkJuaHI4MkdDMk01YVdfY0ZnWndGM2hXRW9QcXZzUzdPZ1RXTFk0TjdLamdBbHVrMy1uUG9hUE1iVnAxTFE4QVVUWXhZTFZVenBPakZaWjZIVzNPR1B3V0dKMTVveVl1bm9MUk95Q1FzTzRVY0FaWWJERDV3SDQwT2hiQ0U2YmVLZS1SVlkyMWRmRFZZUQ?oc=5",
+     "src": "Rediff.com",
+     "at": "30 Dec, 14:56"
     },
     {
      "title": "Indian sport in 2027: From cricket World Cup to Neeraj Chopra’s comeback, what to watch",
@@ -1104,6 +1092,12 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXRSakRRMnVYZzVhSlRfV1NiZlR3ZzBqaG1zMkh5SmwzN0RlREFxQjZmVHFWYVJ1N2NQOHJaNmFrZXZGY21SV2o4QXQxNlhyaGpMalpLUVlUUjJGX1d1VlhoSE5pNnVHWnZfV3RUZzBacUdFOWZTUlZ0RDNoVWYtdk5GMjQ5dzJrLUhHUnhIdFlyOFJxQVFiMWtWeFllZXhNdTdNZ3pjRFRhaE5DOV83VjVCVklCQk9pM0tEbXQwaHNKWG5MclpWZQ?oc=5",
      "src": "Open Magazine",
      "at": "31 Dec, 14:44"
+    },
+    {
+     "title": "‘Someone else took the pressure because of him’: Ashwin's explosive criticism of Rishabh Pant",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdXdjSzNST2JkRDdNM3FHQW0tMDhYLUlCVE9oM3JZaHROaTRfUTBIeHNnQm5fQVFubzFnWkZpd1ZrTlZXRHpSSFJoT3Vvc1FmTHBrTW9VVldyUDZfZTEwWmNxNWsxeFgyaW52bW1DMlR0SjlWMEE2XzhxUFZJNnBBNFBXYkV0eTU4TDhWVXdWQS1XdElVeTFTUERTMVQ5Rl9ickxtYnVCbkx2YVdBR29qLXZBSHBIM2dsaXZzTGQ0eTR6U252ekxDWklTQ1czc3NfekR4TzlyLUl4VTR0UzFKWWJBQl9na2psbGdQbGtsS2VNXzRJVzNHc1NXaHJhbloxRTFmUFV1ZTNxUmlBcGpV?oc=5",
+     "src": "The Times of India",
+     "at": "31 Dec, 11:55"
     }
    ]
   },
@@ -1158,6 +1152,12 @@
      "at": "1 Jan, 06:00"
     },
     {
+     "title": "Claude privacy lapses: Anthropic promises data safeguards, vendor audits",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSUhZOWpuQmR2ZENjMndEVldJSm9fdmZLWWE3aUQzbkJVVzNUUklWTWw0cjNPMm5zVmZNMGFRd1JwaGY3VnhtRVA2Vms0VlFxRTU0dEJrZjJzT1NaazlsSHFKTWtZWTBlRzFVc1daTGlGRlNWWGpXa3BrSmR2X0lCbDVjRWZ1N2pnM21Ib0M0N0hYYlJFQVBLemFOeG9RVTI0NElPcXJKRXNMUGpvbXp6VHNLczNxUllBWGZSYjh0SUlCekN3QzB1YWdyVm1UZTFydXo3T1pwUERicDJpY1R4TG1ISFYtV1ZXZkFRYTVfQmvSAfYBQVVfeXFMTU03bnRoc0FUblc5Qm1XUVNfbVlCX2IyQmdjTm5SYk1vd2FUOW5KN0daSXdDbWhxa0ZNM1dCUjZPSm5ycGIxUUIyS1dBY2c0NWQ4dVhpbUYwNDRFdTdKR3VfRW9nY1Y2TUZsVkhzX0NJd3F2b2VabTl6TkNNMkU2c3B5T3hBc3NmNVg0ZFBIMHN2c0dOeV9kT2k2RGE0cmx0WFExNmtWMFV3V1FiZkRvdlNhTHkyRUt4NkpjckhibzV5c0JxUE5qdnpWYmpJUTcxTWJ3WWd1c3VLUjEwQ1E3TUZwVHRab0dPTE1uN1NMYmRnQ0lLZU5R?oc=5",
+     "src": "Business Standard",
+     "at": "1 Jan, 11:28"
+    },
+    {
      "title": "How Artificial Intelligence Changes the Work of Software Engineers",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5",
      "src": "infoq.com",
@@ -1180,12 +1180,6 @@
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1JuY0RLMGo0MkVhcWFhaFVhckRCOVdHNmtaeEI5YWREQlBSakk4RFFfaHVwMEZ4LXZEaE9VbEJKelhIbGhQNm9CNzBQMGpyTkZIVUtMckFEeGEzU1JSWlFZQVphcVMwTHVsS3d6clhndWlTZDRVSzI2RW5uMHktYUxfMm1Mbi1ESWRNUUN4Q25sM1FDU05PWFN1VTRTdEJQM1pWTWVyOA?oc=5",
      "src": "Computer Weekly",
      "at": "31 Dec, 22:01"
-    },
-    {
-     "title": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUk5MT2lKUXdMNXpDTHFZNHZwcTVSclhLcHNQaVRUdkpyME1WQlA4cWp5aXNRWnNLYTVxa1RDSVNrbWNaUHlDcGFIbm1JUjlsYWRYTUltZ2JLeFNJN1IxLTc5ZWZoVnpNTnBtUkZSbVhzbFNULW11N0tKT0U0a3J6RVgtQms0ZFFsd0cyTnc1Mm9IVEQ0SW94WEpmY0ppZkk?oc=5",
-     "src": "Nasdaq",
-     "at": "31 Dec, 22:35"
     }
    ]
   },
@@ -1258,22 +1252,28 @@
      "at": "31 Dec, 20:11"
     },
     {
+     "title": "Is commercialisation the real agenda behind 'notified railway' policy?",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkxnZU9ySVpYZmdJVXV5RkV1c1dFVF9GTlRETUxvRHdwZE9OVDM0dGZ2cldac0NXRnN2a2VWek8yMVFMOWlKVmlYd3JJOFVickwtbmN4SHBvYmZfT0l6Z196T2UxOGlnU0VUcGIzQTl0OHA1dGFCMUtNRjRONF9XTGo4aTNQNVlRemRGbk5VQ2dpNHNFLXc2dXZGUjg3QkM4LXoycUlEVHJMWG1NSEHSAbMBQVVfeXFMTjR4TjRBN3JxWDRVQWxqNFc3U1RoS3ViZEtqOFVTOGh6S0RZd1pib3NnRXZ6aC1kVWt5cnQ2c3VLbWY1OXdmbk1JMzNXVW05eWhTM1F0V1M4ZmhrajRWNm5peTVOcGFYeHM1MzBfN1FtMHpGYmxuRUhDUDlHTU5QbjFsNGYzRk1TOXN0aTVQODg3T3dfNTdFU0MwTTdXNkhQVVl3dGZ1OXVRek1TTXU5SUJsWkU?oc=5",
+     "src": "Madhyamam",
+     "at": "1 Jan, 11:33"
+    },
+    {
      "title": "Nearly three-fourths of posts vacant at Prasar Bharati, government tells Parliament",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOWRHakgxWmxIdkVuOUc2dUotVDNrUV9XTFZmandGRUV1R1B6dXF3dWxVUVRGdEhtNVctNkR2Z3lWYUN0NmY5NG1USWM4bm9jeG5VdXV5UWtNR1FSeGdFOWt6bkNlUUNyR2tPZ29DM09FM0R4ZXFaQmFSMlpNazY1aVZUQ29zYTZXQ1FGYVdXcnJjWlB3VV85SEdaN0RTZ1pqTktPLUhPTTZjLXVZMWhNTmloYnBzaWM2WlNLV3FidklCdUE?oc=5",
      "src": "Deccan Herald",
      "at": "31 Dec, 20:27"
-    },
-    {
-     "title": "India to update threatened species list, revise national inventory of invasive species, parliament told | India News",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdk5jU3lLLWhsbGtITG13R0NHMkkweWJfNkpzQUdkWlBaeWlhaDU1ajJ1YWllU0c5UmFKUDcxRFVyclAtaGd1NHlsbk5rZW81NHdqZTRFZlBaTG55MjI2TWdQVFNYVXVabnl6cm1URjFwazlnaEp4Z1Z0dE5kUk0xOHZVSFB3SndVZ21KdGdhWGktZTU4N3FFRmtlaEFhcWNFYjRjcE9vS19LalNZdkEyT3NMdWRjS0N3NDJaaF9Kc2VGb2hIelpiZGNkeXE5REphLTZlalVJVHZLMDgtaG9iaTRLczc4Nl81MTVXVzA5OHR3SUhoSHFV0gH8AUFVX3lxTE9mQjhmVG93U1M1RlFvRV9DN1JjbkpUT04teFlaU1dHNm5jVUJ5WGJ2cHVpTmc5QjBLbklnTzZBbkUzNmRjeERqTk5JNXphbTVTeFVvR3pOTnd0R3VEejlOTWZLSlJKbjB1YUZ0cEZCY25yQUNtM2JzZ0N2aWY4ZXVPZUtzNGdDcXZ2WGVvYnVvY0ZXUjN3aFpyMkcweks2clZFcy1PZldNaTdENmt6NnExbXFrOXVLcFQ4RUFIZG50TzdsNUJKOThVSTAzMS05OGhjYTV5dXhoeVVLcWRSZ1JBb21leDFVcEZwc05aOUJkTzRuNFBRS0YxbWdneQ?oc=5",
-     "src": "Hindustan Times",
-     "at": "1 Jan, 07:31"
     }
    ]
   },
   {
    "tag": "Jobs",
    "items": [
+    {
+     "title": "India Inc shifts gears on workforce planning as 2027 begins",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTFAwZW1UT0ZtMWNES1Q1YVlMT25PVDVIUEZoMVpqTXF6OFlZTmJLQnQ2QlcxLWxXSHRISUtVQ0tZRFdOQ05YanNBVDlLYTNWVlZDOXRiU2JuVlV6XzJnUDhoVWFKc191MHBkMnF5OFFhdGtOczV0Wk1tbEZ4QnhodEtkcFNZaFdINF9Wd09CdGZCdGdmazBhNHhMeE1wcWo0aWZuYmF4amV5WFNXZWowQmY2ODBwOTNLQzNHNGhmS1hHSnFj0gHKAUFVX3lxTE1hT3M1VWE2eWJyN2tzc3FqbF8yRzE3S3Z1U2xqdkdfalpNSEFBV2djVmpILUQwR1pCVVgyMmhiWElaTUFSSFc5YmxJbDZMRHlTZ1RtRl9hdmd6V18tdl9VX0ItdzdNSHBQc2VUT2ZtRVRQdHNMQlpvZUpYUEl0R3F4b0YtcTE4cHA4amVoOW9MSlhSZWd5TzRlWUQ2Zkx6WHV3amZBSUJBRUlrajhmc0Y5UDBvWEFyaHdqcW9ZTk9tbHRuY29vRHhCbmc?oc=5",
+     "src": "ETHRWorld",
+     "at": "1 Jan, 11:07"
+    },
     {
      "title": "1.65 Lakh Lose Jobs In Mass Layoffs In 2026: Amazon, Oracle Led Global Cuts; Flipkart, Swiggy Among Indian Names",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcWg1bnEwSHY3aDFENDJXRy1jbWNJYThva2V6WWlDNGlNa2k3S1d5dnVWMWNOaTFkcjlpX1VjLXB3clkxSkJVcmVSVERvcFJPV2FwOUhkUFhrU1k5NHJYT1JtcVltcGZFejhkX2EzWU13cEM2T0FUVVlENkx4RE4zeUJKbXBFYWt6bmdldzk3T3FFUWVqZWd5UjBpWUFadUtodG5rM3hkZmhJaXF5V0ZaR1VIY1FmaUxTQUhyeU1zdlU3SDZXSzZSSlB2VkUxQmUxSmhSR0VHOG5VQ2szZFZiekw0WjlwUnZsZEh4YVRySGzSAfgBQVVfeXFMUE9vZ28ydmQ1WWI4ak50T2ZkVEtYNGlrc1h1M1VNS2U1U0JNcXZrRFVwSVd5RWpaN3hVUVdLeklkTXZ2clZoR01PQllKdnhjZFQyTmk0YlQ3cm9CYmwxSmRaaU9DMGcyQUhwam80Y21Wc1MtM3pMTG5NTlhxWmtQZ3FTRnQ3eENYNmNYdjZlcmZkSFJUbHNDNzRGR3lMNHA2RGJINmVEMm5UX1JLemwyN0FFUHVqVjMwWGxNX2dkVUtQZUE4bWdQZC1lNTVxY1lVdjc1dmYyNlRQbm9qX2JZd01IX3F4eS1mZnZSaUV0T3VPdURoSmFwOVg?oc=5",
@@ -1303,12 +1303,6 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGlsUzFmNVBFZWtsOXFmdjVQVGZUYzd0SUdjcmFKd3dtTW5rdnpJVWo5SFhqVnB4QXdXNW5VdS1VdmFyTGdfNXZSblh0X25wZ1pIQWZfRFBnNERWMVpHRTdUU2I0bVV2WS1MNEtqVnNuakRva3ZPeEMzaF9qY0FMb3g4bThWaEx1RWZWZHVzVUZHZVA2Q3I5ZUNMZDZMTXhrN1JfNA?oc=5",
      "src": "TechBullion",
      "at": "1 Jan, 10:00"
-    },
-    {
-     "title": "Tech industry sheds 2.27 lakh jobs in 2026 as Oracle, Amazon, Meta cut staff",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWtiMktYSkkzUmtUTW1qRVhZWHdIcUpxazhESHZDczlVYmNsakgzQzdiZDRqbEMzV3VCYkdBenIzU0VSLU9wSHZickhJYjM2NS1iTWlIQ3JXclA2YzRZVkVoWFZZRkhYcVNhbnk2VU5UeE90SVRKOFJyem9aTkhGXzIzT0lqbEZaOWlEZ2RDOGxzNEFEUHdCWGVJbU9sQXZkVk5sT1FLOHVtZGUzMkhMU1hhVQ?oc=5",
-     "src": "Communications Today",
-     "at": "31 Dec, 12:52"
     }
    ]
   },
@@ -1340,57 +1334,16 @@
      "at": "1 Jan, 11:02"
     },
     {
+     "title": "UP man allegedly murders son to gain public sympathy and escape debt",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQmxIOUg5aHEzX2JZdE9RSmdSc0JQZ1kxd3I3UTAtUTlTWTdubTVkME1rT0xRYXhhUUxiM2hPdVJhWmNyWTJwT1NmUjNJVGZzSnVJYUxyaHNrMEhiWGs1N0I5Zk5FaTJGTVZiVVlMVFl6Z3VQb0RGOXc5VTY5V1BsVG1uWWM0bVR0aVhPZWhzQUpQR1FfakRsYWl6WmNxQVRYTEZxXzQ1SU0xdDRmQkpqOTE2djdiTklESWwyeDVPQlZqbHIwM0NtSTJSNnVtYTjSAdwBQVVfeXFMUHhQLUF6ZmczaUxXSXFIS0tUSXhMWHJ4YVJLeHU3Y0o1Sm9hSjI3dWoxaGE5OGRjV2YtbUVxQnd0OFFNU0hjZHRZNF9sdy1XWkVHamk1YnI0cmE1b0NFNV9oM25mUUFVWVJ1YVJ6ZVZpeDVhNXpZV0F3dHMwLWFiZFYxTkhVWXlobVJDU25EdXNLVTZpMnBpYU84V0luM2cxd0p3UVhQXzNNWjhFNTVHZzFuVUtrdU5xR0lrUGJwcTJUVlBzaFNOeF9yTkxKaklZWTUyMU1PWU1JYUxSbw?oc=5",
+     "src": "The New Indian Express",
+     "at": "1 Jan, 11:19"
+    },
+    {
      "title": "Goa Cardinal condemns shooting of priest in drug rehabilitation ministry",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRVlVNDJxU3dHZ2NaV2l2cDExdFhnWXhoal9OYzYxYThiOVVBU2xFaVdabV9ibnpmNnBrYW1Gc3dVSHJzV3d0NHlqTDNvUkNGelhFcHhENkNwVnIxMWVDbzFpU3llNTEtck9zcHkzcnFWNWE1bkg0aUhsNzE1VmxGdmJZQXN3VWYtSnNpc2h6STlaV3lacjZoN2paeG56dGllbkhtNXA0M3d2dw?oc=5",
      "src": "Matters India",
      "at": "31 Dec, 23:10"
-    },
-    {
-     "title": "NIA registers record 92 cases in 2026 with 90% conviction rate",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU1U5ZWYwUDRtTU16MlVMb1hfbVpUTTVRRE8xLTVQR0I5bVdDU1R0bHVOSDFtZDlNcWY4clZMS245VUNYVE1JR1cwTnRMYmdPaUpvYWx2ZThjalM4TFBUYjd2a2E4ZHpLbmRhenF5T000ZWgydVdQRy0zN2F5eE1iNnpNeFFSbk5iaFk1Y2I2eE45cEY0aTdLaElZZmlHU2xqWnhtenZB0gGrAUFVX3lxTE92cnBGbkZCX1JFTkk3YVlveXZPN3FMUzBGcFFrNmdKZHdnZFBVZHNlODFjbzlVa0t5WXhJeFhDOVZTc0VsSG5INzJCd0FqQ0ZUVGJaR0VvX1B2MEdjaVRPZW42WjFTSHVTYTl6Y0NybVYtbjJmLWY4bTZXajE0LXdFdnp4bnViQTBSTFVSLTJiZTZJUHdvR2E3bkVJUGJjM2FFLXBLallnajhsNA?oc=5",
-     "src": "Mathrubhumi English",
-     "at": "31 Dec, 21:24"
-    }
-   ]
-  },
-  {
-   "tag": "World",
-   "items": [
-    {
-     "title": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEM1d0hXaXk3b2FsLVR0UUN3c00zNXpCWTlWN1hmeHIyQlhwSkpKSW40NFVtblB1em40SWdMZzNRMEJoU1Vtb25OcGQ0cWpXdnZVWHJCQkhKdzJDMklGNkdhY2FLcnNkN25raGtXOXNodEZoSWphcnpMeVlQRm5NdG55QUlCNGZMWWhNSW5ycVd5bXFDSk15bGozcFVXU0l3dG1ZaA?oc=5",
-     "src": "NDTV",
-     "at": "1 Jan, 07:47"
-    },
-    {
-     "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2wxbTJHX1ZSbGd2OXJJd3RtMmZocjloWVZLRHhPd21GMG5BVHpRQmxVTUtxeHZBR1U3c01ZZEp4cjZlNlVxcGFVOThvWDVtSVhKMEpNVVRIb2xUOWEtZ0ozZFE0VDduWjRmcW9LeUlodWhmWFc1XzNVQ3pIZFVDLUhidFNnUG9rSS0wbW9BclNHWEFQdWRjWlFia1R5amx3OF9DVDdfbmFJZmMwdHfSAbMBQVVfeXFMUDN0U29PSWFnOVFBWlNpSU1ZaW5KN0ZkVXBabzlENmVWY1N5c2ZOT3BxX2RVRU8ya2t1a3FuT0JJbHVrb2l4aEZQZ29Nd29aMF9wUGZEWThkdkRhU0xfcDlTY3dadVlNdVJadEpMSDd1NGtlVXEzdjFPWnptV1BzUlRmOFE3QU1TemtxRVQwVHBFTFpwMlNxQURIV1p5WGg0aVp6N3dQaHlNbDVBMmhScDI1d00?oc=5",
-     "src": "Al Jazeera",
-     "at": "1 Jan, 05:29"
-    },
-    {
-     "title": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlNtYTE3SG9Cdk5Bd1otRUlyRTkyUWdPS3BoNzl1cm5VX0V2bzFrVVJxRVU3c1VXRUxQZTJleW9udlN3MzRQYm9BZ0tPR1dDY05JWGFlTzNaaWQ1VjNRbmxucmRzRk5UbUFZZTV1RFZrNC1BbHJyeFNfSEdsTGRNbmxIblpVaFkycWV0OU4yT2R6NUxScWw5ZkQ0bGZROUllTG9rTzJlZHVQRjRsSmMwbWFnNHp3SmJGTS1EONIBwwFBVV95cUxOeUN6LU9Yb2xabWhSU0ZvRU0wRGFSN0VtYUthbkYyY2pSa1pOSFVHT3d4UHpJZ0RpOHpER3JtSkx5TTRVM3hDemRkcVVBRlpaTDZDbHpGa05lU2EwQ3Q0SXRGdkNxVDdwdVFucUUwUDF2RjRpUEJ0VEJnazJlaFY3Ul9tZE9FWVlUeUVGVXFHbVJmZ0JJWXI3Qm5BRFoyR0J3Z0lGM0pmemFHQ1RIY3lKMUNqOXNSY0E4dEQ1a3J2bUtwcFU?oc=5",
-     "src": "The Hindu",
-     "at": "31 Dec, 19:02"
-    },
-    {
-     "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaklsTHZmblBmcG00Q0lEYUxzd1UxOVdENE1UOUlpWUpRdzFVTVJfUFF5NEQ1aG10NkprdExjNmtOdl9KdnJCdGVMQjFRVDd3MXFBYkJNOTBfai1EeFhVa3Y0cFdhUHRBRlZYV0hMRDVXQ080T1pod2tMeV94aUNEQjlPT1BzNExYM3ZwckM0b0I5cTjSAZMBQVVfeXFMTmNoQjl4ZWFMTjlpSk1uSFNqU2xMWnB4MTlWR3dhQ0t2bV9wVjItZXJ3d1RoSV9uLVppTVcybVNmVUl3X01ZemxHZklPZjhRbFBBaTBLRm5PUDhtVTNRYVlEMm12RC03NDNZNzM2LUllV3lCTTIwYWs3WWo0SFk0amRnc1ljcXJReXRoMUVXM1BIdVA4?oc=5",
-     "src": "DW.com",
-     "at": "1 Jan, 06:21"
-    },
-    {
-     "title": "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYlQ1U19rR1dDMXlXNTgyQktoQWVBS3dJdndNVFQyM0RjNVdlLVlxZkw3R2VnZ1pFZk1QaTg2M0pvRzl1TmZ5cHBmQjU0YW9jXy0xelpQaXRBcTNpR056azZQNWRYQmtDSFNtcjlYZVZvZUJ0R3FtaG1CaG1QT3oyaFk4eThwZ2lRbHl4ZjdsNmlwMFhkOVRYNWl1YTVFZ0RGMGlCMWw1MXpqZHV6Nm1pdE16SmxSX1Zpam1CLTdyeUVFTTlTaHFnSFRvemJPVVRBTXpfRHhyQXpyTkR3VEQ0MFRhXzgyb25qb1UwS0hqRGRacmVQUDhV0gH8AUFVX3lxTFBiN0lJeVd6MElYRkdsa2h3NGlidHFSaElTVlVjLU1XSzZKdjFWT2hvby1tTDNCbWtkVGx6QUtwQW50TG1UNXFIN3hoS3I4QTY4VDZZX1hGaUJGek52YVRGZHVvRG9sYTJmOW9GVUJYaWV6WWFNTldMMlE0QncyMjdrbEt5S1lwcDc5cTg4Q0NrUFZsMjgtdTVVOUxkd2Zad3M4NEdJRFc0V2xGcUxVRW4xX2s4UHRJNzlWS3JpVTRidUJ3ay1MYVdybm10a2RPTk92SVVvaG55M296VVJ0bDlfM3ZSakxiUjJVTWdtcU5nLXVtQkNUWnl4RVhwbg?oc=5",
-     "src": "The Times of India",
-     "at": "31 Dec, 19:00"
-    },
-    {
-     "title": "Japan Rings In 2027 As Tokyo Sky Lights Up With Spectacular Godzilla-Shaped Fireworks | Video",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVEtUU1OaEliQUhsSWZmRlhyYWpSTW1kSEdGVUU1M2dNRTFfdlEyZC1ZeG1QVzkwczgyOVpTaDhKakxYdTJ4Z1l2ODNFTWtlRUlZeWh0V2xfNnRaYUIzU19XMHVjUGRxdjJ2QWF0dTducml0WEFKTTFrbW93SWl3WVdrcnBlaXprU0p3cVRmNTIybjFvSm4wVUdlMkxlaGp0Qi1Wbkl2SWg4SmVJdHNKTE54X1ZPNmtZejNlQ0V1Z3NhMkZfdXNmQ1FRejFId9IB0wFBVV95cUxQUFI4NnpOaGRadXlkNUVYSDhTMUEzdTlrd0xhQWh6SGljSTdGc0dmTDRHcXRtV0JOZ2llVmNJQ3JpZGZYdkI2enFKeG55cElvcVZNeWJ2VjJ4YW1ld0RVZFpTU3RTNzRhODVOM2ltS09HbmpIMzhOTnRjVFlGSlc5cW9mNF9YMDF5bXF3YkNPTG9HSDdDN1hZenI5RVRsVHJvdXhJazNYamswS3pfcFdqcjV5SlBYSXBnZk9fOG1iRERUVnBIMXF0bTFVZ1hPcG1MeFE0?oc=5",
-     "src": "News18",
-     "at": "31 Dec, 21:21"
     }
    ]
   },
